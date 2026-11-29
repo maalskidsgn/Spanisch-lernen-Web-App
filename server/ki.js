@@ -187,6 +187,10 @@ export async function kiChat(body, modell = HAIKU, opt = {}) {
     max_tokens: opt.maxTokens ?? 16000,
     ...(system ? { system } : {}),
     messages,
+    // Kein Nachdenken vor der Antwort (29.11.2026): Bei Listen, Sätzen und Büchern
+    // brachte es nichts außer Wartezeit – ein Buch brauchte 35 statt 16 Sekunden.
+    // Haiku kennt dafür 'disabled', Sonnet verlangt 'between_tools'.
+    thinking: { type: modell === HAIKU ? 'disabled' : 'between_tools' },
     output_config: {
       effort: opt.aufwand ?? 'low', // schnell antworten – Nutzer warten am Bildschirm
       ...(schema ? { format: { type: 'json_schema', schema: claudeSchema(schema) } } : {}),
