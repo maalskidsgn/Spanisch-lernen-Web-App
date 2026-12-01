@@ -35,7 +35,9 @@ async function eimer() {
 }
 
 async function lesen(pfad) {
-  const r = await fetch(`${basis()}/object/${EIMER}/${pfad}`, { headers: kopf() })
+  // Mit Zeitstempel in der Adresse: Die Ablage merkt sich Dateien sonst bis zu einer
+  // Stunde – ein ausgeschaltetes Angebot wäre so lange weitergelaufen.
+  const r = await fetch(`${basis()}/object/${EIMER}/${pfad}?t=${Date.now()}`, { headers: kopf(), cache: 'no-store' })
   if (!r.ok) return null
   try { return await r.json() } catch { return null }
 }
@@ -44,7 +46,7 @@ async function schreiben(pfad, inhalt) {
   await eimer()
   const r = await fetch(`${basis()}/object/${EIMER}/${pfad}`, {
     method: 'POST',
-    headers: kopf({ 'Content-Type': 'application/json', 'x-upsert': 'true' }),
+    headers: kopf({ 'Content-Type': 'application/json', 'x-upsert': 'true', 'cache-control': 'max-age=0' }),
     body: JSON.stringify(inhalt),
   })
   if (!r.ok) throw new Error(`Speichern fehlgeschlagen (${r.status}): ${(await r.text()).slice(0, 200)}`)
