@@ -287,7 +287,7 @@ export async function erzeugeVokabelliste(thema, bekannt = [], wortart = 'alle',
   // danach alles rausfliegt, was die Person schon kennt – vorher kamen
   // so manchmal nur 1–6 Wörter an. Reicht es nicht, wird mit den
   // aussortierten Wörtern als Sperrliste nachgefragt (max. 3 Runden).
-  const ZIEL = 20 // Manuel, 01.12.2026: immer 20
+  const ZIEL = 10 // Manuel, 01.12.2026: jede Liste bringt 10 NEUE Wörter – mehr nicht
   let gesammelt = []
   let begruendung = ''
   let gefundenesThema = ''
