@@ -140,23 +140,6 @@ export default function Satztrainer({ kopf, saetze, setSaetze, addXp }) {
 
     setExiting(richtig ? 'richtig' : 'falsch')
 
-    setSaetze((alt) => {
-      const eintrag = withSrsDefaults(alt[key] ?? {})
-      return {
-        ...alt,
-        [key]: {
-          ...review(eintrag, bewertung),
-          // Die Satz-eigenen Felder überleben review() nicht von
-          // selbst – es kennt nur die Karteikasten-Felder.
-          anzeige: eintrag.anzeige,
-          schluessel: eintrag.schluessel,
-          thema: eintrag.thema,
-          zeitform: eintrag.zeitform,
-          richtig: (eintrag.richtig ?? 0) + (richtig ? 1 : 0),
-          falsch: (eintrag.falsch ?? 0) + (richtig ? 0 : 1),
-        },
-      }
-    })
 
     if (richtig) {
       addXp?.(XP.SATZ_RICHTIG)
@@ -170,6 +153,25 @@ export default function Satztrainer({ kopf, saetze, setSaetze, addXp }) {
     }))
 
     setTimeout(() => {
+      // Erst JETZT neu einstufen, zusammen mit dem Kartenwechsel: Vorher sprangen die
+      // Abstände auf den Knöpfen kurz weiter (18 Tage → 1 Monat), solange die Karte wegflog.
+      setSaetze((alt) => {
+        const eintrag = withSrsDefaults(alt[key] ?? {})
+        return {
+          ...alt,
+          [key]: {
+            ...review(eintrag, bewertung),
+            // Die Satz-eigenen Felder überleben review() nicht von
+            // selbst – es kennt nur die Karteikasten-Felder.
+            anzeige: eintrag.anzeige,
+            schluessel: eintrag.schluessel,
+            thema: eintrag.thema,
+            zeitform: eintrag.zeitform,
+            richtig: (eintrag.richtig ?? 0) + (richtig ? 1 : 0),
+            falsch: (eintrag.falsch ?? 0) + (richtig ? 0 : 1),
+          },
+        }
+      })
       setExiting(null)
       setRevealed(false)
       setGewaehlt(null)
