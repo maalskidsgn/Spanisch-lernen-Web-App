@@ -30,6 +30,7 @@ import Logo from './Logo.jsx'
 import { gemerkterPartnerCode } from './partnerCode.js'
 import { useTexte, gebiet, sprache } from './sprache.js'
 import BILDER from './kassenBilder.js'
+import { AngebotsLeiste, angebotBleibtText } from './Angebot.jsx'
 
 // ---------------------------------------------------------------
 //  Habloo-Aussehen für die Stripe-Felder
@@ -161,7 +162,7 @@ function stripeHolen(schluessel) {
  * @param {Function} onFertig    – nach erfolgreicher Zahlung
  * @param {Function} onAbbrechen – zurück in die App
  */
-export default function Bezahlen({ onFertig, onAbbrechen }) {
+export default function Bezahlen({ onFertig, onAbbrechen, angebot = null }) {
   const t = useTexte()
   const KT = KASSEN_TEXTE[sprache() === 'en' ? 'en' : 'de']
   const [clientSecret, setClientSecret] = useState(null)
@@ -222,7 +223,12 @@ export default function Bezahlen({ onFertig, onAbbrechen }) {
     // Ganze Beträge ohne „,00“ (149 € statt 149,00 €, 16.11.2026)
     p ? p.betrag.toLocaleString(gebiet(), { style: 'currency', currency: p.waehrung, minimumFractionDigits: Number.isInteger(p.betrag) ? 0 : 2 }) : null
   const preis = preise?.[tarif] ?? null
-  const preisText = geld(preis)
+  // Läuft ein Angebot (aktionen.js)? Dann gilt je Tarif der Angebotspreis – der Server
+  // rechnet ihn beim Bezahlen selbst ein, hier steht er nur zur Anzeige.
+  const ap = (id) => (preise?.[id] && angebot?.preise?.[id]?.neu < preise[id].betrag ? angebot.preise[id] : null)
+  const imAngebot = Boolean(preise && ['monat', 'jahr', 'lifetime'].some((id) => ap(id)))
+  const preisText = geld(ap(tarif) ? { ...preis, betrag: ap(tarif).neu } : preis)
+  const altText = ap(tarif) ? geld(preis) : ''
   const zeitraum = { monat: t('bz9.proMonat'), jahr: t('bz9.proJahr'), lifetime: t('bz9.einmalig') }[tarif]
   const abrechnung = {
     monat: t('bz9.monatlichJederzeitKuendbar'),
@@ -239,7 +245,7 @@ export default function Bezahlen({ onFertig, onAbbrechen }) {
     {
       id: 'jahr',
       name: t('bz.jaehrlich'),
-      unter: preise?.jahr ? t('bzc.proMonatEtwa', { w0: geld({ ...preise.jahr, betrag: preise.jahr.betrag / 12 }) }) : t('bz9.proJahr'),
+      unter: preise?.jahr ? t('bzc.proMonatEtwa', { w0: geld({ ...preise.jahr, betrag: (ap('jahr')?.neu ?? preise.jahr.betrag) / 12 }) }) : t('bz9.proJahr'),
       marke: ersparnis > 0 ? `−${ersparnis} %` : 'Beliebt',
     },
     {
@@ -278,8 +284,9 @@ export default function Bezahlen({ onFertig, onAbbrechen }) {
           </div>
 
           <div className="ka-karte">
+            {imAngebot && <AngebotsLeiste angebot={angebot} />}
             {TARIF_KARTEN.length > 1 && (
-              <div className="kassen-tarife" role="radiogroup" aria-label={t('bz.tarifWaehlen')}>
+              <div className={'kassen-tarife' + (imAngebot ? ' ag-tarife' : '')} role="radiogroup" aria-label={t('bz.tarifWaehlen')}>
                 {TARIF_KARTEN.map((k) => (
                   <button
                     key={k.id}
@@ -289,9 +296,12 @@ export default function Bezahlen({ onFertig, onAbbrechen }) {
                     className={'kassen-tarif tarif-' + k.id + (tarif === k.id ? ' ist-aktiv' : '')}
                     onClick={() => setTarif(k.id)}
                   >
-                    {k.marke && <span className="kassen-tarif-marke">{k.marke}</span>}
+                    {ap(k.id)
+                      ? <span className="kassen-tarif-marke ag-rabatt">−{angebot.rabatt} %</span>
+                      : k.marke && <span className="kassen-tarif-marke">{k.marke}</span>}
                     <span className="kassen-tarif-name">{k.name}</span>
-                    <b>{geld(preise[k.id])}</b>
+                    {ap(k.id) && <s className="ag-alt">{geld(preise[k.id])}</s>}
+                    <b>{geld(ap(k.id) ? { ...preise[k.id], betrag: ap(k.id).neu } : preise[k.id])}</b>
                     <span className="kassen-tarif-unter">{k.unter}</span>
                   </button>
                 ))}
@@ -338,8 +348,9 @@ export default function Bezahlen({ onFertig, onAbbrechen }) {
                 </div>
                 <div className="kassen-zeile kassen-gesamt">
                   <span>{t('bz.heuteFaellig')}</span>
-                  <span>{preisText}</span>
+                  <span>{altText && <s className="ag-alt ag-alt-summe">{altText}</s>}{preisText}</span>
                 </div>
+                {altText && tarif !== 'lifetime' && <p className="ag-bleibt">{angebotBleibtText()}</p>}
               </div>
             )}
           </div>

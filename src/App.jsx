@@ -89,6 +89,9 @@ import Einrichtung from './Einrichtung.jsx'
 import Einfuehrung from './Einfuehrung.jsx'
 import EinfuehrungKurz from './EinfuehrungKurz.jsx'
 import PremiumPause from './PremiumPause.jsx'
+import { AngebotsPopup, AngebotsKasseVorschau, beispielAngebot } from './Angebot.jsx'
+import UmfragePopup from './Umfrage.jsx'
+import { ladeAngebot, angebotFaellig, angebotGezeigt, ladeUmfrage, umfrageFaellig, umfrageGezeigt, sendeUmfrage } from './aktionen.js'
 import RundenAbschluss from './RundenAbschluss.jsx'
 import { pauseGezeigt } from './pause.js'
 import {
@@ -288,7 +291,7 @@ async function ladeFertigeUebersetzung(id, laenge) {
 }
 
 export default function App() {
-  const { premium: appPremium } = usePremium()
+  const { premium: appPremium, laedt: appPremiumLaedt } = usePremium()
   const t = useTexte()
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
@@ -1491,9 +1494,42 @@ export default function App() {
   // Premium-Pause (pause.js): pause = Funktion, die danach die Lektion startet; ?werbung zeigt sie zur Ansicht
   const [pause, setPause] = useState(null)
   const [pauseVorschau, setPauseVorschau] = useState(() => { try { const p = new URLSearchParams(window.location.search); return p.has('werbung') ? p.get('werbung') || 'ja' : false } catch { return false } })
+  // Nur zur Ansicht mit Beispieldaten: ?angebot=50|30 (&kasse) und ?umfrage=1|2|3|4|danke
+  const [entwurf, setEntwurf] = useState(() => { try { const p = new URLSearchParams(window.location.search); return p.has('angebot') ? { art: p.has('kasse') ? 'kasse' : 'angebot', rabatt: p.get('angebot') === '30' ? 30 : 50 } : p.has('umfrage') ? { art: 'umfrage', start: p.get('umfrage') === 'danke' ? 'danke' : Math.max(0, (Number(p.get('umfrage')) || 1) - 1) } : null } catch { return null } })
   const [einfuehrungOffen, setEinfuehrungOffen] = useState(() => {
     try { return new URLSearchParams(window.location.search).has('einfuehrung') ? 'neu' : false } catch { return false }
   })
+  // Angebote und Umfragen vom Server (aktionen.js) – ohne App-Update schaltbar.
+  // Pop-ups nur auf der Startseite, nie mitten im Lernen, je Sitzung höchstens eines.
+  const [angebot, setAngebot] = useState(null)
+  const [angebotOffen, setAngebotOffen] = useState(false)
+  const [umfrage, setUmfrage] = useState(null)
+  const aktionGezeigt = useRef(false)
+  useEffect(() => {
+    if (!nutzer?.id) { setAngebot(null); return }
+    let weg = false
+    ladeAngebot().then((a) => { if (!weg) setAngebot(a) })
+    return () => { weg = true }
+  }, [nutzer?.id])
+  useEffect(() => {
+    if (!nutzer?.id || appPremiumLaedt || view !== 'start' || kasseOffen || einfuehrungOffen || pause || pauseVorschau || entwurf || aktionGezeigt.current) return
+    const uhr = setTimeout(async () => {
+      if (aktionGezeigt.current) return
+      if (angebot && !appPremium && angebotFaellig(angebot)) {
+        aktionGezeigt.current = true
+        angebotGezeigt(angebot)
+        setAngebotOffen(true)
+        return
+      }
+      const u = await ladeUmfrage()
+      if (u && !aktionGezeigt.current && (progress.xp ?? 0) >= u.abXp && umfrageFaellig(u)) {
+        aktionGezeigt.current = true
+        setUmfrage(u)
+      }
+    }, 1800)
+    return () => clearTimeout(uhr)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [nutzer?.id, angebot, appPremium, appPremiumLaedt, view, kasseOffen, einfuehrungOffen, pause])
   function einfuehrungZu(ziel) {
     const warNeu = einfuehrungOffen === 'neu'
     einfuehrungZielRef.current = ziel === 'erkunden' ? 'erkunden' : 'lektion'
@@ -1610,6 +1646,12 @@ export default function App() {
   // ---------- Einführungs-Lektion: Vollbild, ohne Tab-Leiste ----------
   // Steht VOR dem Zugangs-Tor: Mit ?einfuehrung lässt sie sich auch ohne
   // Konto ansehen (zum Testen; die KI-Liste nimmt dann die Beispielliste).
+  if (entwurf) {
+    const zu = () => setEntwurf(null)
+    if (entwurf.art === 'kasse') return <AngebotsKasseVorschau angebot={beispielAngebot(entwurf.rabatt)} onZurueck={zu} />
+    if (entwurf.art === 'umfrage') return <UmfragePopup start={entwurf.start} onFertig={zu} />
+    return <AngebotsPopup angebot={beispielAngebot(entwurf.rabatt)} onKasse={() => setEntwurf({ ...entwurf, art: 'kasse' })} onSpaeter={zu} />
+  }
   if (pauseVorschau) {
     const zu = () => { setPauseVorschau(false); try { const u = new URL(window.location.href); u.searchParams.delete('werbung'); window.history.replaceState(null, '', u) } catch { /* egal */ } }
     // ?werbung=runde: ganzer Ablauf zum Ansehen – Rundenende, dann die Pause, dann weiter
@@ -1771,6 +1813,7 @@ export default function App() {
     const Kasse = kaufMoeglich() ? KaufNativ : Bezahlen
     return (
       <Kasse
+        angebot={appPremium ? null : angebot}
         onAbbrechen={() => setKasseOffen(false)}
         onFertig={() => {
           setKasseOffen(false)
@@ -1806,6 +1849,20 @@ export default function App() {
         </div>
       )}
 
+      {angebotOffen && angebot && (
+        <AngebotsPopup angebot={angebot} onKasse={() => { setAngebotOffen(false); setKasseOffen(true) }} onSpaeter={() => setAngebotOffen(false)} />
+      )}
+      {umfrage && (
+        <UmfragePopup
+          umfrage={umfrage}
+          onSenden={(antworten) => {
+            umfrageGezeigt(umfrage, true)
+            sendeUmfrage(umfrage.id, antworten)
+            if (umfrage.xp > 0) addXp(umfrage.xp, sprache() === 'en' ? 'Thanks for your answer' : 'Danke für deine Antwort')
+          }}
+          onFertig={(antworten) => { if (!antworten) umfrageGezeigt(umfrage, false); setUmfrage(null) }}
+        />
+      )}
       {pause && (
         <PremiumPause
           onWeiter={() => { pauseGezeigt(); const weiter = pause; setPause(null); weiter() }}

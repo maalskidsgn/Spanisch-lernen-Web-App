@@ -115,18 +115,27 @@ export async function kaufBeenden() {
  *
  * @returns {Promise<Array<{id, name, preisText, zeitraum, paket}>>}
  */
-export async function ladeAngebote() {
+export async function ladeAngebote(angebotId = '') {
   if (!kaufMoeglich()) return []
-  const { current } = await Purchases.getOfferings()
-  if (!current?.availablePackages?.length) return []
+  const { current, all } = await Purchases.getOfferings()
+  // Läuft ein Angebot (aktionen.js), nennt der Server das passende Store-Angebot
+  // (z. B. „angebot50“). Gibt es das im Store nicht, bleibt es beim normalen.
+  const sonder = angebotId ? all?.[angebotId] : null
+  const quelle = sonder?.availablePackages?.length ? sonder : current
+  if (!quelle?.availablePackages?.length) return []
+  // Normalpreise zum Durchstreichen: dasselbe Paket im normalen Angebot
+  const normal = new Map((quelle !== current ? current?.availablePackages ?? [] : []).map((p) => [p.packageType, p.product]))
 
-  return current.availablePackages.map((p) => {
+  return quelle.availablePackages.map((p) => {
     const produkt = p.product
+    const alt = normal.get(p.packageType)
     return {
       id: p.identifier,
       name: nameVon(p.packageType),
       // Der fertig formatierte Preis des Stores, inklusive Währung
       preisText: produkt.priceString,
+      // nur gesetzt, wenn dieses Paket gerade günstiger ist als normal
+      altText: alt && alt.price > produkt.price ? alt.priceString : '',
       betrag: produkt.price,
       zeitraum: zeitraumVon(p.packageType),
       lifetime: p.packageType === 'LIFETIME',

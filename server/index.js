@@ -31,7 +31,9 @@ import {
   stripeBereit,
   holePreis,
   holePreise,
+  holeAngebotsPreise,
 } from './bezahlung.js'
+import { aktuellesAngebot, aktuelleUmfrage, antwortSpeichern } from './aktionen.js'
 import { pruefeHerkunft, verarbeiteKauf, kaufBereit } from './kauf.js'
 import { nimmRueckmeldung } from './feedback.js'
 import {
@@ -1264,7 +1266,9 @@ app.post('/api/bezahlung/start', async (req, res) => {
     // 'elements' = Formular in der App (Standard), 'hosted' = Stripe-Seite
     const art = req.body?.art === 'hosted' ? 'hosted' : 'elements'
     const tarif = ['monat', 'jahr', 'lifetime'].includes(req.body?.tarif) ? req.body.tarif : 'monat'
-    res.json(await starteBezahlung(nutzer.id, nutzer.email, herkunft, art, tarif))
+    // Läuft für dieses Konto ein Angebot, gilt automatisch der Angebotspreis
+    const angebot = await aktuellesAngebot(nutzer).catch(() => null)
+    res.json(await starteBezahlung(nutzer.id, nutzer.email, herkunft, art, tarif, angebot?.rabatt ?? 0))
   } catch (fehler) {
     res.status(500).json({ error: fehler.message })
   }
@@ -1367,6 +1371,49 @@ app.post('/api/sprechen/suche', sprechRoute(sprechSuche))
 app.get('/api/app/pause', (req, res) => {
   res.set('Cache-Control', 'no-store')
   res.json({ an: process.env.PAUSE_AN === '1', jede: Number(process.env.PAUSE_JEDE) || 3, sekunden: Number(process.env.PAUSE_SEKUNDEN) || 5, ersterTagFrei: process.env.PAUSE_ERSTER_TAG !== '1' })
+})
+
+// Angebote und Umfragen (aktionen.js): Die App fragt beim Start, ob etwas läuft.
+app.get('/api/app/angebot', async (req, res) => {
+  res.set('Cache-Control', 'no-store')
+  try {
+    const token = (req.headers.authorization || '').replace('Bearer ', '')
+    const nutzer = token ? await nutzerAusToken(token) : null
+    const angebot = await aktuellesAngebot(nutzer)
+    if (!angebot) return res.json({ angebot: null })
+    // Web-Preise aus Stripe; in den Apps kommen die Preise aus dem Store
+    let preise = null
+    try { if (stripeBereit()) preise = await holeAngebotsPreise(angebot.rabatt) } catch { /* Anzeige geht auch ohne */ }
+    res.json({ angebot: { ...angebot, preise } })
+  } catch (fehler) {
+    console.warn('[angebot]', fehler.message)
+    res.json({ angebot: null })
+  }
+})
+
+app.get('/api/app/umfrage', async (req, res) => {
+  res.set('Cache-Control', 'no-store')
+  try {
+    const nutzer = await nutzerAusToken((req.headers.authorization || '').replace('Bearer ', ''))
+    res.json({ umfrage: nutzer ? await aktuelleUmfrage(nutzer.id) : null })
+  } catch (fehler) {
+    console.warn('[umfrage]', fehler.message)
+    res.json({ umfrage: null })
+  }
+})
+
+app.post('/api/app/umfrage', async (req, res) => {
+  try {
+    const nutzer = await nutzerAusToken((req.headers.authorization || '').replace('Bearer ', ''))
+    if (!nutzer) return res.status(401).json({ error: 'Bitte zuerst anmelden.' })
+    await antwortSpeichern(nutzer.id, req.body?.id, req.body?.antworten, {
+      sprache: req.body?.sprache === 'en' ? 'en' : 'de',
+      plattform: ['ios', 'android', 'web'].includes(req.body?.plattform) ? req.body.plattform : 'web',
+    })
+    res.json({ gespeichert: true })
+  } catch (fehler) {
+    res.status(400).json({ error: fehler.message })
+  }
 })
 
 app.get('/api/app/version', (req, res) => {

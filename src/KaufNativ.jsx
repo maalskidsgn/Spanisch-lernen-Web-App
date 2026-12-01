@@ -3,6 +3,7 @@ import Logo from './Logo.jsx'
 import PremiumDanke from './PremiumDanke.jsx'
 import { KASSEN_TEXTE } from './Bezahlen.jsx'
 import BILDER from './kassenBilder.js'
+import { AngebotsLeiste, angebotBleibtText } from './Angebot.jsx'
 import {
   ladeAngebote, kaufe, stelleWiederHer, warteAufFreischaltung, plattform,
 } from './kauf.js'
@@ -19,7 +20,7 @@ import { useTexte, sprache } from './sprache.js'
 // Store-Pakete heißen z. B. „$rc_annual“ oder „…lifetime“ – daraus die Tarifart wie in der Web-Kasse
 const artVon = (id = '') => (/annual|year|jahr/i.test(id) ? 'jahr' : /lifetime/i.test(id) ? 'lifetime' : 'monat')
 
-export default function KaufNativ({ onFertig, onAbbrechen }) {
+export default function KaufNativ({ onFertig, onAbbrechen, angebot = null }) {
   const KT = KASSEN_TEXTE[sprache() === 'en' ? 'en' : 'de']
   const t = useTexte()
   const [angebote, setAngebote] = useState(null) // null = lädt
@@ -34,7 +35,7 @@ export default function KaufNativ({ onFertig, onAbbrechen }) {
 
   useEffect(() => {
     let aktiv = true
-    ladeAngebote()
+    ladeAngebote(angebot?.store)
       .then((a) => {
         if (!aktiv) return
         setAngebote(a)
@@ -52,7 +53,7 @@ export default function KaufNativ({ onFertig, onAbbrechen }) {
         setAngebote([])
       })
     return () => { aktiv = false }
-  }, [])
+  }, [angebot?.store])
 
   async function kaufen() {
     const a = angebote.find((x) => x.id === gewaehlt)
@@ -96,6 +97,9 @@ export default function KaufNativ({ onFertig, onAbbrechen }) {
     }
   }
 
+  // Angebot nur zeigen, wenn der Store wirklich günstigere Pakete geliefert hat
+  const imAngebot = Boolean(angebot && angebote?.some((a) => a.altText))
+
   if (danke) return <PremiumDanke verzoegert={danke.verzoegert} onWeiter={onFertig} />
 
   return (
@@ -131,7 +135,8 @@ export default function KaufNativ({ onFertig, onAbbrechen }) {
           <p className="kn-laedt">{t('kn2.geradeSindKeine')}</p>
         ) : (
           <>
-            <div className="kassen-tarife" role="radiogroup" aria-label={t('kn.tarifWaehlen')}>
+            {imAngebot && <AngebotsLeiste angebot={angebot} />}
+            <div className={'kassen-tarife' + (imAngebot ? ' ag-tarife' : '')} role="radiogroup" aria-label={t('kn.tarifWaehlen')}>
               {angebote.map((a) => {
                 const art = artVon(a.id)
                 const marke = art === 'jahr' ? (sprache() === 'en' ? 'Popular' : 'Beliebt') : art === 'lifetime' ? (sprache() === 'en' ? 'Forever' : 'Für immer') : ''
@@ -145,8 +150,11 @@ export default function KaufNativ({ onFertig, onAbbrechen }) {
                     onClick={() => setGewaehlt(a.id)}
                     disabled={Boolean(laeuft)}
                   >
-                    {marke && <span className="kassen-tarif-marke">{marke}</span>}
+                    {a.altText && angebot
+                      ? <span className="kassen-tarif-marke ag-rabatt">−{angebot.rabatt} %</span>
+                      : marke && <span className="kassen-tarif-marke">{marke}</span>}
                     <span className="kassen-tarif-name">{a.name}</span>
+                    {a.altText && <s className="ag-alt">{a.altText}</s>}
                     <b>{a.preisText}</b>
                     <span className="kassen-tarif-unter">{a.zeitraum}</span>
                   </button>
@@ -179,6 +187,7 @@ export default function KaufNativ({ onFertig, onAbbrechen }) {
             <button className="kn-kaufen" onClick={kaufen} disabled={Boolean(laeuft) || !gewaehlt}>
               {laeuft === 'kauf' ? t('kn.einenMoment') : t('kn.jetztHolen')}
             </button>
+            {imAngebot && !angebote.find((a) => a.id === gewaehlt)?.lifetime && <p className="ag-bleibt">{angebotBleibtText()}</p>}
 
             {/* Apple verlangt diesen Knopf in jeder App mit Käufen:
                 Wer das Handy wechselt, muss ohne Support an seinen

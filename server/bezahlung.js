@@ -32,6 +32,11 @@ let stripe = null
 // in Stripe anlegen, Kennung uebertragen, fertig.
 export const TARIFE = ['monat', 'jahr', 'lifetime']
 const KENNUNG = (tarif) => `${APP_KENNUNG}_${tarif}`
+// Angebotspreise (01.12.2026): eigene, feste Preise in Stripe – dieselben Stufen wie im
+// App Store und bei Google. Wer im Angebot kauft, behält den Preis, solange das Abo läuft.
+export const RABATTE = [30, 50]
+const ANGEBOT_CENT = { monat: { 30: 699, 50: 499 }, jahr: { 30: 6299, 50: 4499 }, lifetime: { 30: 10499, 50: 7499 } }
+const KENNUNG_ANGEBOT = (tarif, rabatt) => `${APP_KENNUNG}_${tarif}_${rabatt}`
 
 let preisSpeicher = { zeit: 0, preise: null }
 async function preisIds() {
@@ -39,14 +44,16 @@ async function preisIds() {
     return preisSpeicher.preise
   }
   const liste = await client().prices.list({
-    lookup_keys: TARIFE.map(KENNUNG),
+    // 3 Normalpreise + 6 Angebotspreise – Stripe erlaubt hier höchstens 10 Kennungen
+    lookup_keys: [...TARIFE.map(KENNUNG), ...TARIFE.flatMap((t) => RABATTE.map((r) => KENNUNG_ANGEBOT(t, r)))],
     active: true,
-    limit: 10,
+    limit: 20,
   })
   const preise = {}
   for (const pr of liste.data) {
     const tarif = TARIFE.find((t) => KENNUNG(t) === pr.lookup_key)
     if (tarif) preise[tarif] = pr
+    for (const t of TARIFE) for (const r of RABATTE) if (KENNUNG_ANGEBOT(t, r) === pr.lookup_key) preise[`${t}_${r}`] = pr
   }
   // Rueckfall: alter Einzelpreis aus der Umgebung gilt als Monatspreis
   if (!preise.monat && process.env.STRIPE_PREIS_ID) {
@@ -101,10 +108,13 @@ function datenbank() {
  * @param {string} herkunft – z.B. "https://habloo.de"
  * @param {string} art      – 'elements' (Standard) oder 'hosted'
  */
-export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements', tarif = 'monat') {
+export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements', tarif = 'monat', rabatt = 0) {
   if (!nutzerId) throw new Error('Ohne Anmeldung geht das nicht.')
   if (!TARIFE.includes(tarif)) tarif = 'monat'
-  const preis = (await preisIds())[tarif]
+  const allePreise = await preisIds()
+  // Läuft ein Angebot und gibt es dafür einen Preis, gilt der – sonst der normale
+  const angebotsPreis = RABATTE.includes(rabatt) ? allePreise[`${tarif}_${rabatt}`] : null
+  const preis = angebotsPreis ?? allePreise[tarif]
   if (!preis) throw new Error(`Für den Tarif "${tarif}" ist in Stripe kein Preis hinterlegt.`)
   const einmalig = tarif === 'lifetime'
 
@@ -120,9 +130,10 @@ export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements
     ...(einmalig
       ? { payment_intent_data: { metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif } } }
       : { subscription_data: { metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif } } }),
-    metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif },
+    metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif, ...(angebotsPreis ? { angebot: String(rabatt) } : {}) },
 
-    allow_promotion_codes: true,
+    // Kein Gutschein obendrauf, wenn schon ein Angebotspreis gilt
+    allow_promotion_codes: !angebotsPreis,
   }
 
   if (art === 'hosted') {
@@ -384,6 +395,7 @@ export async function holePreise() {
   const preise = await preisIds()
   const aus = {}
   for (const [tarif, pr] of Object.entries(preise)) {
+    if (!TARIFE.includes(tarif)) continue // Angebotspreise stehen in holeAngebotsPreise()
     aus[tarif] = {
       betrag: pr.unit_amount / 100,
       waehrung: pr.currency.toUpperCase(),
@@ -402,4 +414,46 @@ export async function holePreise() {
 export async function kuendigeSofort(aboId) {
   if (!aboId) return null
   return client().subscriptions.cancel(aboId)
+}
+
+/** Alter und neuer Preis je Tarif für ein laufendes Angebot – nur wo es den Angebotspreis gibt. */
+export async function holeAngebotsPreise(rabatt) {
+  const preise = await preisIds()
+  const aus = {}
+  for (const t of TARIFE) {
+    const normal = preise[t], angebot = preise[`${t}_${rabatt}`]
+    if (!normal || !angebot) continue
+    aus[t] = { alt: normal.unit_amount / 100, neu: angebot.unit_amount / 100, waehrung: angebot.currency.toUpperCase() }
+  }
+  return aus
+}
+
+/**
+ * Legt die sechs Angebotspreise in Stripe an (einmalig, wiederholbar):
+ * gleiche Produkte, gleiche Laufzeit wie die Normalpreise, nur günstiger.
+ */
+export async function angebotsPreiseAnlegen() {
+  preisSpeicher = { zeit: 0, preise: null }
+  const preise = await preisIds()
+  const bericht = []
+  for (const t of TARIFE) {
+    const normal = preise[t]
+    if (!normal) { bericht.push(`${t}: kein Normalpreis – übersprungen`); continue }
+    for (const r of RABATTE) {
+      if (preise[`${t}_${r}`]) { bericht.push(`${t} −${r} %: schon da (${preise[`${t}_${r}`].unit_amount / 100})`); continue }
+      const neu = await client().prices.create({
+        product: typeof normal.product === 'string' ? normal.product : normal.product.id,
+        currency: normal.currency,
+        unit_amount: ANGEBOT_CENT[t][r],
+        ...(normal.recurring ? { recurring: { interval: normal.recurring.interval, interval_count: normal.recurring.interval_count } } : {}),
+        ...(normal.tax_behavior && normal.tax_behavior !== 'unspecified' ? { tax_behavior: normal.tax_behavior } : {}),
+        lookup_key: KENNUNG_ANGEBOT(t, r),
+        nickname: `Angebot −${r} % (${t})`,
+        metadata: { app: APP_KENNUNG, tarif: t, angebot: String(r) },
+      })
+      bericht.push(`${t} −${r} %: angelegt ${neu.unit_amount / 100} ${neu.currency.toUpperCase()} statt ${normal.unit_amount / 100}`)
+    }
+  }
+  preisSpeicher = { zeit: 0, preise: null }
+  return bericht
 }
