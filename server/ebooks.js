@@ -165,7 +165,7 @@ export async function erzeugeEbook(thema, niveau = 'A2', sprache = 'de') {
 //  Themen-Vokabellisten (für den Trainer)
 // ---------------------------------------------------------------
 
-const listenSchemaFuer = (ziel = 'Deutsch') => ({
+const listenSchemaFuer = (ziel = 'Deutsch', anzahl = 12) => ({
   type: 'object',
   properties: {
     begruendung: {
@@ -181,7 +181,9 @@ const listenSchemaFuer = (ziel = 'Deutsch') => ({
     },
     vokabeln: {
       type: 'array',
-      description: '12 nützliche Vokabeln zum Thema',
+      // Die Zahl muss zur Bestellung passen: Stand hier fest „12“, lieferte das
+      // Modell immer 12 – egal, wie viele verlangt waren.
+      description: `${anzahl} nützliche Vokabeln zum Thema`,
       items: {
         type: 'object',
         properties: {
@@ -219,7 +221,9 @@ function bekanntesAlsHinweis(bekannt) {
   if (!woerter.length) return ''
 
   // Die zuletzt gesammelten Wörter sagen am meisten über den Stand aus
-  const auswahl = woerter.slice(-600)
+  // Früher nur die letzten 600: Bei großem Wortschatz schlug die KI dann lauter
+  // Wörter vor, die es schon gab – am 01.12.2026 kamen so 0 statt 10 an.
+  const auswahl = woerter.slice(-4000)
   return (
     `\n\nDiese ${woerter.length} Wörter kennt die Person bereits – nimm KEINES davon ` +
     `noch einmal auf, sondern wähle Wörter, die inhaltlich darauf aufbauen ` +
@@ -283,29 +287,35 @@ export async function erzeugeVokabelliste(thema, bekannt = [], wortart = 'alle',
   // danach alles rausfliegt, was die Person schon kennt – vorher kamen
   // so manchmal nur 1–6 Wörter an. Reicht es nicht, wird mit den
   // aussortierten Wörtern als Sperrliste nachgefragt (max. 3 Runden).
-  const ZIEL = 10
+  const ZIEL = 20 // Manuel, 01.12.2026: immer 20
   let gesammelt = []
   let begruendung = ''
   let gefundenesThema = ''
   const abgelehnt = []
 
-  for (let runde = 0; runde < 3 && gesammelt.length < ZIEL; runde++) {
+  let quote = bekannt.length > 300 ? 0.6 : 0.85 // erwarteter Anteil wirklich neuer Wörter
+  for (let runde = 0; runde < 5 && gesammelt.length < ZIEL; runde++) {
     const fehlen = ZIEL - gesammelt.length
-    // Reserve für Wörter, die danach als bekannt rausfliegen. Früher immer 8 –
-    // fast die Hälfte der Wartezeit ging für Wörter drauf, die niemand sah.
-    const reserve = bekannt.length > 100 ? 6 : 3
+    // So viele bestellen, dass nach dem Aussortieren der bekannten Wörter genug
+    // übrig bleibt – gemessen an der Trefferquote der Runde davor.
+    const bestellt = Math.min(40, Math.ceil(fehlen / quote) + 2)
     const sperre = [...bekannt, ...gesammelt.map((v) => v.wort), ...abgelehnt]
     const nachschlag = runde
       ? `\n\nNICHT erlaubt (schon vorhanden oder schon vorgeschlagen): ${[
           ...new Set([...gesammelt.map((v) => v.wort), ...abgelehnt]),
         ].join(', ')}`
       : ''
+    const ausweichen = runde
+      ? '\n\nDie Person kennt zu diesem Thema schon sehr viel. Weiche auf speziellere oder ' +
+        'angrenzende Wörter aus, die NICHT unter den bekannten Wörtern stehen.'
+      : ''
 
-    const ergebnis = await frageListe(schluessel, auftrag + nachschlag, fehlen + reserve, ziel)
+    const ergebnis = await frageListe(schluessel, auftrag + nachschlag + ausweichen, bestellt, ziel)
     if (!begruendung) begruendung = ergebnis.begruendung ?? ''
     if (!gefundenesThema) gefundenesThema = ergebnis.thema ?? ''
 
     const neu = ohneBekannte(ergebnis.vokabeln, sperre)
+    quote = Math.min(0.9, Math.max(0.25, neu.length / Math.max(1, (ergebnis.vokabeln ?? []).length)))
     const gesperrt = new Set(sperre.map(wortKern))
     for (const v of ergebnis.vokabeln ?? []) if (gesperrt.has(wortKern(v.wort))) abgelehnt.push(v.wort)
     gesammelt = gesammelt.concat(neu)
@@ -349,7 +359,7 @@ async function frageListe(schluessel, auftrag, anzahl, ziel = 'Deutsch') {
       ],
       response_format: {
         type: 'json_schema',
-        json_schema: { name: 'vokabelliste', schema: listenSchemaFuer(ziel), strict: true },
+        json_schema: { name: 'vokabelliste', schema: listenSchemaFuer(ziel, anzahl), strict: true },
       },
     }),
   })
