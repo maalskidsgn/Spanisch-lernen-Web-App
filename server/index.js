@@ -1,6 +1,7 @@
 import { GRENZEN, anfrager, imSpeicherErlaubt, GRENZE_TEXT } from './grenzen.js'
 import { anmelden as pushAnmelden, senden as pushSenden, adminErlaubt as pushAdminErlaubt } from './push.js'
 import { erinnerungenStarten, erinnerungenPruefen } from './erinnerungen.js'
+import { ruecklaeuferStarten } from './ruecklaeufer.js'
 import { abmeldeZeichen } from './erinnerungMail.js'
 import { wochenberichtStarten } from './wochenbericht.js'
 import { konjugationNachschlagen, konjugationErzeugen, vorschlagsVerben, verbMarke } from './konjugation.js'
@@ -1449,6 +1450,7 @@ app.get('/api/push/erinnerungen', async (req, res) => {
   }
 })
 erinnerungenStarten()
+ruecklaeuferStarten()
 wochenberichtStarten() // ersetzt die Mail je Anmeldung (24.11.2026)
 app.post('/api/push/senden', async (req, res) => {
   if (!pushAdminErlaubt(req.headers['x-push-schluessel'])) return res.status(403).json({ error: 'Nicht erlaubt.' })
