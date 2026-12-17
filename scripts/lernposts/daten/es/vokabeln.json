@@ -4621,5 +4621,840 @@
     "Not for many simple remedies, but yes for antibiotics and other prescription drugs. Ask at the pharmacy: *¿Necesito receta?*"
    ]
   ]
+ },
+ {
+  "id": "hobbys",
+  "thema": "freizeit",
+  "niveau": "A1",
+  "ab_de": "2027-05-05",
+  "ab_en": "2027-05-05",
+  "slug_de": "hobbys-auf-spanisch",
+  "slug_en": "hobbies-in-spanish",
+  "stichworte_de": [
+   "Hobbys auf Spanisch",
+   "Freizeit"
+  ],
+  "stichworte_en": [
+   "hobbies in Spanish",
+   "free time in Spanish"
+  ],
+  "titel_de": "Hobbys auf Spanisch – über Freizeit sprechen",
+  "titel_en": "Hobbies in Spanish – talking about your free time",
+  "seitentitel_de": "Hobbys auf Spanisch: Vokabeln & Sätze",
+  "seitentitel_en": "Hobbies in Spanish: Vocabulary and Phrases",
+  "beschreibung_de": "Leer, cocinar, viajar: die wichtigsten Hobbys auf Spanisch mit Beispielsätzen – und wie du fragst und erzählst, was du in deiner Freizeit machst.",
+  "beschreibung_en": "Leer, cocinar, viajar: the most common hobbies in Spanish with example sentences – plus how to ask and talk about what you do in your free time.",
+  "kurz_de": "Nach Hobbys fragst du mit **¿Qué haces en tu tiempo libre?** Antworten kannst du mit **Me gusta + Infinitiv** (*Me gusta leer*) oder **En mi tiempo libre …** (*… juego al fútbol*). Häufige Hobbys: *leer, cocinar, viajar, bailar, hacer deporte, ver series, tocar la guitarra, sacar fotos*.",
+  "kurz_en": "Ask about hobbies with **¿Qué haces en tu tiempo libre?** Answer with **Me gusta + infinitive** (*Me gusta leer*) or **En mi tiempo libre …** (*… juego al fútbol*). Common hobbies: *leer, cocinar, viajar, bailar, hacer deporte, ver series, tocar la guitarra, sacar fotos*.",
+  "bild_titel_de": "Hobbys auf Spanisch",
+  "bild_titel_en": "Hobbies in Spanish",
+  "bild_unter_de": "El tiempo libre",
+  "bild_unter_en": "El tiempo libre",
+  "bild_alt_de": "Infografik: spanische Wörter für Hobbys und Freizeit",
+  "bild_alt_en": "Infographic: Spanish words for hobbies and free time",
+  "intro_de": [
+   "Nach Name, Herkunft und Beruf kommt fast immer die Frage nach der Freizeit. Mit diesen Wörtern erzählst du, was dir Spaß macht – und hältst das Gespräch am Laufen."
+  ],
+  "intro_en": [
+   "After your name, where you’re from and what you do, the next question is almost always about free time. These words let you talk about what you enjoy – and keep the conversation going."
+  ],
+  "gruppen": [
+   {
+    "de": "Fragen und Antworten",
+    "en": "Questions and answers",
+    "woerter": [
+     [
+      "el tiempo libre",
+      "die Freizeit",
+      "free time",
+      "¿Qué haces en tu tiempo libre?",
+      "Was machst du in deiner Freizeit?",
+      "What do you do in your free time?"
+     ],
+     [
+      "la afición / el hobby",
+      "das Hobby",
+      "the hobby",
+      "Mi gran afición es la fotografía.",
+      "Mein großes Hobby ist die Fotografie.",
+      "My big hobby is photography."
+     ],
+     [
+      "me gusta + Infinitiv",
+      "ich … gern",
+      "I like + -ing",
+      "Me gusta mucho leer.",
+      "Ich lese sehr gern.",
+      "I really like reading."
+     ],
+     [
+      "los fines de semana",
+      "am Wochenende",
+      "at weekends",
+      "Los fines de semana salgo con amigos.",
+      "Am Wochenende gehe ich mit Freunden aus.",
+      "At weekends I go out with friends."
+     ]
+    ]
+   },
+   {
+    "de": "Hobbys",
+    "en": "Hobbies",
+    "woerter": [
+     [
+      "leer",
+      "lesen",
+      "to read",
+      "Leo una novela al mes.",
+      "Ich lese einen Roman pro Monat.",
+      "I read a novel a month."
+     ],
+     [
+      "cocinar",
+      "kochen",
+      "to cook",
+      "Los domingos cocino para la familia.",
+      "Sonntags koche ich für die Familie.",
+      "On Sundays I cook for the family."
+     ],
+     [
+      "viajar",
+      "reisen",
+      "to travel",
+      "Me encanta viajar por Latinoamérica.",
+      "Ich reise wahnsinnig gern durch Lateinamerika.",
+      "I love travelling around Latin America."
+     ],
+     [
+      "bailar",
+      "tanzen",
+      "to dance",
+      "Bailamos salsa los jueves.",
+      "Donnerstags tanzen wir Salsa.",
+      "We dance salsa on Thursdays."
+     ],
+     [
+      "hacer deporte",
+      "Sport treiben",
+      "to do sport",
+      "Intento hacer deporte tres veces por semana.",
+      "Ich versuche, dreimal pro Woche Sport zu machen.",
+      "I try to do sport three times a week."
+     ],
+     [
+      "ver series",
+      "Serien schauen",
+      "to watch series",
+      "Por la noche veo series en español.",
+      "Abends schaue ich Serien auf Spanisch.",
+      "In the evening I watch series in Spanish."
+     ],
+     [
+      "tocar la guitarra",
+      "Gitarre spielen",
+      "to play the guitar",
+      "Mi hijo toca la guitarra.",
+      "Mein Sohn spielt Gitarre.",
+      "My son plays the guitar."
+     ],
+     [
+      "sacar fotos",
+      "fotografieren",
+      "to take photos",
+      "En vacaciones saco muchas fotos.",
+      "Im Urlaub mache ich viele Fotos.",
+      "On holiday I take lots of photos."
+     ],
+     [
+      "pasear",
+      "spazieren gehen",
+      "to go for a walk",
+      "Me gusta pasear por la playa.",
+      "Ich gehe gern am Strand spazieren.",
+      "I like walking on the beach."
+     ],
+     [
+      "quedar con amigos",
+      "sich mit Freunden treffen",
+      "to meet up with friends",
+      "¿Quedamos el sábado?",
+      "Treffen wir uns am Samstag?",
+      "Shall we meet up on Saturday?"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "„Spielen“ hat im Spanischen zwei Verben: **jugar** für Spiele und Sport (*jugar al fútbol, jugar al ajedrez*), **tocar** für Instrumente (*tocar el piano*).",
+   {
+    "kasten": [
+     "*Me gusta* + Infinitiv bleibt immer Singular: *Me gusta leer y cocinar.* Mehr dazu in der Übung zu *gustar*."
+    ]
+   },
+   "*Quedar* ist eines der wichtigsten Alltagsverben in Spanien: *¿Quedamos?* – Treffen wir uns? *He quedado con Ana.* – Ich bin mit Ana verabredet."
+  ],
+  "merk_en": [
+   "Spanish has two verbs for “play”: **jugar** for games and sports (*jugar al fútbol, jugar al ajedrez*), **tocar** for instruments (*tocar el piano*).",
+   {
+    "kasten": [
+     "*Me gusta* + infinitive is always singular: *Me gusta leer y cocinar.*"
+    ]
+   },
+   "*Quedar* is one of the most useful everyday verbs in Spain: *¿Quedamos?* – Shall we meet? *He quedado con Ana.* – I’m meeting Ana."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich auf Spanisch nach Hobbys?",
+    "*¿Qué haces en tu tiempo libre?* oder *¿Tienes algún hobby?*"
+   ],
+   [
+    "Heißt es „jugar la guitarra“?",
+    "Nein: Instrumente spielt man mit *tocar*: *tocar la guitarra*. *jugar* steht für Spiele und Sport."
+   ],
+   [
+    "Wie sage ich, dass ich etwas sehr gern mache?",
+    "*Me encanta* + Infinitiv: *Me encanta bailar.* – Ich tanze leidenschaftlich gern."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask about hobbies in Spanish?",
+    "*¿Qué haces en tu tiempo libre?* or *¿Tienes algún hobby?*"
+   ],
+   [
+    "Is it “jugar la guitarra”?",
+    "No: instruments take *tocar*: *tocar la guitarra*. *jugar* is for games and sports."
+   ],
+   [
+    "How do I say I love doing something?",
+    "*Me encanta* + infinitive: *Me encanta bailar.* – I love dancing."
+   ]
+  ]
+ },
+ {
+  "id": "sport",
+  "thema": "freizeit",
+  "niveau": "A1",
+  "ab_de": "2027-05-12",
+  "ab_en": "2027-05-12",
+  "slug_de": "sport-auf-spanisch",
+  "slug_en": "sports-in-spanish",
+  "stichworte_de": [
+   "Sport auf Spanisch",
+   "Sportarten"
+  ],
+  "stichworte_en": [
+   "sports in Spanish"
+  ],
+  "titel_de": "Sport auf Spanisch – Sportarten, Fußball und Fitness",
+  "titel_en": "Sports in Spanish – sports, football and fitness",
+  "seitentitel_de": "Sport auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Sports in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Fútbol, nadar, el gimnasio: Sportarten auf Spanisch mit Beispielsätzen – plus die wichtigsten Wörter rund um Fußball und Fitnessstudio.",
+  "beschreibung_en": "Fútbol, nadar, el gimnasio: sports in Spanish with example sentences – plus the key words for football and the gym.",
+  "kurz_de": "Sport treiben heißt **hacer deporte**. Ballsportarten spielst du mit **jugar a**: *juego al fútbol, al tenis, al baloncesto*. Andere Sportarten sind Verben: *nadar* (schwimmen), *correr* (laufen), *montar en bici* (Rad fahren). Ins Fitnessstudio gehst du mit **ir al gimnasio**.",
+  "kurz_en": "Doing sport is **hacer deporte**. Ball games use **jugar a**: *juego al fútbol, al tenis, al baloncesto*. Other sports are verbs: *nadar* (swim), *correr* (run), *montar en bici* (cycle). Going to the gym is **ir al gimnasio**.",
+  "bild_titel_de": "Sport auf Spanisch",
+  "bild_titel_en": "Sports in Spanish",
+  "bild_unter_de": "Los deportes",
+  "bild_unter_en": "Los deportes",
+  "bild_alt_de": "Infografik: spanische Wörter für Sportarten",
+  "bild_alt_en": "Infographic: Spanish words for sports",
+  "intro_de": [
+   "In Spanien ist Fußball fast eine Religion: Real oder Barça? Mit diesen Wörtern redest du mit – und erzählst, wie du selbst fit bleibst."
+  ],
+  "intro_en": [
+   "In Spain football is close to a religion: Real or Barça? These words let you join in – and talk about how you stay fit yourself."
+  ],
+  "gruppen": [
+   {
+    "de": "Sportarten",
+    "en": "Sports",
+    "woerter": [
+     [
+      "hacer deporte",
+      "Sport treiben",
+      "to do sport",
+      "¿Haces deporte?",
+      "Treibst du Sport?",
+      "Do you do any sport?"
+     ],
+     [
+      "el fútbol",
+      "der Fußball",
+      "football, soccer",
+      "Juego al fútbol los martes.",
+      "Dienstags spiele ich Fußball.",
+      "I play football on Tuesdays."
+     ],
+     [
+      "el baloncesto",
+      "der Basketball",
+      "basketball",
+      "El baloncesto es muy popular en España.",
+      "Basketball ist in Spanien sehr beliebt.",
+      "Basketball is very popular in Spain."
+     ],
+     [
+      "el tenis",
+      "das Tennis",
+      "tennis",
+      "¿Jugamos al tenis mañana?",
+      "Spielen wir morgen Tennis?",
+      "Shall we play tennis tomorrow?"
+     ],
+     [
+      "nadar",
+      "schwimmen",
+      "to swim",
+      "Nado en el mar todos los días.",
+      "Ich schwimme jeden Tag im Meer.",
+      "I swim in the sea every day."
+     ],
+     [
+      "correr",
+      "laufen, joggen",
+      "to run",
+      "Corro cinco kilómetros por la mañana.",
+      "Ich laufe morgens fünf Kilometer.",
+      "I run five kilometres in the morning."
+     ],
+     [
+      "montar en bici",
+      "Rad fahren",
+      "to cycle",
+      "Los domingos montamos en bici.",
+      "Sonntags fahren wir Rad.",
+      "On Sundays we go cycling."
+     ],
+     [
+      "el senderismo",
+      "das Wandern",
+      "hiking",
+      "Hacemos senderismo en los Picos de Europa.",
+      "Wir wandern in den Picos de Europa.",
+      "We go hiking in the Picos de Europa."
+     ]
+    ]
+   },
+   {
+    "de": "Fußball und Fitness",
+    "en": "Football and fitness",
+    "woerter": [
+     [
+      "el partido",
+      "das Spiel",
+      "the match",
+      "¿A qué hora empieza el partido?",
+      "Um wie viel Uhr fängt das Spiel an?",
+      "What time does the match start?"
+     ],
+     [
+      "el equipo",
+      "die Mannschaft",
+      "the team",
+      "¿De qué equipo eres?",
+      "Für welche Mannschaft bist du?",
+      "Which team do you support?"
+     ],
+     [
+      "ganar / perder",
+      "gewinnen / verlieren",
+      "to win / to lose",
+      "Ayer ganamos dos a uno.",
+      "Gestern haben wir zwei zu eins gewonnen.",
+      "We won two-one yesterday."
+     ],
+     [
+      "el gol",
+      "das Tor",
+      "the goal",
+      "¡Qué golazo!",
+      "Was für ein Traumtor!",
+      "What a goal!"
+     ],
+     [
+      "el gimnasio",
+      "das Fitnessstudio",
+      "the gym",
+      "Voy al gimnasio después del trabajo.",
+      "Ich gehe nach der Arbeit ins Fitnessstudio.",
+      "I go to the gym after work."
+     ],
+     [
+      "entrenar",
+      "trainieren",
+      "to train",
+      "Entreno tres veces por semana.",
+      "Ich trainiere dreimal pro Woche.",
+      "I train three times a week."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Bei Ballsportarten: **jugar a** + Artikel, zusammengezogen zu *al*: *jugar al fútbol*. In Lateinamerika hört man auch *jugar fútbol* ohne *al*.",
+   {
+    "kasten": [
+     "Wer in Spanien nach dem Lieblingsverein gefragt wird, hört *¿De qué equipo eres?* – wörtlich „Von welchem Team bist du?“"
+    ]
+   },
+   "Ein Tor feiert man mit einem langen *¡Gooool!* – und ein besonders schönes ist ein *golazo*."
+  ],
+  "merk_en": [
+   "For ball games: **jugar a** + article, contracted to *al*: *jugar al fútbol*. In Latin America you’ll also hear *jugar fútbol* without *al*.",
+   {
+    "kasten": [
+     "Asked about your favourite club in Spain? You’ll hear *¿De qué equipo eres?* – literally “Which team are you from?”"
+    ]
+   },
+   "Goals are celebrated with a long *¡Gooool!* – and a stunning one is a *golazo*."
+  ],
+  "faq_de": [
+   [
+    "Heißt es „jugar fútbol“ oder „jugar al fútbol“?",
+    "In Spanien *jugar al fútbol*, in vielen Ländern Lateinamerikas auch *jugar fútbol*. Beides wird verstanden."
+   ],
+   [
+    "Wie sagt man „Fitnessstudio“ auf Spanisch?",
+    "*el gimnasio*, umgangssprachlich *el gym*. „Ins Fitnessstudio gehen“: *ir al gimnasio*."
+   ],
+   [
+    "Was ist der Unterschied zwischen „deporte“ und „ejercicio“?",
+    "*deporte* ist Sport, *ejercicio* Bewegung oder Übung: *Hago ejercicio en casa.* – Ich mache zu Hause Übungen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Is it “jugar fútbol” or “jugar al fútbol”?",
+    "In Spain *jugar al fútbol*; in much of Latin America also *jugar fútbol*. Both are understood."
+   ],
+   [
+    "How do you say “gym” in Spanish?",
+    "*el gimnasio*, colloquially *el gym*. “Go to the gym”: *ir al gimnasio*."
+   ],
+   [
+    "What’s the difference between “deporte” and “ejercicio”?",
+    "*deporte* is sport, *ejercicio* is exercise: *Hago ejercicio en casa.* – I work out at home."
+   ]
+  ]
+ },
+ {
+  "id": "schule-uni",
+  "thema": "bildung",
+  "niveau": "A1",
+  "ab_de": "2027-05-19",
+  "ab_en": "2027-05-19",
+  "slug_de": "schule-und-uni-auf-spanisch",
+  "slug_en": "school-and-university-in-spanish",
+  "stichworte_de": [
+   "Schule auf Spanisch",
+   "Uni auf Spanisch"
+  ],
+  "stichworte_en": [
+   "school in Spanish",
+   "university in Spanish"
+  ],
+  "titel_de": "Schule und Uni auf Spanisch – Fächer, Klassenzimmer, Prüfungen",
+  "titel_en": "School and university in Spanish – subjects, classroom, exams",
+  "seitentitel_de": "Schule und Uni auf Spanisch: Vokabeln",
+  "seitentitel_en": "School and University in Spanish: Vocabulary",
+  "beschreibung_de": "El colegio, la asignatura, el examen: die wichtigsten Wörter für Schule und Studium auf Spanisch, mit Beispielsätzen und Schulfächern.",
+  "beschreibung_en": "El colegio, la asignatura, el examen: the key words for school and university in Spanish, with example sentences and school subjects.",
+  "kurz_de": "Die Schule heißt **el colegio** (Grundschule) oder **el instituto** (weiterführende Schule), die Uni **la universidad**. Ein Fach ist **la asignatura**, eine Prüfung **el examen**. Ein Satz, den Lernende immer brauchen: **¿Puede repetir, por favor?** – Können Sie das bitte wiederholen?",
+  "kurz_en": "School is **el colegio** (primary) or **el instituto** (secondary), university **la universidad**. A subject is **la asignatura**, an exam **el examen**. A sentence every learner needs: **¿Puede repetir, por favor?** – Could you repeat that, please?",
+  "bild_titel_de": "Schule und Uni",
+  "bild_titel_en": "School and university",
+  "bild_unter_de": "En clase",
+  "bild_unter_en": "En clase",
+  "bild_alt_de": "Infografik: spanische Wörter für Schule und Universität",
+  "bild_alt_en": "Infographic: Spanish words for school and university",
+  "intro_de": [
+   "Ob Sprachschule in Salamanca, Erasmus in Granada oder die Kinder im spanischen Colegio: Diese Wörter brauchst du, sobald es ums Lernen geht."
+  ],
+  "intro_en": [
+   "Whether it’s a language school in Salamanca, a semester in Granada or your kids at a Spanish school: you’ll need these words as soon as learning is involved."
+  ],
+  "gruppen": [
+   {
+    "de": "Schule und Studium",
+    "en": "School and university",
+    "woerter": [
+     [
+      "el colegio",
+      "die Schule (Grundschule)",
+      "the (primary) school",
+      "Los niños van al colegio a las nueve.",
+      "Die Kinder gehen um neun in die Schule.",
+      "The kids go to school at nine."
+     ],
+     [
+      "el instituto",
+      "die weiterführende Schule",
+      "secondary school",
+      "Mi hija está en el instituto.",
+      "Meine Tochter ist auf der weiterführenden Schule.",
+      "My daughter is at secondary school."
+     ],
+     [
+      "la universidad",
+      "die Universität",
+      "the university",
+      "Estudio Medicina en la universidad.",
+      "Ich studiere Medizin an der Uni.",
+      "I study medicine at university."
+     ],
+     [
+      "el profesor / la profesora",
+      "der Lehrer / die Lehrerin",
+      "the teacher",
+      "La profesora es muy simpática.",
+      "Die Lehrerin ist sehr nett.",
+      "The teacher is very nice."
+     ],
+     [
+      "el alumno / la alumna",
+      "der Schüler / die Schülerin",
+      "the pupil, student",
+      "En mi clase hay veinte alumnos.",
+      "In meiner Klasse sind zwanzig Schüler.",
+      "There are twenty students in my class."
+     ],
+     [
+      "la asignatura",
+      "das Schulfach",
+      "the subject",
+      "¿Cuál es tu asignatura favorita?",
+      "Was ist dein Lieblingsfach?",
+      "What’s your favourite subject?"
+     ],
+     [
+      "el examen",
+      "die Prüfung",
+      "the exam",
+      "Mañana tengo un examen de inglés.",
+      "Morgen habe ich eine Englischprüfung.",
+      "I’ve got an English exam tomorrow."
+     ],
+     [
+      "aprobar / suspender",
+      "bestehen / durchfallen",
+      "to pass / to fail",
+      "¡He aprobado el examen!",
+      "Ich habe die Prüfung bestanden!",
+      "I passed the exam!"
+     ]
+    ]
+   },
+   {
+    "de": "Im Unterricht",
+    "en": "In class",
+    "woerter": [
+     [
+      "los deberes",
+      "die Hausaufgaben",
+      "the homework",
+      "¿Has hecho los deberes?",
+      "Hast du die Hausaufgaben gemacht?",
+      "Have you done your homework?"
+     ],
+     [
+      "el cuaderno",
+      "das Heft",
+      "the exercise book",
+      "Escribid en el cuaderno.",
+      "Schreibt ins Heft.",
+      "Write in your exercise books."
+     ],
+     [
+      "el bolígrafo / el lápiz",
+      "der Kuli / der Bleistift",
+      "the pen / the pencil",
+      "¿Me dejas un bolígrafo?",
+      "Leihst du mir einen Kuli?",
+      "Can I borrow a pen?"
+     ],
+     [
+      "la pizarra",
+      "die Tafel",
+      "the board",
+      "El profesor escribe en la pizarra.",
+      "Der Lehrer schreibt an die Tafel.",
+      "The teacher writes on the board."
+     ],
+     [
+      "¿Puede repetir, por favor?",
+      "Können Sie das bitte wiederholen?",
+      "Could you repeat that, please?",
+      "Perdón, ¿puede repetir, por favor?",
+      "Entschuldigung, können Sie das bitte wiederholen?",
+      "Sorry, could you repeat that, please?"
+     ],
+     [
+      "¿Qué significa …?",
+      "Was bedeutet …?",
+      "What does … mean?",
+      "¿Qué significa «madrugar»?",
+      "Was bedeutet „madrugar“?",
+      "What does “madrugar” mean?"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Achtung, falscher Freund: **el colegio** ist eine Schule, kein Kollege (*el compañero*). Und eine Note heißt *la nota*.",
+   {
+    "kasten": [
+     "In Spanien gibt es Noten von 0 bis 10. Ab 5 hast du bestanden (*aprobado*), ab 9 ist es ein *sobresaliente* – ausgezeichnet."
+    ]
+   },
+   "Studieren heißt *estudiar*: *Estudio Derecho* – Ich studiere Jura. Studienfächer schreibt man oft groß."
+  ],
+  "merk_en": [
+   "Watch out for the false friend: **el colegio** is a school, not a college or colleague (*el compañero*). A grade is *la nota*.",
+   {
+    "kasten": [
+     "Spain grades from 0 to 10. 5 is a pass (*aprobado*), 9 and above is *sobresaliente* – outstanding."
+    ]
+   },
+   "“To study” a degree is *estudiar*: *Estudio Derecho* – I’m studying law. Degree subjects are often capitalised."
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen colegio und escuela?",
+    "Beides heißt Schule. *colegio* ist in Spanien die übliche Grundschule, *escuela* ist allgemeiner – etwa *escuela de idiomas* (Sprachschule)."
+   ],
+   [
+    "Wie sage ich „Ich habe die Prüfung bestanden“?",
+    "*He aprobado el examen.* Durchgefallen: *He suspendido.*"
+   ],
+   [
+    "Wie frage ich nach der Bedeutung eines Wortes?",
+    "*¿Qué significa …?* oder *¿Cómo se dice … en español?*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between colegio and escuela?",
+    "Both mean school. *colegio* is the usual word for primary school in Spain; *escuela* is more general – e.g. *escuela de idiomas* (language school)."
+   ],
+   [
+    "How do I say “I passed the exam”?",
+    "*He aprobado el examen.* Failed: *He suspendido.*"
+   ],
+   [
+    "How do I ask what a word means?",
+    "*¿Qué significa …?* or *¿Cómo se dice … en español?*"
+   ]
+  ]
+ },
+ {
+  "id": "strand-sommer",
+  "thema": "reise",
+  "niveau": "A1",
+  "ab_de": "2027-05-26",
+  "ab_en": "2027-05-26",
+  "slug_de": "am-strand-auf-spanisch",
+  "slug_en": "at-the-beach-in-spanish",
+  "stichworte_de": [
+   "am Strand auf Spanisch",
+   "Sommer"
+  ],
+  "stichworte_en": [
+   "beach in Spanish",
+   "summer in Spanish"
+  ],
+  "titel_de": "Am Strand auf Spanisch – Sommer, Sonne, Meer",
+  "titel_en": "At the beach in Spanish – summer, sun and sea",
+  "seitentitel_de": "Am Strand auf Spanisch: Vokabeln für den Sommer",
+  "seitentitel_en": "At the Beach in Spanish: Summer Vocabulary",
+  "beschreibung_de": "La playa, el chiringuito, la crema solar: die wichtigsten Wörter für Strand und Sommer auf Spanisch – mit Beispielsätzen für den Urlaub.",
+  "beschreibung_en": "La playa, el chiringuito, la crema solar: the key words for the beach and summer in Spanish – with example sentences for your holiday.",
+  "kurz_de": "Der Strand heißt **la playa**, das Meer **el mar**, die Sonne **el sol**. Am Strand brauchst du **la toalla** (Handtuch), **la crema solar** (Sonnencreme) und **la sombrilla** (Sonnenschirm). Die Strandbar heißt in Spanien **el chiringuito**. Hitze: **¡Qué calor!**",
+  "kurz_en": "The beach is **la playa**, the sea **el mar**, the sun **el sol**. At the beach you’ll need **la toalla** (towel), **la crema solar** (sun cream) and **la sombrilla** (parasol). A beach bar in Spain is **el chiringuito**. Hot? **¡Qué calor!**",
+  "bild_titel_de": "Am Strand",
+  "bild_titel_en": "At the beach",
+  "bild_unter_de": "La playa",
+  "bild_unter_en": "La playa",
+  "bild_alt_de": "Infografik: spanische Wörter für Strand und Sommer",
+  "bild_alt_en": "Infographic: Spanish words for the beach and summer",
+  "intro_de": [
+   "Sonne, Meer und ein kühles Getränk im Chiringuito: Für viele ist der Strandurlaub die erste Begegnung mit Spanisch. Mit diesen Wörtern bist du vorbereitet."
+  ],
+  "intro_en": [
+   "Sun, sea and a cold drink at the chiringuito: for many people a beach holiday is their first encounter with Spanish. These words get you ready."
+  ],
+  "gruppen": [
+   {
+    "de": "Strand und Meer",
+    "en": "Beach and sea",
+    "woerter": [
+     [
+      "la playa",
+      "der Strand",
+      "the beach",
+      "¿Vamos a la playa?",
+      "Gehen wir an den Strand?",
+      "Shall we go to the beach?"
+     ],
+     [
+      "el mar",
+      "das Meer",
+      "the sea",
+      "El mar está tranquilo hoy.",
+      "Das Meer ist heute ruhig.",
+      "The sea is calm today."
+     ],
+     [
+      "la arena",
+      "der Sand",
+      "the sand",
+      "La arena quema.",
+      "Der Sand ist glühend heiß.",
+      "The sand is burning hot."
+     ],
+     [
+      "la ola",
+      "die Welle",
+      "the wave",
+      "¡Cuidado con las olas!",
+      "Vorsicht vor den Wellen!",
+      "Watch out for the waves!"
+     ],
+     [
+      "bañarse",
+      "baden, schwimmen gehen",
+      "to go for a swim",
+      "¿Nos bañamos?",
+      "Gehen wir ins Wasser?",
+      "Shall we go for a swim?"
+     ],
+     [
+      "tomar el sol",
+      "sich sonnen",
+      "to sunbathe",
+      "Me encanta tomar el sol.",
+      "Ich sonne mich wahnsinnig gern.",
+      "I love sunbathing."
+     ],
+     [
+      "el socorrista",
+      "der Rettungsschwimmer",
+      "the lifeguard",
+      "Hoy hay bandera roja, dice el socorrista.",
+      "Heute ist rote Flagge, sagt der Rettungsschwimmer.",
+      "It’s red flag today, the lifeguard says."
+     ]
+    ]
+   },
+   {
+    "de": "Was du brauchst",
+    "en": "What you need",
+    "woerter": [
+     [
+      "la toalla",
+      "das Handtuch",
+      "the towel",
+      "¿Dónde está mi toalla?",
+      "Wo ist mein Handtuch?",
+      "Where’s my towel?"
+     ],
+     [
+      "la crema solar",
+      "die Sonnencreme",
+      "the sun cream",
+      "Ponte crema solar.",
+      "Creme dich ein.",
+      "Put some sun cream on."
+     ],
+     [
+      "la sombrilla",
+      "der Sonnenschirm",
+      "the parasol",
+      "Alquilamos dos hamacas y una sombrilla.",
+      "Wir mieten zwei Liegen und einen Sonnenschirm.",
+      "We’re renting two loungers and a parasol."
+     ],
+     [
+      "las gafas de sol",
+      "die Sonnenbrille",
+      "the sunglasses",
+      "Olvidé las gafas de sol.",
+      "Ich habe die Sonnenbrille vergessen.",
+      "I forgot my sunglasses."
+     ],
+     [
+      "el bañador",
+      "die Badehose, der Badeanzug",
+      "the swimsuit",
+      "Me pongo el bañador.",
+      "Ich ziehe die Badesachen an.",
+      "I’ll put my swimsuit on."
+     ],
+     [
+      "el chiringuito",
+      "die Strandbar",
+      "the beach bar",
+      "Comemos en el chiringuito.",
+      "Wir essen in der Strandbar.",
+      "We’re eating at the beach bar."
+     ],
+     [
+      "el helado",
+      "das Eis",
+      "the ice cream",
+      "Un helado de chocolate, por favor.",
+      "Ein Schokoladeneis, bitte.",
+      "A chocolate ice cream, please."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*bañarse* heißt ins Wasser gehen, *nadar* richtig schwimmen. Am Strand fragt man *¿Nos bañamos?* – auch wenn man nur kurz reinspringt.",
+   {
+    "kasten": [
+     "Die Flaggen am Strand: *bandera verde* – Baden erlaubt, *bandera amarilla* – Vorsicht, *bandera roja* – Baden verboten."
+    ]
+   },
+   "„Ist mir heiß!“ heißt *¡Tengo calor!* – nicht *Estoy caliente*, das bedeutet etwas ganz anderes."
+  ],
+  "merk_en": [
+   "*bañarse* means going in the water, *nadar* means actually swimming. At the beach people ask *¿Nos bañamos?* – even for a quick dip.",
+   {
+    "kasten": [
+     "Beach flags: *bandera verde* – swimming allowed, *bandera amarilla* – take care, *bandera roja* – no swimming."
+    ]
+   },
+   "“I’m hot!” is *¡Tengo calor!* – not *Estoy caliente*, which means something quite different."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich auf Spanisch „Mir ist heiß“?",
+    "*Tengo calor.* Für das Wetter: *Hace calor.* Nie *Estoy caliente* – das hat eine sexuelle Bedeutung."
+   ],
+   [
+    "Was ist ein Chiringuito?",
+    "Eine einfache Strandbar oder ein Strandrestaurant – typisch für Spaniens Küsten."
+   ],
+   [
+    "Was bedeuten die Flaggen am Strand?",
+    "Grün: Baden erlaubt. Gelb: Vorsicht. Rot: Baden verboten."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I’m hot” in Spanish?",
+    "*Tengo calor.* For the weather: *Hace calor.* Never *Estoy caliente* – that has a sexual meaning."
+   ],
+   [
+    "What’s a chiringuito?",
+    "A simple beach bar or beach restaurant – typical of Spain’s coasts."
+   ],
+   [
+    "What do the beach flags mean?",
+    "Green: swimming allowed. Yellow: take care. Red: no swimming."
+   ]
+  ]
  }
 ]

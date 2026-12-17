@@ -6812,5 +6812,1483 @@
     "Spanish puts the “personal *a*” before people as direct objects: *Conozco a Ana*, but *Conozco Madrid*."
    ]
   ]
+ },
+ {
+  "id": "imperativ-1",
+  "thema": "verben",
+  "niveau": "A2",
+  "ab_de": "2027-05-07",
+  "ab_en": "2027-05-07",
+  "slug_de": "spanischer-imperativ-uebung",
+  "slug_en": "spanish-imperative-exercise",
+  "stichworte_de": [
+   "Imperativ",
+   "Befehlsform"
+  ],
+  "stichworte_en": [
+   "Spanish imperative",
+   "commands in Spanish"
+  ],
+  "titel_de": "Der spanische Imperativ mit tú – Übung mit Lösungen",
+  "titel_en": "Spanish imperative with tú – exercise with answers",
+  "kurz_titel_de": "Imperativ (tú)",
+  "kurz_titel_en": "Imperative (tú)",
+  "seitentitel_de": "Spanischer Imperativ Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Imperative Exercise with Answers (A2)",
+  "beschreibung_de": "¡Habla! ¡Come! ¡Ven!: wie du den spanischen Imperativ für tú bildest, die acht unregelmäßigen Formen – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "¡Habla! ¡Come! ¡Ven!: how to form the Spanish tú imperative and the eight irregular forms – with 12 practice sentences and answers.",
+  "kurz_de": "Der bejahte Imperativ für **tú** ist meist die **er-Form des Präsens**: *habla, come, escribe*. Acht häufige Verben sind unregelmäßig: **di, haz, ve, pon, sal, sé, ten, ven**. Pronomen werden angehängt: *¡Dímelo!* Verneint brauchst du eine andere Form (Subjuntivo): *¡No hables!*",
+  "kurz_en": "The positive **tú** command is usually the **he/she form of the present**: *habla, come, escribe*. Eight common verbs are irregular: **di, haz, ve, pon, sal, sé, ten, ven**. Pronouns are attached: *¡Dímelo!* Negative commands use a different form (subjunctive): *¡No hables!*",
+  "bild_titel_de": "Imperativ (tú)",
+  "bild_titel_en": "Imperative (tú)",
+  "bild_unter_de": "Mach das!",
+  "bild_unter_en": "Do it!",
+  "bild_alt_de": "Infografik: spanischer Imperativ mit tú und unregelmäßige Formen",
+  "bild_alt_en": "Infographic: Spanish tú imperative and irregular forms",
+  "tafel_de": [
+   [
+    "sprich!",
+    "¡habla!"
+   ],
+   [
+    "iss!",
+    "¡come!"
+   ],
+   [
+    "komm!",
+    "¡ven!"
+   ],
+   [
+    "mach!",
+    "¡haz!"
+   ],
+   [
+    "sag!",
+    "¡di!"
+   ],
+   [
+    "geh!",
+    "¡ve!"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "speak!",
+    "¡habla!"
+   ],
+   [
+    "eat!",
+    "¡come!"
+   ],
+   [
+    "come!",
+    "¡ven!"
+   ],
+   [
+    "do / make!",
+    "¡haz!"
+   ],
+   [
+    "say / tell!",
+    "¡di!"
+   ],
+   [
+    "go!",
+    "¡ve!"
+   ]
+  ],
+  "intro_de": [
+   "*¡Mira!*, *¡Espera!*, *¡Ven aquí!* – den Imperativ hörst du in Spanien ständig, in Familien, auf der Straße, in Rezepten. Er klingt dabei nicht unhöflich, sondern direkt und herzlich."
+  ],
+  "intro_en": [
+   "*¡Mira!*, *¡Espera!*, *¡Ven aquí!* – you’ll hear the imperative constantly in Spain: in families, on the street, in recipes. It doesn’t sound rude – just direct and warm."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Infinitiv",
+     "Imperativ tú",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*hablar*",
+      "*habla*",
+      "*¡Habla más despacio!*"
+     ],
+     [
+      "*comer*",
+      "*come*",
+      "*¡Come algo!*"
+     ],
+     [
+      "*escribir*",
+      "*escribe*",
+      "*¡Escríbeme!*"
+     ],
+     [
+      "*decir*",
+      "*di*",
+      "*¡Di la verdad!*"
+     ],
+     [
+      "*hacer*",
+      "*haz*",
+      "*¡Haz los deberes!*"
+     ],
+     [
+      "*ir*",
+      "*ve*",
+      "*¡Ve a casa!*"
+     ],
+     [
+      "*poner*",
+      "*pon*",
+      "*¡Pon la mesa!*"
+     ],
+     [
+      "*salir / ser / tener / venir*",
+      "*sal / sé / ten / ven*",
+      "*¡Ven aquí! ¡Ten cuidado!*"
+     ]
+    ]
+   },
+   "Pronomen hängen am bejahten Imperativ: *¡Dime!* (Sag mir!), *¡Siéntate!* (Setz dich!). Dabei kommt oft ein Akzent dazu, damit die Betonung bleibt: *escribe → escríbeme*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Infinitive",
+     "tú command",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*hablar*",
+      "*habla*",
+      "*¡Habla más despacio!*"
+     ],
+     [
+      "*comer*",
+      "*come*",
+      "*¡Come algo!*"
+     ],
+     [
+      "*escribir*",
+      "*escribe*",
+      "*¡Escríbeme!*"
+     ],
+     [
+      "*decir*",
+      "*di*",
+      "*¡Di la verdad!*"
+     ],
+     [
+      "*hacer*",
+      "*haz*",
+      "*¡Haz los deberes!*"
+     ],
+     [
+      "*ir*",
+      "*ve*",
+      "*¡Ve a casa!*"
+     ],
+     [
+      "*poner*",
+      "*pon*",
+      "*¡Pon la mesa!*"
+     ],
+     [
+      "*salir / ser / tener / venir*",
+      "*sal / sé / ten / ven*",
+      "*¡Ven aquí! ¡Ten cuidado!*"
+     ]
+    ]
+   },
+   "Pronouns attach to positive commands: *¡Dime!* (Tell me!), *¡Siéntate!* (Sit down!). An accent is often added to keep the stress: *escribe → escríbeme*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "¡___ más despacio, por favor! (hablar)",
+    "loesung": "Habla",
+    "optionen": [
+     "Habla",
+     "Hablas",
+     "Hable"
+    ],
+    "de": "Sprich bitte langsamer!",
+    "en": "Speak more slowly, please!",
+    "warum_de": "Regelmäßig: er-Form *habla*.",
+    "warum_en": "Regular: he/she form *habla*."
+   },
+   {
+    "satz": "¡___ aquí! (venir)",
+    "loesung": "Ven",
+    "optionen": [
+     "Ven",
+     "Viene",
+     "Vienes"
+    ],
+    "de": "Komm her!",
+    "en": "Come here!",
+    "warum_de": "Unregelmäßig: *venir → ven*.",
+    "warum_en": "Irregular: *venir → ven*."
+   },
+   {
+    "satz": "¡___ la verdad! (decir)",
+    "loesung": "Di",
+    "optionen": [
+     "Di",
+     "Dice",
+     "Dices"
+    ],
+    "de": "Sag die Wahrheit!",
+    "en": "Tell the truth!",
+    "warum_de": "Unregelmäßig: *decir → di*.",
+    "warum_en": "Irregular: *decir → di*."
+   },
+   {
+    "satz": "¡___ los deberes ahora! (hacer)",
+    "loesung": "Haz",
+    "optionen": [
+     "Haz",
+     "Hace",
+     "Haces"
+    ],
+    "de": "Mach jetzt die Hausaufgaben!",
+    "en": "Do your homework now!",
+    "warum_de": "Unregelmäßig: *hacer → haz*.",
+    "warum_en": "Irregular: *hacer → haz*."
+   },
+   {
+    "satz": "¡___ cuidado! (tener)",
+    "loesung": "Ten",
+    "optionen": [
+     "Ten",
+     "Tiene",
+     "Tienes"
+    ],
+    "de": "Pass auf!",
+    "en": "Be careful!",
+    "warum_de": "Unregelmäßig: *tener → ten*.",
+    "warum_en": "Irregular: *tener → ten*."
+   },
+   {
+    "satz": "¡___ la mesa, por favor! (poner)",
+    "loesung": "Pon",
+    "optionen": [
+     "Pon",
+     "Pone",
+     "Pones"
+    ],
+    "de": "Deck bitte den Tisch!",
+    "en": "Lay the table, please!",
+    "warum_de": "Unregelmäßig: *poner → pon*.",
+    "warum_en": "Irregular: *poner → pon*."
+   },
+   {
+    "satz": "¡___ algo, estás muy delgado! (comer)",
+    "loesung": "Come",
+    "optionen": [
+     "Come",
+     "Comes",
+     "Coma"
+    ],
+    "de": "Iss was, du bist ganz dünn!",
+    "en": "Eat something, you’re so thin!",
+    "warum_de": "Regelmäßig: er-Form *come*.",
+    "warum_en": "Regular: he/she form *come*."
+   },
+   {
+    "satz": "¡___ a casa, es tarde! (ir)",
+    "loesung": "Ve",
+    "optionen": [
+     "Ve",
+     "Va",
+     "Vas"
+    ],
+    "de": "Geh nach Hause, es ist spät!",
+    "en": "Go home, it’s late!",
+    "warum_de": "Unregelmäßig: *ir → ve*.",
+    "warum_en": "Irregular: *ir → ve*."
+   },
+   {
+    "satz": "¡___ la puerta, por favor! (abrir)",
+    "loesung": "Abre",
+    "optionen": [
+     "Abre",
+     "Abres",
+     "Abra"
+    ],
+    "de": "Mach bitte die Tür auf!",
+    "en": "Open the door, please!",
+    "warum_de": "Regelmäßig: er-Form *abre*.",
+    "warum_en": "Regular: he/she form *abre*."
+   },
+   {
+    "satz": "¡___ bueno! (ser)",
+    "loesung": "Sé",
+    "optionen": [
+     "Sé",
+     "Es",
+     "Eres"
+    ],
+    "de": "Sei brav!",
+    "en": "Be good!",
+    "warum_de": "Unregelmäßig: *ser → sé* (mit Akzent).",
+    "warum_en": "Irregular: *ser → sé* (with accent)."
+   },
+   {
+    "satz": "¡___ de aquí! (salir)",
+    "loesung": "Sal",
+    "optionen": [
+     "Sal",
+     "Sale",
+     "Sales"
+    ],
+    "de": "Raus hier!",
+    "en": "Get out of here!",
+    "warum_de": "Unregelmäßig: *salir → sal*.",
+    "warum_en": "Irregular: *salir → sal*."
+   },
+   {
+    "satz": "¡___ este libro, es genial! (leer)",
+    "loesung": "Lee",
+    "optionen": [
+     "Lee",
+     "Lees",
+     "Lea"
+    ],
+    "de": "Lies dieses Buch, es ist genial!",
+    "en": "Read this book, it’s brilliant!",
+    "warum_de": "Regelmäßig: er-Form *lee*.",
+    "warum_en": "Regular: he/she form *lee*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie bilde ich den Imperativ mit tú?",
+    "Meist wie die er-Form im Präsens: *él habla → ¡habla!* Ausnahmen: *di, haz, ve, pon, sal, sé, ten, ven*."
+   ],
+   [
+    "Wie verneine ich den Imperativ?",
+    "Mit *no* + Subjuntivo-Form: *¡No hables! ¡No comas! ¡No vengas!*"
+   ],
+   [
+    "Ist der Imperativ im Spanischen unhöflich?",
+    "Nein. Mit *por favor* oder freundlichem Ton ist er ganz normal – direkter als im Deutschen, aber nicht grob."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I form the tú imperative?",
+    "Usually like the he/she present form: *él habla → ¡habla!* Exceptions: *di, haz, ve, pon, sal, sé, ten, ven*."
+   ],
+   [
+    "How do I make a negative command?",
+    "*no* + subjunctive form: *¡No hables! ¡No comas! ¡No vengas!*"
+   ],
+   [
+    "Is the imperative rude in Spanish?",
+    "No. With *por favor* or a friendly tone it’s perfectly normal – more direct than English, but not rude."
+   ]
+  ]
+ },
+ {
+  "id": "komparativ-1",
+  "thema": "adjektive",
+  "niveau": "A2",
+  "ab_de": "2027-05-14",
+  "ab_en": "2027-05-14",
+  "slug_de": "spanischer-komparativ-uebung",
+  "slug_en": "spanish-comparatives-exercise",
+  "stichworte_de": [
+   "Komparativ",
+   "Vergleiche",
+   "más que"
+  ],
+  "stichworte_en": [
+   "Spanish comparatives",
+   "más que",
+   "comparisons"
+  ],
+  "titel_de": "Vergleiche auf Spanisch: más que, menos que, tan como – Übung mit Lösungen",
+  "titel_en": "Spanish comparatives: más que, menos que, tan como – exercise with answers",
+  "kurz_titel_de": "Vergleiche: más … que",
+  "kurz_titel_en": "Comparisons: más … que",
+  "seitentitel_de": "Spanischer Komparativ Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Comparatives Exercise with Answers (A2)",
+  "beschreibung_de": "Más alto que, tan grande como, mejor, peor: wie du auf Spanisch vergleichst – mit den unregelmäßigen Formen, 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Más alto que, tan grande como, mejor, peor: how to compare in Spanish – with the irregular forms, 12 practice sentences and answers.",
+  "kurz_de": "Vergleiche bildest du mit **más … que** (mehr … als) und **menos … que** (weniger … als): *Madrid es más grande que Sevilla.* Gleichheit: **tan … como** (so … wie). Unregelmäßig: **mejor** (besser), **peor** (schlechter), **mayor** (älter), **menor** (jünger).",
+  "kurz_en": "Comparatives use **más … que** (more … than) and **menos … que** (less … than): *Madrid es más grande que Sevilla.* Equality: **tan … como** (as … as). Irregular: **mejor** (better), **peor** (worse), **mayor** (older), **menor** (younger).",
+  "bild_titel_de": "Vergleiche: más … que",
+  "bild_titel_en": "Comparisons: más … que",
+  "bild_unter_de": "größer, besser, so … wie",
+  "bild_unter_en": "bigger, better, as … as",
+  "bild_alt_de": "Infografik: Vergleiche im Spanischen mit más que und tan como",
+  "bild_alt_en": "Infographic: Spanish comparisons with más que and tan como",
+  "tafel_de": [
+   [
+    "größer als",
+    "más grande que"
+   ],
+   [
+    "weniger teuer als",
+    "menos caro que"
+   ],
+   [
+    "so groß wie",
+    "tan alto como"
+   ],
+   [
+    "besser",
+    "mejor"
+   ],
+   [
+    "schlechter",
+    "peor"
+   ],
+   [
+    "älter (Geschwister)",
+    "mayor"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "bigger than",
+    "más grande que"
+   ],
+   [
+    "less expensive than",
+    "menos caro que"
+   ],
+   [
+    "as tall as",
+    "tan alto como"
+   ],
+   [
+    "better",
+    "mejor"
+   ],
+   [
+    "worse",
+    "peor"
+   ],
+   [
+    "older (siblings)",
+    "mayor"
+   ]
+  ],
+  "intro_de": [
+   "Teurer, schöner, wärmer als zu Hause: Im Urlaub vergleichst du ständig. Die gute Nachricht: Spanisch braucht dafür fast nur ein Wort – *más*."
+  ],
+  "intro_en": [
+   "More expensive, prettier, warmer than at home: on holiday you compare things all the time. The good news: Spanish mostly needs just one word – *más*."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Vergleich",
+     "Form",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "mehr … als",
+      "*más + Adj. + que*",
+      "*El tren es más rápido que el bus.*"
+     ],
+     [
+      "weniger … als",
+      "*menos + Adj. + que*",
+      "*Aquí es menos caro que en Madrid.*"
+     ],
+     [
+      "so … wie",
+      "*tan + Adj. + como*",
+      "*Ana es tan alta como su madre.*"
+     ],
+     [
+      "besser / schlechter",
+      "*mejor / peor*",
+      "*Tu español es mejor que mi inglés.*"
+     ],
+     [
+      "älter / jünger",
+      "*mayor / menor*",
+      "*Mi hermano mayor vive en Lima.*"
+     ]
+    ]
+   },
+   "Das Adjektiv passt sich an: *más altas que*. Bei Mengen mit Nomen: *tanto/-a/-os/-as … como*: *Tengo tantos libros como tú.* Und nie *más bueno* – es heißt *mejor*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Comparison",
+     "Form",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "more … than",
+      "*más + adj. + que*",
+      "*El tren es más rápido que el bus.*"
+     ],
+     [
+      "less … than",
+      "*menos + adj. + que*",
+      "*Aquí es menos caro que en Madrid.*"
+     ],
+     [
+      "as … as",
+      "*tan + adj. + como*",
+      "*Ana es tan alta como su madre.*"
+     ],
+     [
+      "better / worse",
+      "*mejor / peor*",
+      "*Tu español es mejor que mi inglés.*"
+     ],
+     [
+      "older / younger",
+      "*mayor / menor*",
+      "*Mi hermano mayor vive en Lima.*"
+     ]
+    ]
+   },
+   "The adjective agrees: *más altas que*. With nouns use *tanto/-a/-os/-as … como*: *Tengo tantos libros como tú.* And it’s never *más bueno* – it’s *mejor*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Madrid es ___ grande que Sevilla.",
+    "loesung": "más",
+    "optionen": [
+     "más",
+     "tan",
+     "muy"
+    ],
+    "de": "Madrid ist größer als Sevilla.",
+    "en": "Madrid is bigger than Seville.",
+    "warum_de": "mehr … als → *más … que*.",
+    "warum_en": "more … than → *más … que*."
+   },
+   {
+    "satz": "El tren es más rápido ___ el autobús.",
+    "loesung": "que",
+    "optionen": [
+     "que",
+     "como",
+     "de"
+    ],
+    "de": "Der Zug ist schneller als der Bus.",
+    "en": "The train is faster than the bus.",
+    "warum_de": "Nach *más* steht *que*.",
+    "warum_en": "After *más* comes *que*."
+   },
+   {
+    "satz": "Ana es tan alta ___ su madre.",
+    "loesung": "como",
+    "optionen": [
+     "como",
+     "que",
+     "tan"
+    ],
+    "de": "Ana ist so groß wie ihre Mutter.",
+    "en": "Ana is as tall as her mother.",
+    "warum_de": "*tan* … *como*.",
+    "warum_en": "*tan* … *como*."
+   },
+   {
+    "satz": "Tu español es ___ que mi inglés.",
+    "loesung": "mejor",
+    "optionen": [
+     "mejor",
+     "más bueno",
+     "bueno"
+    ],
+    "de": "Dein Spanisch ist besser als mein Englisch.",
+    "en": "Your Spanish is better than my English.",
+    "warum_de": "*bueno* → *mejor*.",
+    "warum_en": "*bueno* → *mejor*."
+   },
+   {
+    "satz": "Hoy hace ___ calor que ayer.",
+    "loesung": "más",
+    "optionen": [
+     "más",
+     "tan",
+     "mucho"
+    ],
+    "de": "Heute ist es heißer als gestern.",
+    "en": "It’s hotter today than yesterday.",
+    "warum_de": "Mit Nomen: *más calor que*.",
+    "warum_en": "With a noun: *más calor que*."
+   },
+   {
+    "satz": "Mi hermano ___ tiene veinte años.",
+    "loesung": "mayor",
+    "optionen": [
+     "mayor",
+     "más viejo",
+     "mejor"
+    ],
+    "de": "Mein älterer Bruder ist zwanzig.",
+    "en": "My older brother is twenty.",
+    "warum_de": "Bei Geschwistern: *mayor* (älter).",
+    "warum_en": "For siblings: *mayor* (older)."
+   },
+   {
+    "satz": "Este hotel es ___ caro que el otro.",
+    "loesung": "menos",
+    "optionen": [
+     "menos",
+     "tan",
+     "poco"
+    ],
+    "de": "Dieses Hotel ist billiger als das andere.",
+    "en": "This hotel is cheaper than the other one.",
+    "warum_de": "weniger … als → *menos … que*.",
+    "warum_en": "less … than → *menos … que*."
+   },
+   {
+    "satz": "El café de aquí es ___ que el de casa.",
+    "loesung": "peor",
+    "optionen": [
+     "peor",
+     "más malo",
+     "malo"
+    ],
+    "de": "Der Kaffee hier ist schlechter als zu Hause.",
+    "en": "The coffee here is worse than at home.",
+    "warum_de": "*malo* → *peor*.",
+    "warum_en": "*malo* → *peor*."
+   },
+   {
+    "satz": "Mis hermanas son más ___ que yo.",
+    "loesung": "altas",
+    "optionen": [
+     "altas",
+     "alto",
+     "alta"
+    ],
+    "de": "Meine Schwestern sind größer als ich.",
+    "en": "My sisters are taller than me.",
+    "warum_de": "Das Adjektiv passt sich an: weiblich Plural.",
+    "warum_en": "The adjective agrees: feminine plural."
+   },
+   {
+    "satz": "No tengo ___ tiempo como tú.",
+    "loesung": "tanto",
+    "optionen": [
+     "tanto",
+     "tan",
+     "más"
+    ],
+    "de": "Ich habe nicht so viel Zeit wie du.",
+    "en": "I don’t have as much time as you.",
+    "warum_de": "Mit Nomen: *tanto … como*.",
+    "warum_en": "With a noun: *tanto … como*."
+   },
+   {
+    "satz": "Barcelona es ___ bonita como Valencia.",
+    "loesung": "tan",
+    "optionen": [
+     "tan",
+     "tanto",
+     "más"
+    ],
+    "de": "Barcelona ist so schön wie Valencia.",
+    "en": "Barcelona is as beautiful as Valencia.",
+    "warum_de": "Mit Adjektiv: *tan … como*.",
+    "warum_en": "With an adjective: *tan … como*."
+   },
+   {
+    "satz": "Mi hija ___ tiene seis años.",
+    "loesung": "menor",
+    "optionen": [
+     "menor",
+     "más pequeña",
+     "peor"
+    ],
+    "de": "Meine jüngere Tochter ist sechs.",
+    "en": "My younger daughter is six.",
+    "warum_de": "Bei Geschwistern/Kindern: *menor* (jünger).",
+    "warum_en": "For siblings/children: *menor* (younger)."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich „größer als“ auf Spanisch?",
+    "*más grande que*: *España es más grande que Alemania.*"
+   ],
+   [
+    "Heißt es „más bueno“ oder „mejor“?",
+    "*mejor*. Ebenso *peor* statt *más malo*."
+   ],
+   [
+    "Was ist der Unterschied zwischen tan und tanto?",
+    "*tan* steht vor Adjektiven und Adverbien (*tan alto como*), *tanto/-a* vor Nomen (*tanto dinero como*)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “bigger than” in Spanish?",
+    "*más grande que*: *España es más grande que Alemania.*"
+   ],
+   [
+    "Is it “más bueno” or “mejor”?",
+    "*mejor*. Likewise *peor* instead of *más malo*."
+   ],
+   [
+    "What’s the difference between tan and tanto?",
+    "*tan* goes before adjectives and adverbs (*tan alto como*), *tanto/-a* before nouns (*tanto dinero como*)."
+   ]
+  ]
+ },
+ {
+  "id": "indefinido-1",
+  "thema": "vergangenheit",
+  "niveau": "A2",
+  "ab_de": "2027-05-21",
+  "ab_en": "2027-05-21",
+  "slug_de": "indefinido-uebung",
+  "slug_en": "spanish-preterite-exercise",
+  "stichworte_de": [
+   "Indefinido",
+   "pretérito indefinido"
+  ],
+  "stichworte_en": [
+   "Spanish preterite",
+   "pretérito indefinido"
+  ],
+  "titel_de": "Das Indefinido (regelmäßige Verben) – Übung mit Lösungen",
+  "titel_en": "Spanish preterite (regular verbs) – exercise with answers",
+  "kurz_titel_de": "Indefinido (regelmäßig)",
+  "kurz_titel_en": "Preterite (regular)",
+  "seitentitel_de": "Indefinido Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Preterite Exercise with Answers (A2)",
+  "beschreibung_de": "Hablé, comiste, vivió: wie du das spanische Indefinido regelmäßiger Verben bildest und wann du es benutzt – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Hablé, comiste, vivió: how to form the Spanish preterite of regular verbs and when to use it – with 12 practice sentences and answers.",
+  "kurz_de": "Mit dem **Indefinido** erzählst du abgeschlossene Ereignisse: *Ayer comí paella.* Endungen: **-ar: -é, -aste, -ó, -amos, -asteis, -aron** und **-er/-ir: -í, -iste, -ió, -imos, -isteis, -ieron**. Typische Signalwörter: *ayer, el año pasado, en 2020, la semana pasada*.",
+  "kurz_en": "Use the **preterite** for completed events: *Ayer comí paella.* Endings: **-ar: -é, -aste, -ó, -amos, -asteis, -aron** and **-er/-ir: -í, -iste, -ió, -imos, -isteis, -ieron**. Typical time markers: *ayer, el año pasado, en 2020, la semana pasada*.",
+  "bild_titel_de": "Indefinido (regelmäßig)",
+  "bild_titel_en": "Preterite (regular)",
+  "bild_unter_de": "Was gestern passierte",
+  "bild_unter_en": "What happened yesterday",
+  "bild_alt_de": "Infografik: spanisches Indefinido regelmäßiger Verben",
+  "bild_alt_en": "Infographic: Spanish preterite of regular verbs",
+  "tafel_de": [
+   [
+    "ich sprach",
+    "hablé"
+   ],
+   [
+    "du aßt",
+    "comiste"
+   ],
+   [
+    "er/sie lebte",
+    "vivió"
+   ],
+   [
+    "wir kauften",
+    "compramos"
+   ],
+   [
+    "ihr schriebt",
+    "escribisteis"
+   ],
+   [
+    "sie kamen an",
+    "llegaron"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I spoke",
+    "hablé"
+   ],
+   [
+    "you ate",
+    "comiste"
+   ],
+   [
+    "he/she lived",
+    "vivió"
+   ],
+   [
+    "we bought",
+    "compramos"
+   ],
+   [
+    "you (pl.) wrote",
+    "escribisteis"
+   ],
+   [
+    "they arrived",
+    "llegaron"
+   ]
+  ],
+  "intro_de": [
+   "„Gestern war ich am Strand, dann haben wir Paella gegessen.“ Wer vom Urlaub, vom Wochenende oder seinem Leben erzählen will, braucht das Indefinido. Wann es statt des Imperfecto steht, erklärt der Ratgeber zu Indefinido und Imperfecto."
+  ],
+  "intro_en": [
+   "“Yesterday I went to the beach, then we had paella.” To tell stories about your holiday, weekend or life you need the preterite."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "-ar: hablar",
+     "-er: comer",
+     "-ir: vivir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*hablé*",
+      "*comí*",
+      "*viví*"
+     ],
+     [
+      "tú",
+      "*hablaste*",
+      "*comiste*",
+      "*viviste*"
+     ],
+     [
+      "él / ella",
+      "*habló*",
+      "*comió*",
+      "*vivió*"
+     ],
+     [
+      "nosotros",
+      "*hablamos*",
+      "*comimos*",
+      "*vivimos*"
+     ],
+     [
+      "vosotros",
+      "*hablasteis*",
+      "*comisteis*",
+      "*vivisteis*"
+     ],
+     [
+      "ellos",
+      "*hablaron*",
+      "*comieron*",
+      "*vivieron*"
+     ]
+    ]
+   },
+   "Achtung Akzent: *hablé* (ich sprach) vs. *hable*, *habló* (er sprach) vs. *hablo* (ich spreche). Rechtschreibung bei *yo*: *llegar → llegué, buscar → busqué, empezar → empecé*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "-ar: hablar",
+     "-er: comer",
+     "-ir: vivir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*hablé*",
+      "*comí*",
+      "*viví*"
+     ],
+     [
+      "tú",
+      "*hablaste*",
+      "*comiste*",
+      "*viviste*"
+     ],
+     [
+      "él / ella",
+      "*habló*",
+      "*comió*",
+      "*vivió*"
+     ],
+     [
+      "nosotros",
+      "*hablamos*",
+      "*comimos*",
+      "*vivimos*"
+     ],
+     [
+      "vosotros",
+      "*hablasteis*",
+      "*comisteis*",
+      "*vivisteis*"
+     ],
+     [
+      "ellos",
+      "*hablaron*",
+      "*comieron*",
+      "*vivieron*"
+     ]
+    ]
+   },
+   "Mind the accent: *hablé* (I spoke) vs *hable*, *habló* (he spoke) vs *hablo* (I speak). Spelling changes in the *yo* form: *llegar → llegué, buscar → busqué, empezar → empecé*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Ayer ___ con mi madre por teléfono. (hablar, yo)",
+    "loesung": "hablé",
+    "optionen": [
+     "hablé",
+     "habló",
+     "hablo"
+    ],
+    "de": "Gestern habe ich mit meiner Mutter telefoniert.",
+    "en": "Yesterday I spoke to my mum on the phone.",
+    "warum_de": "*yo* → *-é* mit Akzent.",
+    "warum_en": "*yo* → *-é* with accent."
+   },
+   {
+    "satz": "¿___ la paella? (comer, tú)",
+    "loesung": "Comiste",
+    "optionen": [
+     "Comiste",
+     "Comistes",
+     "Comió"
+    ],
+    "de": "Hast du die Paella gegessen?",
+    "en": "Did you eat the paella?",
+    "warum_de": "*tú* → *-iste* (ohne *s* am Ende).",
+    "warum_en": "*tú* → *-iste* (no final *s*)."
+   },
+   {
+    "satz": "Cervantes ___ en el siglo XVI. (vivir)",
+    "loesung": "vivió",
+    "optionen": [
+     "vivió",
+     "vivo",
+     "vivía"
+    ],
+    "de": "Cervantes lebte im 16. Jahrhundert.",
+    "en": "Cervantes lived in the 16th century.",
+    "warum_de": "*él* → *-ió*.",
+    "warum_en": "*él* → *-ió*."
+   },
+   {
+    "satz": "El año pasado ___ una casa en Málaga. (comprar, nosotros)",
+    "loesung": "compramos",
+    "optionen": [
+     "compramos",
+     "compremos",
+     "compraron"
+    ],
+    "de": "Letztes Jahr haben wir ein Haus in Málaga gekauft.",
+    "en": "Last year we bought a house in Málaga.",
+    "warum_de": "*nosotros* → *-amos* (wie im Präsens).",
+    "warum_en": "*nosotros* → *-amos* (same as present)."
+   },
+   {
+    "satz": "Los turistas ___ tarde al hotel. (llegar)",
+    "loesung": "llegaron",
+    "optionen": [
+     "llegaron",
+     "llegamos",
+     "llegó"
+    ],
+    "de": "Die Touristen kamen spät im Hotel an.",
+    "en": "The tourists arrived late at the hotel.",
+    "warum_de": "*ellos* → *-aron*.",
+    "warum_en": "*ellos* → *-aron*."
+   },
+   {
+    "satz": "Anoche ___ un libro entero. (leer, yo)",
+    "loesung": "leí",
+    "optionen": [
+     "leí",
+     "leyó",
+     "leo"
+    ],
+    "de": "Gestern Abend habe ich ein ganzes Buch gelesen.",
+    "en": "Last night I read a whole book.",
+    "warum_de": "*yo* → *-í*: *leí*.",
+    "warum_en": "*yo* → *-í*: *leí*."
+   },
+   {
+    "satz": "¿A qué hora ___ el partido? (empezar)",
+    "loesung": "empezó",
+    "optionen": [
+     "empezó",
+     "empecé",
+     "empieza"
+    ],
+    "de": "Um wie viel Uhr hat das Spiel angefangen?",
+    "en": "What time did the match start?",
+    "warum_de": "*él* → *-ó*: *empezó*.",
+    "warum_en": "*él* → *-ó*: *empezó*."
+   },
+   {
+    "satz": "___ a las ocho de la mañana. (llegar, yo)",
+    "loesung": "Llegué",
+    "optionen": [
+     "Llegué",
+     "Llegé",
+     "Llegó"
+    ],
+    "de": "Ich bin um acht Uhr morgens angekommen.",
+    "en": "I arrived at eight in the morning.",
+    "warum_de": "*g → gu* vor *é*: *llegué*.",
+    "warum_en": "*g → gu* before *é*: *llegué*."
+   },
+   {
+    "satz": "¿___ el correo? (escribir, vosotros)",
+    "loesung": "Escribisteis",
+    "optionen": [
+     "Escribisteis",
+     "Escribistéis",
+     "Escribieron"
+    ],
+    "de": "Habt ihr die Mail geschrieben?",
+    "en": "Did you (all) write the email?",
+    "warum_de": "*vosotros* → *-isteis*.",
+    "warum_en": "*vosotros* → *-isteis*."
+   },
+   {
+    "satz": "Mi abuela ___ en 1950. (nacer)",
+    "loesung": "nació",
+    "optionen": [
+     "nació",
+     "nací",
+     "nace"
+    ],
+    "de": "Meine Oma wurde 1950 geboren.",
+    "en": "My grandmother was born in 1950.",
+    "warum_de": "*ella* → *-ió*.",
+    "warum_en": "*ella* → *-ió*."
+   },
+   {
+    "satz": "En 2019 ___ por Perú. (viajar, ellos)",
+    "loesung": "viajaron",
+    "optionen": [
+     "viajaron",
+     "viajamos",
+     "viajó"
+    ],
+    "de": "2019 sind sie durch Peru gereist.",
+    "en": "In 2019 they travelled around Peru.",
+    "warum_de": "*ellos* → *-aron*.",
+    "warum_en": "*ellos* → *-aron*."
+   },
+   {
+    "satz": "___ las llaves y no las encontré. (buscar, yo)",
+    "loesung": "Busqué",
+    "optionen": [
+     "Busqué",
+     "Buscé",
+     "Buscó"
+    ],
+    "de": "Ich habe die Schlüssel gesucht und nicht gefunden.",
+    "en": "I looked for the keys and didn’t find them.",
+    "warum_de": "*c → qu* vor *é*: *busqué*.",
+    "warum_en": "*c → qu* before *é*: *busqué*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutze ich das Indefinido?",
+    "Für abgeschlossene Ereignisse in der Vergangenheit, oft mit Zeitangabe: *ayer, el lunes, en 2020*. Für Beschreibungen und Gewohnheiten nimmst du das Imperfecto."
+   ],
+   [
+    "Warum sind die wir-Formen im Präsens und Indefinido gleich?",
+    "Bei -ar- und -ir-Verben ist das so: *hablamos, vivimos*. Der Kontext (*ayer*, *ahora*) zeigt die Zeit."
+   ],
+   [
+    "Was ist mit unregelmäßigen Verben wie ser, ir, tener?",
+    "Die haben eigene Formen: *fui, tuve, hice, estuve*. Die übst du am besten nach den regelmäßigen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use the preterite?",
+    "For completed past events, often with a time marker: *ayer, el lunes, en 2020*. For descriptions and habits use the imperfect."
+   ],
+   [
+    "Why are the nosotros forms the same in present and preterite?",
+    "For -ar and -ir verbs, they are: *hablamos, vivimos*. Context (*ayer*, *ahora*) shows the tense."
+   ],
+   [
+    "What about irregular verbs like ser, ir, tener?",
+    "They have their own forms: *fui, tuve, hice, estuve*. Practise them after the regular ones."
+   ]
+  ]
+ },
+ {
+  "id": "praepositionen-1",
+  "thema": "praepositionen",
+  "niveau": "A1",
+  "ab_de": "2027-05-28",
+  "ab_en": "2027-05-28",
+  "slug_de": "a-en-de-spanisch-uebung",
+  "slug_en": "spanish-prepositions-a-en-de-exercise",
+  "stichworte_de": [
+   "Präpositionen a en de",
+   "spanische Präpositionen"
+  ],
+  "stichworte_en": [
+   "Spanish prepositions",
+   "a en de"
+  ],
+  "titel_de": "Spanische Präpositionen a, en, de – Übung mit Lösungen",
+  "titel_en": "Spanish prepositions a, en, de – exercise with answers",
+  "kurz_titel_de": "a, en oder de?",
+  "kurz_titel_en": "a, en or de?",
+  "seitentitel_de": "a, en, de Übung mit Lösungen (A1)",
+  "seitentitel_en": "A, En, De Exercise with Answers (A1)",
+  "beschreibung_de": "Voy a Madrid, estoy en casa, soy de Berlín: wann du a, en und de benutzt, plus al und del – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Voy a Madrid, estoy en casa, soy de Berlín: when to use a, en and de, plus al and del – with 12 practice sentences and answers.",
+  "kurz_de": "**a** zeigt die **Richtung** (wohin?): *Voy a Madrid.* **en** zeigt den **Ort** (wo?) und Verkehrsmittel: *Estoy en casa. Voy en tren.* **de** zeigt **Herkunft und Zugehörigkeit** (woher? wessen?): *Soy de Berlín. El coche de Ana.* Achtung: **a + el = al**, **de + el = del**.",
+  "kurz_en": "**a** shows **direction** (where to?): *Voy a Madrid.* **en** shows **location** (where?) and transport: *Estoy en casa. Voy en tren.* **de** shows **origin and possession** (where from? whose?): *Soy de Berlín. El coche de Ana.* Note: **a + el = al**, **de + el = del**.",
+  "bild_titel_de": "a, en oder de?",
+  "bild_titel_en": "a, en or de?",
+  "bild_unter_de": "wohin, wo, woher?",
+  "bild_unter_en": "where to, where, where from?",
+  "bild_alt_de": "Infografik: spanische Präpositionen a, en und de",
+  "bild_alt_en": "Infographic: Spanish prepositions a, en and de",
+  "tafel_de": [
+   [
+    "nach Madrid",
+    "a Madrid"
+   ],
+   [
+    "zum Strand",
+    "a la playa"
+   ],
+   [
+    "zu Hause",
+    "en casa"
+   ],
+   [
+    "mit dem Zug",
+    "en tren"
+   ],
+   [
+    "aus Berlin",
+    "de Berlín"
+   ],
+   [
+    "vom Bahnhof",
+    "del tren / de la estación"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "to Madrid",
+    "a Madrid"
+   ],
+   [
+    "to the beach",
+    "a la playa"
+   ],
+   [
+    "at home",
+    "en casa"
+   ],
+   [
+    "by train",
+    "en tren"
+   ],
+   [
+    "from Berlin",
+    "de Berlín"
+   ],
+   [
+    "from the station",
+    "de la estación"
+   ]
+  ],
+  "intro_de": [
+   "Drei kleine Wörter, die in fast jedem Satz stecken. Mit drei Fragen – wohin, wo, woher – triffst du fast immer die richtige Präposition."
+  ],
+  "intro_en": [
+   "Three little words that appear in almost every sentence. Ask three questions – where to, where, where from – and you’ll pick the right one almost every time."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Frage",
+     "Präposition",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "wohin?",
+      "*a*",
+      "*Vamos a la playa.*"
+     ],
+     [
+      "wo?",
+      "*en*",
+      "*Vivo en Valencia.*"
+     ],
+     [
+      "womit? (Fahrzeug)",
+      "*en*",
+      "*Voy en coche.*"
+     ],
+     [
+      "woher?",
+      "*de*",
+      "*Soy de Austria.*"
+     ],
+     [
+      "wessen? / aus was?",
+      "*de*",
+      "*la casa de Juan, una mesa de madera*"
+     ],
+     [
+      "Uhrzeit",
+      "*a*",
+      "*a las tres*"
+     ]
+    ]
+   },
+   "Zusammenziehen: *a + el = al* (*Voy al cine*), *de + el = del* (*Vengo del trabajo*). Mit *la* nie: *a la playa, de la oficina*. Zu Fuß heißt *a pie*, nicht *en pie*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Question",
+     "Preposition",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "where to?",
+      "*a*",
+      "*Vamos a la playa.*"
+     ],
+     [
+      "where?",
+      "*en*",
+      "*Vivo en Valencia.*"
+     ],
+     [
+      "by what? (vehicle)",
+      "*en*",
+      "*Voy en coche.*"
+     ],
+     [
+      "where from?",
+      "*de*",
+      "*Soy de Irlanda.*"
+     ],
+     [
+      "whose? / made of?",
+      "*de*",
+      "*la casa de Juan, una mesa de madera*"
+     ],
+     [
+      "time",
+      "*a*",
+      "*a las tres*"
+     ]
+    ]
+   },
+   "Contractions: *a + el = al* (*Voy al cine*), *de + el = del* (*Vengo del trabajo*). Never with *la*: *a la playa, de la oficina*. On foot is *a pie*, not *en pie*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Mañana voy ___ Barcelona.",
+    "loesung": "a",
+    "optionen": [
+     "a",
+     "en",
+     "de"
+    ],
+    "de": "Morgen fahre ich nach Barcelona.",
+    "en": "Tomorrow I’m going to Barcelona.",
+    "warum_de": "Richtung → *a*.",
+    "warum_en": "Direction → *a*."
+   },
+   {
+    "satz": "Vivo ___ un piso pequeño.",
+    "loesung": "en",
+    "optionen": [
+     "en",
+     "a",
+     "de"
+    ],
+    "de": "Ich wohne in einer kleinen Wohnung.",
+    "en": "I live in a small flat.",
+    "warum_de": "Ort → *en*.",
+    "warum_en": "Location → *en*."
+   },
+   {
+    "satz": "Soy ___ Alemania.",
+    "loesung": "de",
+    "optionen": [
+     "de",
+     "en",
+     "a"
+    ],
+    "de": "Ich komme aus Deutschland.",
+    "en": "I’m from Germany.",
+    "warum_de": "Herkunft → *de*.",
+    "warum_en": "Origin → *de*."
+   },
+   {
+    "satz": "Vamos ___ cine esta noche.",
+    "loesung": "al",
+    "optionen": [
+     "al",
+     "a el",
+     "en el"
+    ],
+    "de": "Wir gehen heute Abend ins Kino.",
+    "en": "We’re going to the cinema tonight.",
+    "warum_de": "*a + el = al*.",
+    "warum_en": "*a + el = al*."
+   },
+   {
+    "satz": "Voy al trabajo ___ metro.",
+    "loesung": "en",
+    "optionen": [
+     "en",
+     "a",
+     "de"
+    ],
+    "de": "Ich fahre mit der Metro zur Arbeit.",
+    "en": "I take the metro to work.",
+    "warum_de": "Verkehrsmittel → *en*.",
+    "warum_en": "Transport → *en*."
+   },
+   {
+    "satz": "Este es el coche ___ mi hermano.",
+    "loesung": "de",
+    "optionen": [
+     "de",
+     "a",
+     "en"
+    ],
+    "de": "Das ist das Auto meines Bruders.",
+    "en": "This is my brother’s car.",
+    "warum_de": "Zugehörigkeit → *de*.",
+    "warum_en": "Possession → *de*."
+   },
+   {
+    "satz": "Vengo ___ supermercado.",
+    "loesung": "del",
+    "optionen": [
+     "del",
+     "de el",
+     "al"
+    ],
+    "de": "Ich komme vom Supermarkt.",
+    "en": "I’m coming from the supermarket.",
+    "warum_de": "*de + el = del*.",
+    "warum_en": "*de + el = del*."
+   },
+   {
+    "satz": "La clase empieza ___ las diez.",
+    "loesung": "a",
+    "optionen": [
+     "a",
+     "en",
+     "de"
+    ],
+    "de": "Der Unterricht beginnt um zehn.",
+    "en": "The class starts at ten.",
+    "warum_de": "Uhrzeit → *a las …*",
+    "warum_en": "Time → *a las …*"
+   },
+   {
+    "satz": "Estamos ___ la playa.",
+    "loesung": "en",
+    "optionen": [
+     "en",
+     "a",
+     "de"
+    ],
+    "de": "Wir sind am Strand.",
+    "en": "We’re at the beach.",
+    "warum_de": "Ort (wo?) → *en*.",
+    "warum_en": "Location (where?) → *en*."
+   },
+   {
+    "satz": "¿Vamos ___ pie o en taxi?",
+    "loesung": "a",
+    "optionen": [
+     "a",
+     "en",
+     "de"
+    ],
+    "de": "Gehen wir zu Fuß oder nehmen wir ein Taxi?",
+    "en": "Shall we walk or take a taxi?",
+    "warum_de": "Feste Wendung: *a pie*.",
+    "warum_en": "Fixed phrase: *a pie*."
+   },
+   {
+    "satz": "Una camiseta ___ algodón.",
+    "loesung": "de",
+    "optionen": [
+     "de",
+     "en",
+     "a"
+    ],
+    "de": "Ein T-Shirt aus Baumwolle.",
+    "en": "A cotton T-shirt.",
+    "warum_de": "Material → *de*.",
+    "warum_en": "Material → *de*."
+   },
+   {
+    "satz": "Llegamos ___ aeropuerto a las seis.",
+    "loesung": "al",
+    "optionen": [
+     "al",
+     "en el",
+     "del"
+    ],
+    "de": "Wir kommen um sechs am Flughafen an.",
+    "en": "We arrive at the airport at six.",
+    "warum_de": "*llegar a* + Ziel: *al aeropuerto*.",
+    "warum_en": "*llegar a* + destination: *al aeropuerto*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutze ich a, wann en?",
+    "*a* bei Bewegung zu einem Ziel (*Voy a Madrid*), *en* beim Ort, an dem man ist (*Estoy en Madrid*)."
+   ],
+   [
+    "Wann wird a el zu al?",
+    "Immer, wenn *a* auf den männlichen Artikel *el* trifft: *al cine, al médico*. Bei Eigennamen wie *El Salvador* nicht."
+   ],
+   [
+    "Warum „llegar a“ und nicht „llegar en“?",
+    "*llegar* drückt eine Bewegung zum Ziel aus, deshalb *a*: *Llegamos a Sevilla.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use a and when en?",
+    "*a* for movement towards a destination (*Voy a Madrid*), *en* for where you are (*Estoy en Madrid*)."
+   ],
+   [
+    "When does a el become al?",
+    "Whenever *a* meets the masculine article *el*: *al cine, al médico*. Not with proper names like *El Salvador*."
+   ],
+   [
+    "Why “llegar a” and not “llegar en”?",
+    "*llegar* expresses arriving at a destination, so it takes *a*: *Llegamos a Sevilla.*"
+   ]
+  ]
  }
 ]
