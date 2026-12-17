@@ -30,7 +30,7 @@ from verlinkung import heute, weiter as weiter_wahl, kontextlinks, bericht  # no
 e = html.escape
 
 LOGO_HAB = '<svg viewBox="0 0 44 44" width="24" height="24"><path d="M8 5h28a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H19l-8 7v-7H8a6 6 0 0 1-6-6V11a6 6 0 0 1 6-6z" fill="#fff"/><path d="M22 9.5c1 4 2.1 5.1 6.1 6.1-4 1-5.1 2.1-6.1 6.1-1-4-2.1-5.1-6.1-6.1 4-1 5.1-2.1 6.1-6.1z" fill="#ff6c00"/><circle cx="32.5" cy="12" r="2.1" fill="#ff9a40"/></svg>'
-LOGO_DVG = '<svg viewBox="0 0 44 44" width="26" height="26"><path fill="#ffc800" fill-rule="evenodd" d="M15 8h19.5v20H38v11h-6.5v-5h-19v5H6V28h3.5c3-4.5 5-11 5.5-20zm5.8 6c-.4 5.2-1.7 10-3.7 14h10.9V14z"/></svg>'
+LOGO_DVG = '<svg viewBox="0 0 44 44" width="26" height="26"><defs><linearGradient id="dvg-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#ffb300"/></linearGradient></defs><path fill="url(#dvg-gold)" fill-rule="evenodd" d="M15 8h19.5v20H38v11h-6.5v-5h-19v5H6V28h3.5c3-4.5 5-11 5.5-20zm5.8 6c-.4 5.2-1.7 10-3.7 14h10.9V14z"/></svg>'
 
 SEITEN = {
     "habloo-de": dict(sprache="es", ui="de", marke="Habloo", domain="https://habloo.de", logo=LOGO_HAB,
@@ -39,7 +39,7 @@ SEITEN = {
                       web="/?utm_source=habloo.de&utm_medium={m}&utm_campaign={k}", ios="https://apps.apple.com/de/app/habloo/id6828830288",
                       play="https://play.google.com/store/apps/details?id=de.habloo.app", quelle="habloo.de"),
     "davaigo-de": dict(sprache="ru", ui="de", marke="Davaigo", domain="https://davaigo.de", logo=LOGO_DVG,
-                       farbe="#7c3aed", dunkel="#5b21b6", text="#241338", grund="#f5f2fb", zart="#efe7fd", gedimmt="#6b5b7b", logo_grund="#241338",
+                       farbe="#7c3aed", dunkel="#5b21b6", text="#241338", grund="#f5f2fb", zart="#efe7fd", gedimmt="#6b5b7b", logo_grund="linear-gradient(135deg,#8b5cf6,#6d28d9)",
                        pfad={"vokabeln": "/vokabeln/", "uebungen": "/uebungen/"}, slash=True, ratgeber="/ratgeber/",
                        web="/?utm_source=davaigo.de&utm_medium={m}&utm_campaign={k}", ios="https://apps.apple.com/de/app/davaigo-russisch-lernen/id6831131582",
                        play="https://play.google.com/store/apps/details?id=de.davaigo.app", quelle="davaigo.de"),
@@ -49,7 +49,7 @@ SEITEN = {
                        web="https://app.habloo.net/?utm_source=habloo.net&utm_medium={m}&utm_campaign={k}", ios="https://apps.apple.com/app/id6828830288",
                        play="https://play.google.com/store/apps/details?id=de.habloo.app", quelle="habloo.net"),
     "davaigo-com": dict(sprache="ru", ui="en", marke="Davaigo", domain="https://davaigo.com", logo=LOGO_DVG,
-                        farbe="#7c3aed", dunkel="#5b21b6", text="#241338", grund="#f5f2fb", zart="#efe7fd", gedimmt="#6b5b7b", logo_grund="#241338",
+                        farbe="#7c3aed", dunkel="#5b21b6", text="#241338", grund="#f5f2fb", zart="#efe7fd", gedimmt="#6b5b7b", logo_grund="linear-gradient(135deg,#8b5cf6,#6d28d9)",
                         pfad={"vokabeln": "/blog/russian-vocabulary/", "uebungen": "/blog/russian-exercises/"}, slash=True, ratgeber="/blog/",
                         web="https://app.davaigo.com/?utm_source=davaigo.com&utm_medium={m}&utm_campaign={k}", ios="https://apps.apple.com/app/id6831131582",
                         play="https://play.google.com/store/apps/details?id=de.davaigo.app", quelle="davaigo.com"),
