@@ -195,6 +195,14 @@ export function Datenschutz({ onZurueck }) {
         drittland={t("rt3.usaAbgesichertUeber")}
       />
       <Empfaenger
+        name="Klarwerk Apps (Besucherzählung)"
+        zweck={t("rt3.kappsZweck")}
+        daten={t("rt3.kappsDaten")}
+        sitz={t("rt3.kappsSitz")}
+        grundlage={t("rt3.kappsGrundlage")}
+        drittland={t("rt3.kappsDrittland")}
+      />
+      <Empfaenger
         name="Google Analytics"
         zweck={t("rt3.anonymeReichweitenmessungWie")}
         daten={t("rt3.gekuerzteIpAdresse")}
