@@ -8290,5 +8290,1479 @@
     "*llegar* expresses arriving at a destination, so it takes *a*: *Llegamos a Sevilla.*"
    ]
   ]
+ },
+ {
+  "id": "imperfecto-1",
+  "thema": "vergangenheit",
+  "niveau": "A2",
+  "ab_de": "2027-06-04",
+  "ab_en": "2027-06-04",
+  "slug_de": "imperfecto-uebung",
+  "slug_en": "spanish-imperfect-exercise",
+  "stichworte_de": [
+   "Imperfecto",
+   "Imperfekt Spanisch"
+  ],
+  "stichworte_en": [
+   "Spanish imperfect",
+   "imperfecto"
+  ],
+  "titel_de": "Das spanische Imperfecto – Übung mit Lösungen",
+  "titel_en": "The Spanish imperfect – exercise with answers",
+  "kurz_titel_de": "Das Imperfecto",
+  "kurz_titel_en": "The imperfect",
+  "seitentitel_de": "Imperfecto Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Imperfect Exercise with Answers (A2)",
+  "beschreibung_de": "Hablaba, comía, era: wie du das spanische Imperfecto bildest, wann du es benutzt und die nur drei unregelmäßigen Verben – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Hablaba, comía, era: how to form the Spanish imperfect, when to use it and its only three irregular verbs – with 12 practice sentences and answers.",
+  "kurz_de": "Das Imperfecto beschreibt **Gewohnheiten, Zustände und Hintergründe** in der Vergangenheit: *De niño jugaba al fútbol.* -ar-Verben enden auf **-aba**, -er/-ir-Verben auf **-ía**. Nur drei Verben sind unregelmäßig: **ser (era), ir (iba), ver (veía)**.",
+  "kurz_en": "The imperfect describes **habits, states and background** in the past: *De niño jugaba al fútbol.* -ar verbs end in **-aba**, -er/-ir verbs in **-ía**. Only three verbs are irregular: **ser (era), ir (iba), ver (veía)**.",
+  "bild_titel_de": "Das Imperfecto",
+  "bild_titel_en": "The imperfect",
+  "bild_unter_de": "Früher war das so",
+  "bild_unter_en": "How things used to be",
+  "bild_alt_de": "Infografik: Bildung des spanischen Imperfecto mit Beispielen",
+  "bild_alt_en": "Infographic: forming the Spanish imperfect with examples",
+  "tafel_de": [
+   [
+    "ich sprach (immer)",
+    "hablaba"
+   ],
+   [
+    "du aßt",
+    "comías"
+   ],
+   [
+    "er lebte",
+    "vivía"
+   ],
+   [
+    "wir waren",
+    "éramos"
+   ],
+   [
+    "sie gingen",
+    "iban"
+   ],
+   [
+    "ich sah",
+    "veía"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I used to speak",
+    "hablaba"
+   ],
+   [
+    "you used to eat",
+    "comías"
+   ],
+   [
+    "he used to live",
+    "vivía"
+   ],
+   [
+    "we were",
+    "éramos"
+   ],
+   [
+    "they used to go",
+    "iban"
+   ],
+   [
+    "I used to see",
+    "veía"
+   ]
+  ],
+  "intro_de": [
+   "*Cuando era pequeño, vivíamos en un pueblo …* – so beginnen fast alle Erinnerungen auf Spanisch. Das Imperfecto ist die Zeit für „früher“, für Beschreibungen und für alles, was gerade im Gange war."
+  ],
+  "intro_en": [
+   "*Cuando era pequeño, vivíamos en un pueblo …* – almost every Spanish childhood memory starts like this. The imperfect is the tense for “back then”, for descriptions and for anything that was going on."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "hablar",
+     "comer / vivir",
+     "ser",
+     "ir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*hablaba*",
+      "*comía / vivía*",
+      "*era*",
+      "*iba*"
+     ],
+     [
+      "tú",
+      "*hablabas*",
+      "*comías / vivías*",
+      "*eras*",
+      "*ibas*"
+     ],
+     [
+      "él / ella",
+      "*hablaba*",
+      "*comía / vivía*",
+      "*era*",
+      "*iba*"
+     ],
+     [
+      "nosotros",
+      "*hablábamos*",
+      "*comíamos / vivíamos*",
+      "*éramos*",
+      "*íbamos*"
+     ],
+     [
+      "vosotros",
+      "*hablabais*",
+      "*comíais / vivíais*",
+      "*erais*",
+      "*ibais*"
+     ],
+     [
+      "ellos",
+      "*hablaban*",
+      "*comían / vivían*",
+      "*eran*",
+      "*iban*"
+     ]
+    ]
+   },
+   "Typische Signalwörter: *antes* (früher), *siempre*, *todos los días*, *de niño/a*, *normalmente*. Die ich- und er-Form sind gleich – der Zusammenhang zeigt, wer gemeint ist."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "hablar",
+     "comer / vivir",
+     "ser",
+     "ir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*hablaba*",
+      "*comía / vivía*",
+      "*era*",
+      "*iba*"
+     ],
+     [
+      "tú",
+      "*hablabas*",
+      "*comías / vivías*",
+      "*eras*",
+      "*ibas*"
+     ],
+     [
+      "él / ella",
+      "*hablaba*",
+      "*comía / vivía*",
+      "*era*",
+      "*iba*"
+     ],
+     [
+      "nosotros",
+      "*hablábamos*",
+      "*comíamos / vivíamos*",
+      "*éramos*",
+      "*íbamos*"
+     ],
+     [
+      "vosotros",
+      "*hablabais*",
+      "*comíais / vivíais*",
+      "*erais*",
+      "*ibais*"
+     ],
+     [
+      "ellos",
+      "*hablaban*",
+      "*comían / vivían*",
+      "*eran*",
+      "*iban*"
+     ]
+    ]
+   },
+   "Signal words: *antes* (before, used to), *siempre*, *todos los días*, *de niño/a* (as a child), *normalmente*. The I and he/she forms are identical – context tells you who’s meant."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "De niño, ___ al fútbol todos los días. (jugar)",
+    "loesung": "jugaba",
+    "optionen": [
+     "jugaba",
+     "jugué",
+     "juego"
+    ],
+    "de": "Als Kind spielte ich jeden Tag Fußball.",
+    "en": "As a child I played football every day.",
+    "warum_de": "Gewohnheit: -ar → *-aba*.",
+    "warum_en": "Habit: -ar → *-aba*."
+   },
+   {
+    "satz": "Antes mis abuelos ___ en el campo. (vivir)",
+    "loesung": "vivían",
+    "optionen": [
+     "vivían",
+     "vivieron",
+     "vivaban"
+    ],
+    "de": "Früher lebten meine Großeltern auf dem Land.",
+    "en": "My grandparents used to live in the countryside.",
+    "warum_de": "-ir → *-ían*.",
+    "warum_en": "-ir → *-ían*."
+   },
+   {
+    "satz": "Cuando ___ pequeña, tenía un perro. (ser)",
+    "loesung": "era",
+    "optionen": [
+     "era",
+     "fue",
+     "estaba"
+    ],
+    "de": "Als ich klein war, hatte ich einen Hund.",
+    "en": "When I was little, I had a dog.",
+    "warum_de": "Unregelmäßig: *ser → era*.",
+    "warum_en": "Irregular: *ser → era*."
+   },
+   {
+    "satz": "Todos los veranos ___ a la playa. (ir, nosotros)",
+    "loesung": "íbamos",
+    "optionen": [
+     "íbamos",
+     "fuimos",
+     "iríamos"
+    ],
+    "de": "Jeden Sommer fuhren wir an den Strand.",
+    "en": "Every summer we went to the beach.",
+    "warum_de": "Unregelmäßig: *ir → íbamos*.",
+    "warum_en": "Irregular: *ir → íbamos*."
+   },
+   {
+    "satz": "Mi madre siempre ___ paella los domingos. (hacer)",
+    "loesung": "hacía",
+    "optionen": [
+     "hacía",
+     "hizo",
+     "hacaba"
+    ],
+    "de": "Meine Mutter machte sonntags immer Paella.",
+    "en": "My mother always made paella on Sundays.",
+    "warum_de": "-er → *-ía*.",
+    "warum_en": "-er → *-ía*."
+   },
+   {
+    "satz": "¿Qué ___ tú de niño? (ver)",
+    "loesung": "veías",
+    "optionen": [
+     "veías",
+     "viste",
+     "vías"
+    ],
+    "de": "Was hast du als Kind geschaut?",
+    "en": "What did you watch as a kid?",
+    "warum_de": "Unregelmäßig: *ver → veías*.",
+    "warum_en": "Irregular: *ver → veías*."
+   },
+   {
+    "satz": "La casa ___ grande y tenía un jardín. (ser)",
+    "loesung": "era",
+    "optionen": [
+     "era",
+     "fue",
+     "estuvo"
+    ],
+    "de": "Das Haus war groß und hatte einen Garten.",
+    "en": "The house was big and had a garden.",
+    "warum_de": "Beschreibung in der Vergangenheit.",
+    "warum_en": "Description in the past."
+   },
+   {
+    "satz": "Mientras yo ___, sonó el teléfono. (cocinar)",
+    "loesung": "cocinaba",
+    "optionen": [
+     "cocinaba",
+     "cociné",
+     "cocino"
+    ],
+    "de": "Während ich kochte, klingelte das Telefon.",
+    "en": "While I was cooking, the phone rang.",
+    "warum_de": "Laufende Handlung im Hintergrund.",
+    "warum_en": "Ongoing background action."
+   },
+   {
+    "satz": "Antes no me ___ el café. (gustar)",
+    "loesung": "gustaba",
+    "optionen": [
+     "gustaba",
+     "gustó",
+     "gusto"
+    ],
+    "de": "Früher mochte ich keinen Kaffee.",
+    "en": "I didn’t use to like coffee.",
+    "warum_de": "Zustand früher: *gustaba*.",
+    "warum_en": "Past state: *gustaba*."
+   },
+   {
+    "satz": "Normalmente mis hermanos y yo ___ en bici al colegio. (ir)",
+    "loesung": "íbamos",
+    "optionen": [
+     "íbamos",
+     "fuimos",
+     "vamos"
+    ],
+    "de": "Normalerweise fuhren meine Geschwister und ich mit dem Rad zur Schule.",
+    "en": "My siblings and I usually cycled to school.",
+    "warum_de": "Gewohnheit + *ir* unregelmäßig.",
+    "warum_en": "Habit + irregular *ir*."
+   },
+   {
+    "satz": "Hacía sol y ___ mucha gente en la calle. (haber)",
+    "loesung": "había",
+    "optionen": [
+     "había",
+     "hubo",
+     "habían"
+    ],
+    "de": "Die Sonne schien und es waren viele Leute auf der Straße.",
+    "en": "It was sunny and there were lots of people out.",
+    "warum_de": "*hay* → *había*, immer Singular.",
+    "warum_en": "*hay* → *había*, always singular."
+   },
+   {
+    "satz": "Mi abuelo ___ tres idiomas. (hablar)",
+    "loesung": "hablaba",
+    "optionen": [
+     "hablaba",
+     "habló",
+     "hablía"
+    ],
+    "de": "Mein Großvater sprach drei Sprachen.",
+    "en": "My grandfather spoke three languages.",
+    "warum_de": "Dauerzustand: *-aba*.",
+    "warum_en": "Lasting state: *-aba*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutze ich das Imperfecto?",
+    "Für Gewohnheiten (*siempre jugaba*), Beschreibungen (*era grande*) und laufende Handlungen im Hintergrund (*mientras cocinaba*)."
+   ],
+   [
+    "Welche Verben sind im Imperfecto unregelmäßig?",
+    "Nur drei: *ser (era), ir (iba), ver (veía)*."
+   ],
+   [
+    "Was ist der Unterschied zum Indefinido?",
+    "Das Indefinido erzählt abgeschlossene Ereignisse (*ayer fui*), das Imperfecto beschreibt den Rahmen oder Gewohnheiten (*antes iba*)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use the imperfect?",
+    "For habits (*siempre jugaba*), descriptions (*era grande*) and ongoing background actions (*mientras cocinaba*)."
+   ],
+   [
+    "Which verbs are irregular in the imperfect?",
+    "Just three: *ser (era), ir (iba), ver (veía)*."
+   ],
+   [
+    "How is it different from the preterite?",
+    "The preterite tells completed events (*ayer fui*); the imperfect describes the setting or habits (*antes iba*)."
+   ]
+  ]
+ },
+ {
+  "id": "indef-imperf-1",
+  "thema": "vergangenheit",
+  "niveau": "B1",
+  "ab_de": "2027-06-11",
+  "ab_en": "2027-06-11",
+  "slug_de": "indefinido-oder-imperfecto-uebung",
+  "slug_en": "preterite-vs-imperfect-exercise",
+  "stichworte_de": [
+   "Indefinido oder Imperfecto",
+   "Vergangenheit Spanisch"
+  ],
+  "stichworte_en": [
+   "preterite vs imperfect",
+   "Spanish past tenses"
+  ],
+  "titel_de": "Indefinido oder Imperfecto? – Übung mit Lösungen",
+  "titel_en": "Preterite or imperfect? – exercise with answers",
+  "kurz_titel_de": "Indefinido oder Imperfecto?",
+  "kurz_titel_en": "Preterite or imperfect?",
+  "seitentitel_de": "Indefinido oder Imperfecto Übung mit Lösungen (B1)",
+  "seitentitel_en": "Preterite vs Imperfect Exercise with Answers (B1)",
+  "beschreibung_de": "Fui oder iba? Hablé oder hablaba? Die Faustregeln für Indefinido und Imperfecto – mit 12 Übungssätzen aus dem Alltag und Lösungen.",
+  "beschreibung_en": "Fui or iba? Hablé or hablaba? Rules of thumb for the preterite and imperfect – with 12 everyday practice sentences and answers.",
+  "kurz_de": "Das **Indefinido** erzählt, was passiert ist – einmalig, abgeschlossen, Schritt für Schritt: *Ayer fui al cine.* Das **Imperfecto** beschreibt den Rahmen: Gewohnheiten, Zustände, was gerade lief: *Llovía y hacía frío.* Unterbricht etwas eine laufende Handlung, steht die Unterbrechung im Indefinido.",
+  "kurz_en": "The **preterite** tells what happened – once, completed, step by step: *Ayer fui al cine.* The **imperfect** describes the setting: habits, states, what was going on: *Llovía y hacía frío.* When something interrupts an ongoing action, the interruption takes the preterite.",
+  "bild_titel_de": "Indefinido oder Imperfecto?",
+  "bild_titel_en": "Preterite or imperfect?",
+  "bild_unter_de": "Ereignis oder Hintergrund?",
+  "bild_unter_en": "Event or background?",
+  "bild_alt_de": "Infografik: Unterschied zwischen Indefinido und Imperfecto",
+  "bild_alt_en": "Infographic: difference between preterite and imperfect",
+  "tafel_de": [
+   [
+    "gestern ging ich",
+    "ayer fui"
+   ],
+   [
+    "früher ging ich",
+    "antes iba"
+   ],
+   [
+    "es regnete (Rahmen)",
+    "llovía"
+   ],
+   [
+    "dann rief sie an",
+    "entonces llamó"
+   ],
+   [
+    "ich schlief, als …",
+    "dormía cuando …"
+   ],
+   [
+    "drei Jahre lang lebte ich",
+    "viví tres años"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "yesterday I went",
+    "ayer fui"
+   ],
+   [
+    "I used to go",
+    "antes iba"
+   ],
+   [
+    "it was raining (setting)",
+    "llovía"
+   ],
+   [
+    "then she called",
+    "entonces llamó"
+   ],
+   [
+    "I was sleeping when …",
+    "dormía cuando …"
+   ],
+   [
+    "I lived for three years",
+    "viví tres años"
+   ]
+  ],
+  "intro_de": [
+   "Stell dir einen Film vor: Das Imperfecto ist die Kulisse – Wetter, Stimmung, was alle gerade tun. Das Indefinido ist die Handlung – was plötzlich passiert und die Geschichte vorantreibt."
+  ],
+  "intro_en": [
+   "Think of a film: the imperfect is the set – the weather, the mood, what everyone is doing. The preterite is the plot – what suddenly happens and moves the story on."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Indefinido",
+     "Imperfecto"
+    ],
+    "tabelle": [
+     [
+      "einmalige, abgeschlossene Handlung: *Ayer comí paella.*",
+      "Gewohnheit: *Los domingos comía paella.*"
+     ],
+     [
+      "Abfolge: *Llegué, cené y me acosté.*",
+      "Beschreibung: *Era alto y tenía barba.*"
+     ],
+     [
+      "Unterbrechung: *… cuando sonó el teléfono.*",
+      "laufende Handlung: *Dormía …*"
+     ],
+     [
+      "feste Dauer: *Viví dos años en Lima.*",
+      "Uhrzeit, Alter: *Eran las diez. Tenía 20 años.*"
+     ],
+     [
+      "Signalwörter: *ayer, el lunes, en 2020, de repente*",
+      "Signalwörter: *antes, siempre, todos los días, mientras*"
+     ]
+    ]
+   },
+   "Die Formen beider Zeiten übst du einzeln in der [Indefinido-Übung](/uebungen/indefinido-uebung/) und der [Imperfecto-Übung](/uebungen/imperfecto-uebung/)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Preterite",
+     "Imperfect"
+    ],
+    "tabelle": [
+     [
+      "single, completed action: *Ayer comí paella.*",
+      "habit: *Los domingos comía paella.*"
+     ],
+     [
+      "sequence: *Llegué, cené y me acosté.*",
+      "description: *Era alto y tenía barba.*"
+     ],
+     [
+      "interruption: *… cuando sonó el teléfono.*",
+      "ongoing action: *Dormía …*"
+     ],
+     [
+      "fixed duration: *Viví dos años en Lima.*",
+      "time, age: *Eran las diez. Tenía 20 años.*"
+     ],
+     [
+      "signal words: *ayer, el lunes, en 2020, de repente*",
+      "signal words: *antes, siempre, todos los días, mientras*"
+     ]
+    ]
+   },
+   "Practise the forms separately in the [preterite exercise](/spanish-exercises/spanish-preterite-exercise) and the [imperfect exercise](/spanish-exercises/spanish-imperfect-exercise)."
+  ],
+  "aufgabe_de": "Indefinido oder Imperfecto? Wähle die passende Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Preterite or imperfect? Choose the right form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Ayer ___ al cine con Marta. (ir)",
+    "loesung": "fui",
+    "optionen": [
+     "fui",
+     "iba"
+    ],
+    "de": "Gestern war ich mit Marta im Kino.",
+    "en": "Yesterday I went to the cinema with Marta.",
+    "warum_de": "*ayer* + einmaliges Ereignis → Indefinido.",
+    "warum_en": "*ayer* + single event → preterite."
+   },
+   {
+    "satz": "De pequeño ___ al cine todos los sábados. (ir)",
+    "loesung": "iba",
+    "optionen": [
+     "iba",
+     "fui"
+    ],
+    "de": "Als Kind ging ich jeden Samstag ins Kino.",
+    "en": "As a kid I went to the cinema every Saturday.",
+    "warum_de": "Gewohnheit → Imperfecto.",
+    "warum_en": "Habit → imperfect."
+   },
+   {
+    "satz": "___ las once cuando llegamos al hotel. (ser)",
+    "loesung": "Eran",
+    "optionen": [
+     "Eran",
+     "Fueron"
+    ],
+    "de": "Es war elf Uhr, als wir im Hotel ankamen.",
+    "en": "It was eleven when we got to the hotel.",
+    "warum_de": "Uhrzeit → Imperfecto.",
+    "warum_en": "Time of day → imperfect."
+   },
+   {
+    "satz": "Dormía tranquilamente cuando ___ el teléfono. (sonar)",
+    "loesung": "sonó",
+    "optionen": [
+     "sonó",
+     "sonaba"
+    ],
+    "de": "Ich schlief ruhig, als das Telefon klingelte.",
+    "en": "I was sleeping peacefully when the phone rang.",
+    "warum_de": "Unterbrechung → Indefinido.",
+    "warum_en": "Interruption → preterite."
+   },
+   {
+    "satz": "Mientras mi padre ___, yo ponía la mesa. (cocinar)",
+    "loesung": "cocinaba",
+    "optionen": [
+     "cocinaba",
+     "cocinó"
+    ],
+    "de": "Während mein Vater kochte, deckte ich den Tisch.",
+    "en": "While my father cooked, I laid the table.",
+    "warum_de": "Zwei gleichzeitige Hintergrundhandlungen → Imperfecto.",
+    "warum_en": "Two simultaneous background actions → imperfect."
+   },
+   {
+    "satz": "En 2019 ___ dos años en México. (vivir)",
+    "loesung": "viví",
+    "optionen": [
+     "viví",
+     "vivía"
+    ],
+    "de": "2019 habe ich für zwei Jahre in Mexiko gelebt.",
+    "en": "In 2019 I went to live in Mexico for two years.",
+    "warum_de": "Feste, abgeschlossene Dauer → Indefinido.",
+    "warum_en": "Fixed, completed duration → preterite."
+   },
+   {
+    "satz": "La playa ___ preciosa y no había nadie. (estar)",
+    "loesung": "estaba",
+    "optionen": [
+     "estaba",
+     "estuvo"
+    ],
+    "de": "Der Strand war wunderschön und niemand war da.",
+    "en": "The beach was lovely and there was nobody there.",
+    "warum_de": "Beschreibung → Imperfecto.",
+    "warum_en": "Description → imperfect."
+   },
+   {
+    "satz": "Llegué a casa, ___ y me acosté. (cenar)",
+    "loesung": "cené",
+    "optionen": [
+     "cené",
+     "cenaba"
+    ],
+    "de": "Ich kam nach Hause, aß zu Abend und ging ins Bett.",
+    "en": "I got home, had dinner and went to bed.",
+    "warum_de": "Abfolge von Ereignissen → Indefinido.",
+    "warum_en": "Sequence of events → preterite."
+   },
+   {
+    "satz": "Cuando ___ veinte años, me mudé a Madrid. (tener)",
+    "loesung": "tenía",
+    "optionen": [
+     "tenía",
+     "tuve"
+    ],
+    "de": "Als ich zwanzig war, zog ich nach Madrid.",
+    "en": "When I was twenty, I moved to Madrid.",
+    "warum_de": "Alter → Imperfecto.",
+    "warum_en": "Age → imperfect."
+   },
+   {
+    "satz": "De repente ___ a llover. (empezar)",
+    "loesung": "empezó",
+    "optionen": [
+     "empezó",
+     "empezaba"
+    ],
+    "de": "Plötzlich fing es an zu regnen.",
+    "en": "Suddenly it started to rain.",
+    "warum_de": "*de repente* → Indefinido.",
+    "warum_en": "*de repente* → preterite."
+   },
+   {
+    "satz": "Antes no ___ nada de español. (saber)",
+    "loesung": "sabía",
+    "optionen": [
+     "sabía",
+     "supe"
+    ],
+    "de": "Früher konnte ich kein Spanisch.",
+    "en": "I didn’t use to know any Spanish.",
+    "warum_de": "Zustand früher → Imperfecto.",
+    "warum_en": "Past state → imperfect."
+   },
+   {
+    "satz": "El sábado pasado ___ una fiesta en casa de Luis. (haber)",
+    "loesung": "hubo",
+    "optionen": [
+     "hubo",
+     "había"
+    ],
+    "de": "Letzten Samstag gab es eine Party bei Luis.",
+    "en": "Last Saturday there was a party at Luis’s.",
+    "warum_de": "Ereignis an einem Zeitpunkt → *hubo*.",
+    "warum_en": "Event at a point in time → *hubo*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann nehme ich Indefinido, wann Imperfecto?",
+    "Indefinido für abgeschlossene Ereignisse und Abfolgen, Imperfecto für Gewohnheiten, Beschreibungen, Uhrzeit, Alter und laufende Handlungen."
+   ],
+   [
+    "Was ist, wenn eine Handlung eine andere unterbricht?",
+    "Die laufende Handlung steht im Imperfecto, die Unterbrechung im Indefinido: *Dormía cuando sonó el teléfono.*"
+   ],
+   [
+    "Gibt es Signalwörter?",
+    "Ja: *ayer, de repente, el lunes* → meist Indefinido; *antes, siempre, mientras, todos los días* → meist Imperfecto."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use the preterite and when the imperfect?",
+    "Preterite for completed events and sequences; imperfect for habits, descriptions, time, age and ongoing actions."
+   ],
+   [
+    "What if one action interrupts another?",
+    "The ongoing action takes the imperfect, the interruption the preterite: *Dormía cuando sonó el teléfono.*"
+   ],
+   [
+    "Are there signal words?",
+    "Yes: *ayer, de repente, el lunes* → usually preterite; *antes, siempre, mientras, todos los días* → usually imperfect."
+   ]
+  ]
+ },
+ {
+  "id": "le-les-1",
+  "thema": "pronomen",
+  "niveau": "A2",
+  "ab_de": "2027-06-18",
+  "ab_en": "2027-06-18",
+  "slug_de": "le-les-uebung",
+  "slug_en": "spanish-indirect-object-pronouns-exercise",
+  "stichworte_de": [
+   "le les",
+   "indirekte Objektpronomen"
+  ],
+  "stichworte_en": [
+   "Spanish indirect object pronouns",
+   "le and les"
+  ],
+  "titel_de": "Indirekte Objektpronomen: me, te, le, les – Übung mit Lösungen",
+  "titel_en": "Spanish indirect object pronouns: me, te, le, les – exercise with answers",
+  "kurz_titel_de": "me, te, le, nos, les",
+  "kurz_titel_en": "me, te, le, nos, les",
+  "seitentitel_de": "le und les Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Indirect Object Pronouns Exercise (A2)",
+  "beschreibung_de": "Le doy, te escribo, nos dicen: wann du auf Spanisch me, te, le, nos, os und les brauchst und wo sie stehen – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Le doy, te escribo, nos dicen: when to use me, te, le, nos, os and les in Spanish and where they go – with 12 practice sentences and answers.",
+  "kurz_de": "Indirekte Objektpronomen stehen für **wem**: **me** (mir), **te** (dir), **le** (ihm, ihr, Ihnen), **nos** (uns), **os** (euch), **les** (ihnen). Sie stehen vor dem konjugierten Verb: *Le escribo un mensaje.* Oft wird die Person zusätzlich genannt: *Le doy el libro a Ana.*",
+  "kurz_en": "Indirect object pronouns answer **to whom**: **me**, **te** (you), **le** (him, her, you formal), **nos** (us), **os** (you all), **les** (them). They go before the conjugated verb: *Le escribo un mensaje.* The person is often named too: *Le doy el libro a Ana.*",
+  "bild_titel_de": "me, te, le, nos, les",
+  "bild_titel_en": "me, te, le, nos, les",
+  "bild_unter_de": "Wem? → le, les",
+  "bild_unter_en": "To whom? → le, les",
+  "bild_alt_de": "Infografik: spanische indirekte Objektpronomen me, te, le, nos, les",
+  "bild_alt_en": "Infographic: Spanish indirect object pronouns me, te, le, nos, les",
+  "tafel_de": [
+   [
+    "mir",
+    "me"
+   ],
+   [
+    "dir",
+    "te"
+   ],
+   [
+    "ihm / ihr / Ihnen",
+    "le"
+   ],
+   [
+    "uns",
+    "nos"
+   ],
+   [
+    "euch",
+    "os"
+   ],
+   [
+    "ihnen",
+    "les"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "(to) me",
+    "me"
+   ],
+   [
+    "(to) you",
+    "te"
+   ],
+   [
+    "(to) him / her / you formal",
+    "le"
+   ],
+   [
+    "(to) us",
+    "nos"
+   ],
+   [
+    "(to) you all",
+    "os"
+   ],
+   [
+    "(to) them",
+    "les"
+   ]
+  ],
+  "intro_de": [
+   "*¿Me das tu número? ¿Le traigo la cuenta? ¿Les gusta?* – ohne diese kleinen Wörter kommt kein Gespräch aus. Und weil du sie auch für *gustar* brauchst, lohnt sich die Übung doppelt."
+  ],
+  "intro_en": [
+   "*¿Me das tu número? ¿Le traigo la cuenta? ¿Les gusta?* – no conversation works without these little words. And since you need them for *gustar* too, practising them pays off twice."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "Pronomen",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "mir",
+      "*me*",
+      "*Me escribe todos los días.*"
+     ],
+     [
+      "dir",
+      "*te*",
+      "*Te compro un helado.*"
+     ],
+     [
+      "ihm / ihr / Ihnen",
+      "*le*",
+      "*Le doy el libro a Ana.*"
+     ],
+     [
+      "uns",
+      "*nos*",
+      "*Nos explica la regla.*"
+     ],
+     [
+      "euch",
+      "*os*",
+      "*Os mando las fotos.*"
+     ],
+     [
+      "ihnen",
+      "*les*",
+      "*Les digo la verdad.*"
+     ]
+    ]
+   },
+   "Mit Infinitiv oder Gerundium darfst du das Pronomen auch anhängen: *Voy a escribirle.* Die Verbindung mit *gustar* übst du in der [gustar-Übung](/uebungen/gustar-uebung/), die direkten Pronomen in [lo, la, los, las](/uebungen/lo-la-los-las-uebung/)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "Pronoun",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "(to) me",
+      "*me*",
+      "*Me escribe todos los días.*"
+     ],
+     [
+      "(to) you",
+      "*te*",
+      "*Te compro un helado.*"
+     ],
+     [
+      "(to) him / her / you formal",
+      "*le*",
+      "*Le doy el libro a Ana.*"
+     ],
+     [
+      "(to) us",
+      "*nos*",
+      "*Nos explica la regla.*"
+     ],
+     [
+      "(to) you all",
+      "*os*",
+      "*Os mando las fotos.*"
+     ],
+     [
+      "(to) them",
+      "*les*",
+      "*Les digo la verdad.*"
+     ]
+    ]
+   },
+   "With an infinitive or gerund you can also attach the pronoun: *Voy a escribirle.* Practise it with *gustar* in the [gustar exercise](/spanish-exercises/gustar-exercise) and the direct pronouns in [lo, la, los, las](/spanish-exercises/lo-la-los-las-exercise)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ doy el regalo a mi madre.",
+    "loesung": "Le",
+    "optionen": [
+     "Le",
+     "Les",
+     "La"
+    ],
+    "de": "Ich gebe meiner Mutter das Geschenk.",
+    "en": "I’m giving my mother the present.",
+    "warum_de": "*a mi madre* = ihr → *le*.",
+    "warum_en": "*a mi madre* = to her → *le*."
+   },
+   {
+    "satz": "¿___ das tu número? (a mí)",
+    "loesung": "Me",
+    "optionen": [
+     "Me",
+     "Te",
+     "Le"
+    ],
+    "de": "Gibst du mir deine Nummer?",
+    "en": "Will you give me your number?",
+    "warum_de": "mir → *me*.",
+    "warum_en": "to me → *me*."
+   },
+   {
+    "satz": "___ escribo un mensaje a mis padres.",
+    "loesung": "Les",
+    "optionen": [
+     "Les",
+     "Le",
+     "Los"
+    ],
+    "de": "Ich schreibe meinen Eltern eine Nachricht.",
+    "en": "I’m writing my parents a message.",
+    "warum_de": "*a mis padres* = ihnen → *les*.",
+    "warum_en": "*a mis padres* = to them → *les*."
+   },
+   {
+    "satz": "El profesor ___ explica la gramática. (a nosotros)",
+    "loesung": "nos",
+    "optionen": [
+     "nos",
+     "os",
+     "les"
+    ],
+    "de": "Der Lehrer erklärt uns die Grammatik.",
+    "en": "The teacher explains the grammar to us.",
+    "warum_de": "uns → *nos*.",
+    "warum_en": "to us → *nos*."
+   },
+   {
+    "satz": "¿___ traigo la cuenta, señora?",
+    "loesung": "Le",
+    "optionen": [
+     "Le",
+     "Te",
+     "La"
+    ],
+    "de": "Bringe ich Ihnen die Rechnung?",
+    "en": "Shall I bring you the bill, madam?",
+    "warum_de": "*usted* = Ihnen → *le*.",
+    "warum_en": "*usted* (formal you) → *le*."
+   },
+   {
+    "satz": "Mañana ___ compro un helado. (a ti)",
+    "loesung": "te",
+    "optionen": [
+     "te",
+     "le",
+     "me"
+    ],
+    "de": "Morgen kaufe ich dir ein Eis.",
+    "en": "Tomorrow I’ll buy you an ice cream.",
+    "warum_de": "dir → *te*.",
+    "warum_en": "to you → *te*."
+   },
+   {
+    "satz": "¿___ mandáis las fotos a los abuelos?",
+    "loesung": "Les",
+    "optionen": [
+     "Les",
+     "Los",
+     "Le"
+    ],
+    "de": "Schickt ihr den Großeltern die Fotos?",
+    "en": "Will you send the photos to the grandparents?",
+    "warum_de": "*a los abuelos* → *les*.",
+    "warum_en": "*a los abuelos* → *les*."
+   },
+   {
+    "satz": "___ digo la verdad a Pedro.",
+    "loesung": "Le",
+    "optionen": [
+     "Le",
+     "Lo",
+     "Les"
+    ],
+    "de": "Ich sage Pedro die Wahrheit.",
+    "en": "I’m telling Pedro the truth.",
+    "warum_de": "*a Pedro* = ihm → *le*.",
+    "warum_en": "*a Pedro* = to him → *le*."
+   },
+   {
+    "satz": "Mi hermana ___ presta su coche. (a vosotros)",
+    "loesung": "os",
+    "optionen": [
+     "os",
+     "nos",
+     "les"
+    ],
+    "de": "Meine Schwester leiht euch ihr Auto.",
+    "en": "My sister lends you her car.",
+    "warum_de": "euch → *os*.",
+    "warum_en": "to you all → *os*."
+   },
+   {
+    "satz": "Voy a escribir___ mañana. (a ella)",
+    "loesung": "le",
+    "optionen": [
+     "le",
+     "la",
+     "les"
+    ],
+    "de": "Ich schreibe ihr morgen.",
+    "en": "I’ll write to her tomorrow.",
+    "warum_de": "Angehängt an den Infinitiv: *escribirle*.",
+    "warum_en": "Attached to the infinitive: *escribirle*."
+   },
+   {
+    "satz": "A mis hijos ___ encanta la playa.",
+    "loesung": "les",
+    "optionen": [
+     "les",
+     "le",
+     "los"
+    ],
+    "de": "Meine Kinder lieben den Strand.",
+    "en": "My children love the beach.",
+    "warum_de": "*encantar* wie *gustar*: *les*.",
+    "warum_en": "*encantar* works like *gustar*: *les*."
+   },
+   {
+    "satz": "¿Qué ___ pasa? (a ti)",
+    "loesung": "te",
+    "optionen": [
+     "te",
+     "le",
+     "me"
+    ],
+    "de": "Was ist los mit dir?",
+    "en": "What’s wrong with you?",
+    "warum_de": "dir → *te*.",
+    "warum_en": "to you → *te*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutze ich le und wann lo?",
+    "*le* steht für „wem“ (indirektes Objekt): *Le doy el libro.* *lo/la* steht für „wen/was“: *Lo compro.*"
+   ],
+   [
+    "Warum sagt man „le doy el libro a Ana“ doppelt?",
+    "Das ist im Spanischen normal: Das Pronomen *le* steht fast immer, auch wenn die Person genannt wird."
+   ],
+   [
+    "Wo steht das Pronomen?",
+    "Vor dem konjugierten Verb (*le escribo*) oder angehängt an Infinitiv und Gerundium (*escribirle*)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use le and when lo?",
+    "*le* means “to whom” (indirect object): *Le doy el libro.* *lo/la* means “whom/what”: *Lo compro.*"
+   ],
+   [
+    "Why do you say “le doy el libro a Ana” twice?",
+    "That’s normal in Spanish: *le* is almost always used, even when the person is named."
+   ],
+   [
+    "Where does the pronoun go?",
+    "Before the conjugated verb (*le escribo*) or attached to an infinitive or gerund (*escribirle*)."
+   ]
+  ]
+ },
+ {
+  "id": "futuro-1",
+  "thema": "zukunft",
+  "niveau": "A2",
+  "ab_de": "2027-06-25",
+  "ab_en": "2027-06-25",
+  "slug_de": "spanisches-futur-uebung",
+  "slug_en": "spanish-future-tense-exercise",
+  "stichworte_de": [
+   "Futur Spanisch",
+   "futuro simple"
+  ],
+  "stichworte_en": [
+   "Spanish future tense",
+   "futuro simple"
+  ],
+  "titel_de": "Das spanische Futur (futuro simple) – Übung mit Lösungen",
+  "titel_en": "The Spanish future tense – exercise with answers",
+  "kurz_titel_de": "Das Futur: hablaré",
+  "kurz_titel_en": "The future: hablaré",
+  "seitentitel_de": "Spanisches Futur Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Future Tense Exercise with Answers (A2)",
+  "beschreibung_de": "Hablaré, comeré, tendré: wie du das spanische Futur bildest, die zwölf unregelmäßigen Stämme und wann du es statt ir a benutzt – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Hablaré, comeré, tendré: how to form the Spanish future, its twelve irregular stems and when to use it instead of ir a – with 12 practice sentences and answers.",
+  "kurz_de": "Das Futur bildest du mit dem **ganzen Infinitiv + Endung**: **-é, -ás, -á, -emos, -éis, -án** – für alle Verben gleich: *hablaré, comeré, viviré*. Einige Verben haben einen verkürzten Stamm: **tendr-, podr-, har-, dir-, saldr-, vendr-, pondr-, sabr-, querr-**.",
+  "kurz_en": "The future is the **whole infinitive + ending**: **-é, -ás, -á, -emos, -éis, -án** – the same for all verbs: *hablaré, comeré, viviré*. Some verbs have a shortened stem: **tendr-, podr-, har-, dir-, saldr-, vendr-, pondr-, sabr-, querr-**.",
+  "bild_titel_de": "Das Futur: hablaré",
+  "bild_titel_en": "The future: hablaré",
+  "bild_unter_de": "Morgen werde ich …",
+  "bild_unter_en": "Tomorrow I will …",
+  "bild_alt_de": "Infografik: Bildung des spanischen Futurs mit unregelmäßigen Stämmen",
+  "bild_alt_en": "Infographic: forming the Spanish future with irregular stems",
+  "tafel_de": [
+   [
+    "ich werde sprechen",
+    "hablaré"
+   ],
+   [
+    "du wirst essen",
+    "comerás"
+   ],
+   [
+    "er wird haben",
+    "tendrá"
+   ],
+   [
+    "wir werden machen",
+    "haremos"
+   ],
+   [
+    "ihr werdet können",
+    "podréis"
+   ],
+   [
+    "sie werden kommen",
+    "vendrán"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I will speak",
+    "hablaré"
+   ],
+   [
+    "you will eat",
+    "comerás"
+   ],
+   [
+    "he will have",
+    "tendrá"
+   ],
+   [
+    "we will do",
+    "haremos"
+   ],
+   [
+    "you all will be able to",
+    "podréis"
+   ],
+   [
+    "they will come",
+    "vendrán"
+   ]
+  ],
+  "intro_de": [
+   "Für Pläne sagt man im Alltag meist *voy a* + Infinitiv. Das Futur hörst du bei Versprechen, Vorhersagen und Vermutungen: *Mañana lloverá. Te llamaré. ¿Dónde estará Juan?*"
+  ],
+  "intro_en": [
+   "For plans, everyday Spanish usually uses *voy a* + infinitive. You’ll hear the future in promises, forecasts and guesses: *Mañana lloverá. Te llamaré. ¿Dónde estará Juan?*"
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "hablar",
+     "comer",
+     "tener → tendr-",
+     "hacer → har-"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*hablaré*",
+      "*comeré*",
+      "*tendré*",
+      "*haré*"
+     ],
+     [
+      "tú",
+      "*hablarás*",
+      "*comerás*",
+      "*tendrás*",
+      "*harás*"
+     ],
+     [
+      "él / ella",
+      "*hablará*",
+      "*comerá*",
+      "*tendrá*",
+      "*hará*"
+     ],
+     [
+      "nosotros",
+      "*hablaremos*",
+      "*comeremos*",
+      "*tendremos*",
+      "*haremos*"
+     ],
+     [
+      "vosotros",
+      "*hablaréis*",
+      "*comeréis*",
+      "*tendréis*",
+      "*haréis*"
+     ],
+     [
+      "ellos",
+      "*hablarán*",
+      "*comerán*",
+      "*tendrán*",
+      "*harán*"
+     ]
+    ]
+   },
+   "Zum Vergleich: die nahe Zukunft mit *ir a* übst du in der [ir-a-Übung](/uebungen/ir-a-infinitiv-uebung/). Das Futur drückt auch Vermutungen aus: *Serán las diez.* – Es wird wohl zehn sein."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "hablar",
+     "comer",
+     "tener → tendr-",
+     "hacer → har-"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*hablaré*",
+      "*comeré*",
+      "*tendré*",
+      "*haré*"
+     ],
+     [
+      "tú",
+      "*hablarás*",
+      "*comerás*",
+      "*tendrás*",
+      "*harás*"
+     ],
+     [
+      "él / ella",
+      "*hablará*",
+      "*comerá*",
+      "*tendrá*",
+      "*hará*"
+     ],
+     [
+      "nosotros",
+      "*hablaremos*",
+      "*comeremos*",
+      "*tendremos*",
+      "*haremos*"
+     ],
+     [
+      "vosotros",
+      "*hablaréis*",
+      "*comeréis*",
+      "*tendréis*",
+      "*haréis*"
+     ],
+     [
+      "ellos",
+      "*hablarán*",
+      "*comerán*",
+      "*tendrán*",
+      "*harán*"
+     ]
+    ]
+   },
+   "For comparison, practise the near future with *ir a* in the [ir a exercise](/spanish-exercises/ir-a-infinitive-exercise). The future also expresses guesses: *Serán las diez.* – It must be about ten."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Mañana ___ por la tarde. (llover)",
+    "loesung": "lloverá",
+    "optionen": [
+     "lloverá",
+     "llueve",
+     "llovió"
+    ],
+    "de": "Morgen wird es nachmittags regnen.",
+    "en": "It will rain tomorrow afternoon.",
+    "warum_de": "Vorhersage: Infinitiv + *-á*.",
+    "warum_en": "Forecast: infinitive + *-á*."
+   },
+   {
+    "satz": "Te ___ esta noche, te lo prometo. (llamar)",
+    "loesung": "llamaré",
+    "optionen": [
+     "llamaré",
+     "llamo",
+     "llamé"
+    ],
+    "de": "Ich rufe dich heute Abend an, versprochen.",
+    "en": "I’ll call you tonight, I promise.",
+    "warum_de": "Versprechen: *llamar + -é*.",
+    "warum_en": "Promise: *llamar + -é*."
+   },
+   {
+    "satz": "El año que viene ___ más tiempo. (tener, yo)",
+    "loesung": "tendré",
+    "optionen": [
+     "tendré",
+     "teneré",
+     "tengo"
+    ],
+    "de": "Nächstes Jahr werde ich mehr Zeit haben.",
+    "en": "Next year I’ll have more time.",
+    "warum_de": "Unregelmäßiger Stamm *tendr-*.",
+    "warum_en": "Irregular stem *tendr-*."
+   },
+   {
+    "satz": "¿Qué ___ este verano? (hacer, tú)",
+    "loesung": "harás",
+    "optionen": [
+     "harás",
+     "hacerás",
+     "haces"
+    ],
+    "de": "Was wirst du diesen Sommer machen?",
+    "en": "What will you do this summer?",
+    "warum_de": "Stamm *har-*.",
+    "warum_en": "Stem *har-*."
+   },
+   {
+    "satz": "Nosotros ___ en junio. (volver)",
+    "loesung": "volveremos",
+    "optionen": [
+     "volveremos",
+     "volvemos",
+     "volvimos"
+    ],
+    "de": "Wir werden im Juni zurückkommen.",
+    "en": "We’ll come back in June.",
+    "warum_de": "Regelmäßig: *volver + -emos*.",
+    "warum_en": "Regular: *volver + -emos*."
+   },
+   {
+    "satz": "¿___ venir a la fiesta? (poder, vosotros)",
+    "loesung": "Podréis",
+    "optionen": [
+     "Podréis",
+     "Poderéis",
+     "Podéis"
+    ],
+    "de": "Werdet ihr zur Party kommen können?",
+    "en": "Will you be able to come to the party?",
+    "warum_de": "Stamm *podr-*.",
+    "warum_en": "Stem *podr-*."
+   },
+   {
+    "satz": "Mis amigos ___ el sábado. (venir)",
+    "loesung": "vendrán",
+    "optionen": [
+     "vendrán",
+     "venirán",
+     "vienen"
+    ],
+    "de": "Meine Freunde kommen am Samstag.",
+    "en": "My friends will come on Saturday.",
+    "warum_de": "Stamm *vendr-*.",
+    "warum_en": "Stem *vendr-*."
+   },
+   {
+    "satz": "No sé dónde está Juan. ___ en el trabajo. (estar)",
+    "loesung": "Estará",
+    "optionen": [
+     "Estará",
+     "Está",
+     "Estuvo"
+    ],
+    "de": "Ich weiß nicht, wo Juan ist. Er wird wohl bei der Arbeit sein.",
+    "en": "I don’t know where Juan is. He’s probably at work.",
+    "warum_de": "Futur als Vermutung.",
+    "warum_en": "Future as a guess."
+   },
+   {
+    "satz": "Os ___ la verdad mañana. (decir, yo)",
+    "loesung": "diré",
+    "optionen": [
+     "diré",
+     "deciré",
+     "digo"
+    ],
+    "de": "Ich werde euch morgen die Wahrheit sagen.",
+    "en": "I’ll tell you the truth tomorrow.",
+    "warum_de": "Stamm *dir-*.",
+    "warum_en": "Stem *dir-*."
+   },
+   {
+    "satz": "El tren ___ a las ocho. (salir)",
+    "loesung": "saldrá",
+    "optionen": [
+     "saldrá",
+     "salirá",
+     "sale"
+    ],
+    "de": "Der Zug wird um acht abfahren.",
+    "en": "The train will leave at eight.",
+    "warum_de": "Stamm *saldr-*.",
+    "warum_en": "Stem *saldr-*."
+   },
+   {
+    "satz": "¿Dónde ___ la fiesta? (ser)",
+    "loesung": "será",
+    "optionen": [
+     "será",
+     "es",
+     "fue"
+    ],
+    "de": "Wo wird die Party sein?",
+    "en": "Where will the party be?",
+    "warum_de": "*ser* ist im Futur regelmäßig: *será*.",
+    "warum_en": "*ser* is regular in the future: *será*."
+   },
+   {
+    "satz": "Algún día ___ español perfectamente. (hablar, yo)",
+    "loesung": "hablaré",
+    "optionen": [
+     "hablaré",
+     "hablo",
+     "hablaría"
+    ],
+    "de": "Eines Tages werde ich perfekt Spanisch sprechen.",
+    "en": "One day I’ll speak Spanish perfectly.",
+    "warum_de": "Regelmäßig: *hablar + -é*.",
+    "warum_en": "Regular: *hablar + -é*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie bilde ich das spanische Futur?",
+    "Infinitiv + *-é, -ás, -á, -emos, -éis, -án*: *hablaré, comerás, vivirá*."
+   ],
+   [
+    "Welche Verben sind unregelmäßig?",
+    "Vor allem *tener (tendr-), poder (podr-), hacer (har-), decir (dir-), salir (saldr-), venir (vendr-), poner (pondr-), saber (sabr-), querer (querr-)* – die Endungen bleiben gleich."
+   ],
+   [
+    "Futur oder ir a?",
+    "Für Pläne im Alltag meist *voy a*. Das Futur für Versprechen, Vorhersagen, Vermutungen und in formelleren Texten."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I form the Spanish future?",
+    "Infinitive + *-é, -ás, -á, -emos, -éis, -án*: *hablaré, comerás, vivirá*."
+   ],
+   [
+    "Which verbs are irregular?",
+    "Mainly *tener (tendr-), poder (podr-), hacer (har-), decir (dir-), salir (saldr-), venir (vendr-), poner (pondr-), saber (sabr-), querer (querr-)* – the endings stay the same."
+   ],
+   [
+    "Future or ir a?",
+    "For everyday plans, usually *voy a*. The future for promises, forecasts, guesses and more formal writing."
+   ]
+  ]
  }
 ]

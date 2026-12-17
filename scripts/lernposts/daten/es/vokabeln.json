@@ -5456,5 +5456,1097 @@
     "Green: swimming allowed. Yellow: take care. Red: no swimming."
    ]
   ]
+ },
+ {
+  "id": "hotel",
+  "thema": "reise",
+  "niveau": "A1",
+  "ab_de": "2027-06-02",
+  "ab_en": "2027-06-02",
+  "slug_de": "im-hotel-auf-spanisch",
+  "slug_en": "at-the-hotel-in-spanish",
+  "stichworte_de": [
+   "im Hotel auf Spanisch",
+   "Hotel"
+  ],
+  "stichworte_en": [
+   "hotel in Spanish",
+   "at the hotel in Spanish"
+  ],
+  "titel_de": "Im Hotel auf Spanisch – Check-in, Zimmer, Probleme",
+  "titel_en": "At the hotel in Spanish – check-in, rooms, problems",
+  "seitentitel_de": "Im Hotel auf Spanisch: Sätze & Vokabeln",
+  "seitentitel_en": "At the Hotel in Spanish: Phrases and Vocabulary",
+  "beschreibung_de": "Tengo una reserva: die wichtigsten spanischen Sätze und Wörter für Check-in, Zimmer, Frühstück und kleine Probleme im Hotel.",
+  "beschreibung_en": "Tengo una reserva: the key Spanish phrases and words for check-in, rooms, breakfast and small problems at the hotel.",
+  "kurz_de": "Beim Check-in sagst du **Tengo una reserva a nombre de …** (Ich habe eine Reservierung auf den Namen …). Ein Doppelzimmer ist **una habitación doble**, ein Einzelzimmer **una habitación individual**. Nach dem Frühstück fragst du: **¿A qué hora es el desayuno?** Probleme meldest du mit **… no funciona**.",
+  "kurz_en": "At check-in say **Tengo una reserva a nombre de …** (I have a booking under the name …). A double room is **una habitación doble**, a single **una habitación individual**. Ask about breakfast with **¿A qué hora es el desayuno?** Report problems with **… no funciona** (… isn’t working).",
+  "bild_titel_de": "Im Hotel",
+  "bild_titel_en": "At the hotel",
+  "bild_unter_de": "En el hotel",
+  "bild_unter_en": "En el hotel",
+  "bild_alt_de": "Infografik: spanische Sätze und Wörter fürs Hotel",
+  "bild_alt_en": "Infographic: Spanish phrases and words for the hotel",
+  "intro_de": [
+   "Ankommen, einchecken, nach dem WLAN fragen: Im Hotel brauchst du immer dieselben zwanzig Sätze. Mit dieser Liste klappt es auch in kleinen Pensionen, wo niemand Englisch spricht."
+  ],
+  "intro_en": [
+   "Arrive, check in, ask for the Wi-Fi: at a hotel you always need the same twenty sentences. This list gets you through even in small guesthouses where nobody speaks English."
+  ],
+  "gruppen": [
+   {
+    "de": "Ankunft und Zimmer",
+    "en": "Arrival and room",
+    "woerter": [
+     [
+      "la reserva",
+      "die Reservierung",
+      "the booking",
+      "Tengo una reserva a nombre de Müller.",
+      "Ich habe eine Reservierung auf den Namen Müller.",
+      "I have a booking under the name Müller."
+     ],
+     [
+      "la habitación doble",
+      "das Doppelzimmer",
+      "the double room",
+      "Una habitación doble para tres noches.",
+      "Ein Doppelzimmer für drei Nächte.",
+      "A double room for three nights."
+     ],
+     [
+      "la habitación individual",
+      "das Einzelzimmer",
+      "the single room",
+      "¿Tienen una habitación individual?",
+      "Haben Sie ein Einzelzimmer?",
+      "Do you have a single room?"
+     ],
+     [
+      "la llave / la tarjeta",
+      "der Schlüssel / die Schlüsselkarte",
+      "the key / key card",
+      "Aquí tiene la tarjeta de la habitación.",
+      "Hier ist Ihre Zimmerkarte.",
+      "Here’s your room card."
+     ],
+     [
+      "el desayuno",
+      "das Frühstück",
+      "breakfast",
+      "¿El desayuno está incluido?",
+      "Ist das Frühstück inklusive?",
+      "Is breakfast included?"
+     ],
+     [
+      "la contraseña del wifi",
+      "das WLAN-Passwort",
+      "the Wi-Fi password",
+      "¿Cuál es la contraseña del wifi?",
+      "Wie ist das WLAN-Passwort?",
+      "What’s the Wi-Fi password?"
+     ],
+     [
+      "el ascensor",
+      "der Aufzug",
+      "the lift",
+      "El ascensor está a la derecha.",
+      "Der Aufzug ist rechts.",
+      "The lift is on the right."
+     ]
+    ]
+   },
+   {
+    "de": "Fragen und Probleme",
+    "en": "Questions and problems",
+    "woerter": [
+     [
+      "¿A qué hora es …?",
+      "Um wie viel Uhr ist …?",
+      "What time is …?",
+      "¿A qué hora es el check-out?",
+      "Um wie viel Uhr ist der Check-out?",
+      "What time is check-out?"
+     ],
+     [
+      "… no funciona",
+      "… funktioniert nicht",
+      "… isn’t working",
+      "El aire acondicionado no funciona.",
+      "Die Klimaanlage funktioniert nicht.",
+      "The air conditioning isn’t working."
+     ],
+     [
+      "las toallas",
+      "die Handtücher",
+      "the towels",
+      "¿Me pueden traer más toallas?",
+      "Können Sie mir mehr Handtücher bringen?",
+      "Could you bring me more towels?"
+     ],
+     [
+      "el ruido",
+      "der Lärm",
+      "the noise",
+      "Hay mucho ruido en la habitación.",
+      "Im Zimmer ist es sehr laut.",
+      "The room is very noisy."
+     ],
+     [
+      "dejar las maletas",
+      "das Gepäck lassen",
+      "to leave the luggage",
+      "¿Podemos dejar las maletas aquí?",
+      "Können wir das Gepäck hier lassen?",
+      "Can we leave our luggage here?"
+     ],
+     [
+      "la factura",
+      "die Rechnung",
+      "the invoice, bill",
+      "¿Me da la factura, por favor?",
+      "Geben Sie mir bitte die Rechnung?",
+      "Could I have the invoice, please?"
+     ],
+     [
+      "la recepción",
+      "die Rezeption",
+      "the reception",
+      "Pregunte en recepción.",
+      "Fragen Sie an der Rezeption.",
+      "Ask at reception."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*la habitación* ist das Hotelzimmer, *el cuarto* oder *la pieza* hört man in Lateinamerika. Ein *hostal* in Spanien ist eine einfache Pension, kein Hostel.",
+   {
+    "kasten": [
+     "„Ich habe reserviert“ heißt *He reservado* oder *Tengo una reserva*. Wichtig ist das *a nombre de* – „auf den Namen“."
+    ]
+   },
+   "*funcionar* ist das Zauberwort für Probleme: *La ducha no funciona. La tele no funciona.*"
+  ],
+  "merk_en": [
+   "*la habitación* is a hotel room; in Latin America you’ll also hear *el cuarto* or *la pieza*. A *hostal* in Spain is a simple guesthouse, not a hostel.",
+   {
+    "kasten": [
+     "“I’ve booked” is *He reservado* or *Tengo una reserva*. The key part is *a nombre de* – “under the name of”."
+    ]
+   },
+   "*funcionar* is the magic word for problems: *La ducha no funciona. La tele no funciona.*"
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich auf Spanisch „Ich habe eine Reservierung“?",
+    "*Tengo una reserva a nombre de …* – Ich habe eine Reservierung auf den Namen …"
+   ],
+   [
+    "Was ist der Unterschied zwischen hotel, hostal und albergue?",
+    "*hotel* ist ein Hotel, *hostal* eine einfache Pension, *albergue* eine Herberge, z. B. am Jakobsweg."
+   ],
+   [
+    "Wie melde ich ein Problem im Zimmer?",
+    "Mit *… no funciona*: *El aire acondicionado no funciona.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have a booking” in Spanish?",
+    "*Tengo una reserva a nombre de …* – I have a booking under the name …"
+   ],
+   [
+    "What’s the difference between hotel, hostal and albergue?",
+    "*hotel* is a hotel, *hostal* a simple guesthouse, *albergue* a hostel, e.g. on the Camino de Santiago."
+   ],
+   [
+    "How do I report a problem in the room?",
+    "With *… no funciona*: *El aire acondicionado no funciona.*"
+   ]
+  ]
+ },
+ {
+  "id": "flughafen",
+  "thema": "reise",
+  "niveau": "A1",
+  "ab_de": "2027-06-09",
+  "ab_en": "2027-06-09",
+  "slug_de": "am-flughafen-auf-spanisch",
+  "slug_en": "at-the-airport-in-spanish",
+  "stichworte_de": [
+   "am Flughafen auf Spanisch",
+   "Flughafen"
+  ],
+  "stichworte_en": [
+   "airport in Spanish",
+   "at the airport in Spanish"
+  ],
+  "titel_de": "Am Flughafen auf Spanisch – Check-in, Gepäck, Gate",
+  "titel_en": "At the airport in Spanish – check-in, luggage, gate",
+  "seitentitel_de": "Am Flughafen auf Spanisch: Sätze & Vokabeln",
+  "seitentitel_en": "At the Airport in Spanish: Phrases and Vocabulary",
+  "beschreibung_de": "El vuelo, la puerta de embarque, la maleta: die wichtigsten spanischen Wörter und Sätze für Flughafen und Flugzeug – inklusive verlorenes Gepäck.",
+  "beschreibung_en": "El vuelo, la puerta de embarque, la maleta: the key Spanish words and phrases for the airport and the plane – including lost luggage.",
+  "kurz_de": "Der Flug heißt **el vuelo**, das Gate **la puerta de embarque**, die Bordkarte **la tarjeta de embarque**. Bei Verspätung liest du **retrasado**, bei Ausfall **cancelado**. Ist dein Koffer weg, gehst du zum Schalter und sagst: **Mi maleta no ha llegado.**",
+  "kurz_en": "A flight is **el vuelo**, the gate **la puerta de embarque**, the boarding pass **la tarjeta de embarque**. Delayed flights say **retrasado**, cancelled ones **cancelado**. If your suitcase is missing, go to the desk and say: **Mi maleta no ha llegado.**",
+  "bild_titel_de": "Am Flughafen",
+  "bild_titel_en": "At the airport",
+  "bild_unter_de": "En el aeropuerto",
+  "bild_unter_en": "En el aeropuerto",
+  "bild_alt_de": "Infografik: spanische Wörter für Flughafen und Flugzeug",
+  "bild_alt_en": "Infographic: Spanish words for the airport and the plane",
+  "intro_de": [
+   "Die Durchsagen an spanischen Flughäfen kommen schnell – und oft nur auf Spanisch. Mit diesen Wörtern verstehst du Anzeigetafeln, Durchsagen und das Bordpersonal."
+  ],
+  "intro_en": [
+   "Announcements at Spanish airports come fast – and often only in Spanish. These words help you understand departure boards, announcements and cabin crew."
+  ],
+  "gruppen": [
+   {
+    "de": "Am Flughafen",
+    "en": "At the airport",
+    "woerter": [
+     [
+      "el aeropuerto",
+      "der Flughafen",
+      "the airport",
+      "¿Cómo llego al aeropuerto?",
+      "Wie komme ich zum Flughafen?",
+      "How do I get to the airport?"
+     ],
+     [
+      "el vuelo",
+      "der Flug",
+      "the flight",
+      "Mi vuelo sale a las diez.",
+      "Mein Flug geht um zehn.",
+      "My flight leaves at ten."
+     ],
+     [
+      "facturar",
+      "einchecken (Gepäck)",
+      "to check in (luggage)",
+      "Quiero facturar esta maleta.",
+      "Ich möchte diesen Koffer aufgeben.",
+      "I’d like to check this suitcase in."
+     ],
+     [
+      "la tarjeta de embarque",
+      "die Bordkarte",
+      "the boarding pass",
+      "Su tarjeta de embarque, por favor.",
+      "Ihre Bordkarte, bitte.",
+      "Your boarding pass, please."
+     ],
+     [
+      "la puerta de embarque",
+      "das Gate",
+      "the gate",
+      "¿Dónde está la puerta B12?",
+      "Wo ist Gate B12?",
+      "Where’s gate B12?"
+     ],
+     [
+      "el control de seguridad",
+      "die Sicherheitskontrolle",
+      "security",
+      "Hay mucha cola en el control de seguridad.",
+      "An der Sicherheitskontrolle ist eine lange Schlange.",
+      "There’s a long queue at security."
+     ],
+     [
+      "retrasado / cancelado",
+      "verspätet / annulliert",
+      "delayed / cancelled",
+      "El vuelo está retrasado una hora.",
+      "Der Flug hat eine Stunde Verspätung.",
+      "The flight is delayed by an hour."
+     ]
+    ]
+   },
+   {
+    "de": "Im Flugzeug und danach",
+    "en": "On the plane and after",
+    "woerter": [
+     [
+      "el asiento",
+      "der Sitzplatz",
+      "the seat",
+      "¿Ventanilla o pasillo?",
+      "Fenster oder Gang?",
+      "Window or aisle?"
+     ],
+     [
+      "el equipaje de mano",
+      "das Handgepäck",
+      "hand luggage",
+      "Solo llevo equipaje de mano.",
+      "Ich habe nur Handgepäck.",
+      "I only have hand luggage."
+     ],
+     [
+      "abrocharse el cinturón",
+      "sich anschnallen",
+      "to fasten your seatbelt",
+      "Abróchense el cinturón, por favor.",
+      "Bitte schnallen Sie sich an.",
+      "Please fasten your seatbelts."
+     ],
+     [
+      "aterrizar / despegar",
+      "landen / starten",
+      "to land / to take off",
+      "Vamos a aterrizar en diez minutos.",
+      "Wir landen in zehn Minuten.",
+      "We’ll be landing in ten minutes."
+     ],
+     [
+      "la recogida de equipajes",
+      "die Gepäckausgabe",
+      "baggage reclaim",
+      "La recogida de equipajes está en la planta baja.",
+      "Die Gepäckausgabe ist im Erdgeschoss.",
+      "Baggage reclaim is on the ground floor."
+     ],
+     [
+      "Mi maleta no ha llegado.",
+      "Mein Koffer ist nicht angekommen.",
+      "My suitcase hasn’t arrived.",
+      "Perdone, mi maleta no ha llegado.",
+      "Entschuldigung, mein Koffer ist nicht angekommen.",
+      "Excuse me, my suitcase hasn’t arrived."
+     ],
+     [
+      "la salida / la llegada",
+      "der Abflug / die Ankunft",
+      "departures / arrivals",
+      "Te espero en llegadas.",
+      "Ich warte bei der Ankunft auf dich.",
+      "I’ll wait for you at arrivals."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*facturar* heißt am Flughafen „Gepäck aufgeben“, im Geschäftsleben „in Rechnung stellen“. Die Bordkarte heißt in Lateinamerika oft *pase de abordar*.",
+   {
+    "kasten": [
+     "Auf Anzeigetafeln: *embarcando* (Boarding), *última llamada* (letzter Aufruf), *puerta cerrada* (Gate geschlossen)."
+    ]
+   },
+   "„Fenster oder Gang?“ – *¿Ventanilla o pasillo?* hörst du beim Check-in fast immer."
+  ],
+  "merk_en": [
+   "*facturar* means “check in luggage” at the airport and “to invoice” in business. In Latin America a boarding pass is often *pase de abordar*.",
+   {
+    "kasten": [
+     "On departure boards: *embarcando* (boarding), *última llamada* (final call), *puerta cerrada* (gate closed)."
+    ]
+   },
+   "“Window or aisle?” – you’ll almost always hear *¿Ventanilla o pasillo?* at check-in."
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Gate“ auf Spanisch?",
+    "*la puerta de embarque*, kurz *la puerta*: *puerta B12*."
+   ],
+   [
+    "Was sage ich, wenn mein Koffer nicht angekommen ist?",
+    "*Mi maleta no ha llegado.* Den Schalter dafür findest du unter *equipajes* oder *objetos perdidos*."
+   ],
+   [
+    "Was bedeutet „facturar“ am Flughafen?",
+    "Das Gepäck aufgeben: *Quiero facturar dos maletas.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “gate” in Spanish?",
+    "*la puerta de embarque*, or just *la puerta*: *puerta B12*."
+   ],
+   [
+    "What do I say if my suitcase hasn’t arrived?",
+    "*Mi maleta no ha llegado.* Look for the *equipajes* or *objetos perdidos* desk."
+   ],
+   [
+    "What does “facturar” mean at the airport?",
+    "To check in your luggage: *Quiero facturar dos maletas.*"
+   ]
+  ]
+ },
+ {
+  "id": "smalltalk",
+  "thema": "alltag",
+  "niveau": "A1",
+  "ab_de": "2027-06-16",
+  "ab_en": "2027-06-16",
+  "slug_de": "smalltalk-auf-spanisch",
+  "slug_en": "small-talk-in-spanish",
+  "stichworte_de": [
+   "Smalltalk auf Spanisch"
+  ],
+  "stichworte_en": [
+   "small talk in Spanish",
+   "Spanish conversation starters"
+  ],
+  "titel_de": "Smalltalk auf Spanisch – Gespräche beginnen und am Laufen halten",
+  "titel_en": "Small talk in Spanish – starting conversations and keeping them going",
+  "seitentitel_de": "Smalltalk auf Spanisch: Die besten Sätze",
+  "seitentitel_en": "Small Talk in Spanish: The Best Phrases",
+  "beschreibung_de": "¿De dónde eres? ¿A qué te dedicas? Die wichtigsten Smalltalk-Sätze auf Spanisch – zum Ins-Gespräch-Kommen, Nachfragen und höflichen Verabschieden.",
+  "beschreibung_en": "¿De dónde eres? ¿A qué te dedicas? The key Spanish small-talk phrases – for starting conversations, asking follow-up questions and saying goodbye politely.",
+  "kurz_de": "Klassische Einstiegsfragen: **¿De dónde eres?** (Woher kommst du?), **¿A qué te dedicas?** (Was machst du beruflich?), **¿Cuánto tiempo llevas aquí?** (Wie lange bist du schon hier?). Gespräche am Laufen hältst du mit **¿Y tú?**, **¡Qué bien!** und **¿En serio?** Zum Abschied: **Ha sido un placer.**",
+  "kurz_en": "Classic openers: **¿De dónde eres?** (Where are you from?), **¿A qué te dedicas?** (What do you do?), **¿Cuánto tiempo llevas aquí?** (How long have you been here?). Keep things going with **¿Y tú?**, **¡Qué bien!** and **¿En serio?** To say goodbye: **Ha sido un placer.**",
+  "bild_titel_de": "Smalltalk auf Spanisch",
+  "bild_titel_en": "Small talk in Spanish",
+  "bild_unter_de": "¿Y tú?",
+  "bild_unter_en": "¿Y tú?",
+  "bild_alt_de": "Infografik: spanische Smalltalk-Sätze",
+  "bild_alt_en": "Infographic: Spanish small-talk phrases",
+  "intro_de": [
+   "An der Bar, im Zug, beim Grillen mit den Nachbarn: Spanier und Lateinamerikaner reden gern und viel. Mit diesen Sätzen kommst du ins Gespräch – und bleibst drin."
+  ],
+  "intro_en": [
+   "At the bar, on the train, at a neighbour’s barbecue: Spaniards and Latin Americans love to chat. These phrases get you into a conversation – and keep you in it."
+  ],
+  "gruppen": [
+   {
+    "de": "Ins Gespräch kommen",
+    "en": "Starting a conversation",
+    "woerter": [
+     [
+      "¿De dónde eres?",
+      "Woher kommst du?",
+      "Where are you from?",
+      "¿De dónde eres? – Soy de Hamburgo.",
+      "Woher kommst du? – Ich komme aus Hamburg.",
+      "Where are you from? – I’m from Hamburg."
+     ],
+     [
+      "¿A qué te dedicas?",
+      "Was machst du beruflich?",
+      "What do you do?",
+      "¿A qué te dedicas? – Soy enfermera.",
+      "Was machst du beruflich? – Ich bin Krankenschwester.",
+      "What do you do? – I’m a nurse."
+     ],
+     [
+      "¿Cuánto tiempo llevas aquí?",
+      "Wie lange bist du schon hier?",
+      "How long have you been here?",
+      "¿Cuánto tiempo llevas en Valencia?",
+      "Wie lange bist du schon in Valencia?",
+      "How long have you been in Valencia?"
+     ],
+     [
+      "¿Es tu primera vez aquí?",
+      "Bist du zum ersten Mal hier?",
+      "Is it your first time here?",
+      "¿Es tu primera vez en México?",
+      "Bist du zum ersten Mal in Mexiko?",
+      "Is it your first time in Mexico?"
+     ],
+     [
+      "¡Qué calor hace hoy!",
+      "Ist das heute heiß!",
+      "It’s so hot today!",
+      "¡Qué calor hace hoy, ¿eh?",
+      "Ganz schön heiß heute, oder?",
+      "Hot today, isn’t it?"
+     ],
+     [
+      "¿Hablas inglés?",
+      "Sprichst du Englisch?",
+      "Do you speak English?",
+      "¿Hablas inglés? Mi español es un poco básico.",
+      "Sprichst du Englisch? Mein Spanisch ist noch ziemlich einfach.",
+      "Do you speak English? My Spanish is still pretty basic."
+     ],
+     [
+      "¿Qué me recomiendas?",
+      "Was empfiehlst du mir?",
+      "What do you recommend?",
+      "¿Qué me recomiendas visitar?",
+      "Was sollte ich mir anschauen?",
+      "What do you recommend I visit?"
+     ]
+    ]
+   },
+   {
+    "de": "Gespräch am Laufen halten",
+    "en": "Keeping it going",
+    "woerter": [
+     [
+      "¿Y tú?",
+      "Und du?",
+      "And you?",
+      "Yo trabajo en un banco. ¿Y tú?",
+      "Ich arbeite bei einer Bank. Und du?",
+      "I work at a bank. And you?"
+     ],
+     [
+      "¡Qué bien!",
+      "Wie schön!",
+      "How nice!",
+      "¿Vives en la playa? ¡Qué bien!",
+      "Du wohnst am Strand? Wie schön!",
+      "You live by the beach? How lovely!"
+     ],
+     [
+      "¿En serio?",
+      "Echt?",
+      "Really?",
+      "¿En serio? ¡No me digas!",
+      "Echt? Sag bloß!",
+      "Really? You don’t say!"
+     ],
+     [
+      "¡Qué interesante!",
+      "Wie interessant!",
+      "How interesting!",
+      "¡Qué interesante! Cuéntame más.",
+      "Wie interessant! Erzähl mehr.",
+      "How interesting! Tell me more."
+     ],
+     [
+      "Bueno, …",
+      "Also, …",
+      "Well, …",
+      "Bueno, pues yo creo que …",
+      "Also, ich finde …",
+      "Well, I think …"
+     ],
+     [
+      "Ha sido un placer.",
+      "Es war mir ein Vergnügen.",
+      "It’s been a pleasure.",
+      "Ha sido un placer hablar contigo.",
+      "Es war schön, mit dir zu reden.",
+      "It’s been lovely talking to you."
+     ],
+     [
+      "¡Nos vemos!",
+      "Bis dann!",
+      "See you!",
+      "¡Nos vemos mañana en la playa!",
+      "Bis morgen am Strand!",
+      "See you tomorrow at the beach!"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*¿A qué te dedicas?* ist höflicher als *¿Cuál es tu trabajo?* Ältere oder Fremde siezt du: *¿A qué se dedica?*, *¿De dónde es usted?*",
+   {
+    "kasten": [
+     "Spanischsprachige unterbrechen sich gern und reden gleichzeitig – das ist kein Desinteresse, sondern Begeisterung. Spring einfach mit rein."
+    ]
+   },
+   "*llevar* + Zeit heißt „schon seit … da sein“: *Llevo dos años aquí.* – Ich bin seit zwei Jahren hier."
+  ],
+  "merk_en": [
+   "*¿A qué te dedicas?* is more polite than *¿Cuál es tu trabajo?* With older people or strangers use *usted*: *¿A qué se dedica?*, *¿De dónde es usted?*",
+   {
+    "kasten": [
+     "Spanish speakers often interrupt and talk over each other – it’s enthusiasm, not rudeness. Just jump in."
+    ]
+   },
+   "*llevar* + time means “have been here for”: *Llevo dos años aquí.* – I’ve been here for two years."
+  ],
+  "faq_de": [
+   [
+    "Wie beginne ich ein Gespräch auf Spanisch?",
+    "Mit einer einfachen Frage: *¿De dónde eres?*, *¿Es tu primera vez aquí?* oder einem Satz übers Wetter: *¡Qué calor hace!*"
+   ],
+   [
+    "Wie frage ich nach dem Beruf?",
+    "*¿A qué te dedicas?* – höflich: *¿A qué se dedica?*"
+   ],
+   [
+    "Wie verabschiede ich mich nett?",
+    "*Ha sido un placer*, *Encantado/a* oder locker *¡Nos vemos!*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I start a conversation in Spanish?",
+    "With a simple question: *¿De dónde eres?*, *¿Es tu primera vez aquí?* or a remark about the weather: *¡Qué calor hace!*"
+   ],
+   [
+    "How do I ask what someone does?",
+    "*¿A qué te dedicas?* – formally *¿A qué se dedica?*"
+   ],
+   [
+    "How do I say a friendly goodbye?",
+    "*Ha sido un placer*, *Encantado/a*, or casually *¡Nos vemos!*"
+   ]
+  ]
+ },
+ {
+  "id": "buero",
+  "thema": "arbeit",
+  "niveau": "A2",
+  "ab_de": "2027-06-23",
+  "ab_en": "2027-06-23",
+  "slug_de": "im-buero-auf-spanisch",
+  "slug_en": "at-work-in-spanish",
+  "stichworte_de": [
+   "im Büro auf Spanisch",
+   "Arbeit auf Spanisch"
+  ],
+  "stichworte_en": [
+   "office in Spanish",
+   "work vocabulary Spanish"
+  ],
+  "titel_de": "Im Büro auf Spanisch – Arbeit, Meetings, E-Mails",
+  "titel_en": "At work in Spanish – office, meetings, emails",
+  "seitentitel_de": "Im Büro auf Spanisch: Vokabeln für die Arbeit",
+  "seitentitel_en": "At Work in Spanish: Office Vocabulary",
+  "beschreibung_de": "La reunión, el jefe, el correo: die wichtigsten spanischen Wörter und Sätze für Büro, Meetings und E-Mails – für Job, Praktikum und Homeoffice.",
+  "beschreibung_en": "La reunión, el jefe, el correo: the key Spanish words and phrases for the office, meetings and emails – for jobs, internships and remote work.",
+  "kurz_de": "Das Büro heißt **la oficina**, das Meeting **la reunión**, der Chef **el jefe / la jefa**. E-Mails beginnst du mit **Estimado/a …** (förmlich) oder **Hola, …** und beendest sie mit **Un saludo** oder **Saludos cordiales**. Im Homeoffice arbeitest du **en teletrabajo**.",
+  "kurz_en": "The office is **la oficina**, a meeting **la reunión**, the boss **el jefe / la jefa**. Start emails with **Estimado/a …** (formal) or **Hola, …** and close with **Un saludo** or **Saludos cordiales**. Working from home is **teletrabajo**.",
+  "bild_titel_de": "Im Büro",
+  "bild_titel_en": "At work",
+  "bild_unter_de": "En la oficina",
+  "bild_unter_en": "En la oficina",
+  "bild_alt_de": "Infografik: spanische Wörter für Büro und Arbeit",
+  "bild_alt_en": "Infographic: Spanish words for the office and work",
+  "intro_de": [
+   "Ob Kollegen in Madrid, Kunden in Mexiko oder ein Praktikum in Barcelona: Diese Wörter brauchst du jeden Arbeitstag. Mehr zum Thema steht im Ratgeber „Spanisch für den Beruf“."
+  ],
+  "intro_en": [
+   "Colleagues in Madrid, clients in Mexico or an internship in Barcelona: you’ll need these words every working day."
+  ],
+  "gruppen": [
+   {
+    "de": "Im Büro",
+    "en": "In the office",
+    "woerter": [
+     [
+      "la oficina",
+      "das Büro",
+      "the office",
+      "Llego a la oficina a las nueve.",
+      "Ich bin um neun im Büro.",
+      "I get to the office at nine."
+     ],
+     [
+      "el jefe / la jefa",
+      "der Chef / die Chefin",
+      "the boss",
+      "La jefa está en una reunión.",
+      "Die Chefin ist in einem Meeting.",
+      "The boss is in a meeting."
+     ],
+     [
+      "el compañero / la compañera",
+      "der Kollege / die Kollegin",
+      "the colleague",
+      "Mis compañeros son muy majos.",
+      "Meine Kollegen sind sehr nett.",
+      "My colleagues are really nice."
+     ],
+     [
+      "la reunión",
+      "das Meeting",
+      "the meeting",
+      "Tenemos una reunión a las once.",
+      "Wir haben um elf ein Meeting.",
+      "We have a meeting at eleven."
+     ],
+     [
+      "el plazo",
+      "die Frist",
+      "the deadline",
+      "El plazo termina el viernes.",
+      "Die Frist endet am Freitag.",
+      "The deadline is Friday."
+     ],
+     [
+      "el teletrabajo",
+      "das Homeoffice",
+      "remote work",
+      "Hoy estoy en teletrabajo.",
+      "Heute bin ich im Homeoffice.",
+      "I’m working from home today."
+     ],
+     [
+      "el ordenador",
+      "der Computer",
+      "the computer",
+      "Mi ordenador va muy lento.",
+      "Mein Computer ist sehr langsam.",
+      "My computer is really slow."
+     ]
+    ]
+   },
+   {
+    "de": "E-Mails und Telefon",
+    "en": "Emails and phone",
+    "woerter": [
+     [
+      "el correo",
+      "die E-Mail",
+      "the email",
+      "Te mando un correo ahora.",
+      "Ich schicke dir gleich eine Mail.",
+      "I’ll send you an email now."
+     ],
+     [
+      "Estimado/a …",
+      "Sehr geehrte/r …",
+      "Dear … (formal)",
+      "Estimada señora López:",
+      "Sehr geehrte Frau López,",
+      "Dear Ms López,"
+     ],
+     [
+      "Adjunto …",
+      "Anbei …",
+      "Please find attached …",
+      "Adjunto el informe.",
+      "Anbei der Bericht.",
+      "Please find the report attached."
+     ],
+     [
+      "Un saludo",
+      "Viele Grüße",
+      "Best wishes",
+      "Un saludo, Laura",
+      "Viele Grüße, Laura",
+      "Best wishes, Laura"
+     ],
+     [
+      "¿Podemos hablar?",
+      "Können wir sprechen?",
+      "Can we talk?",
+      "¿Podemos hablar un momento?",
+      "Können wir kurz sprechen?",
+      "Can we talk for a moment?"
+     ],
+     [
+      "estar de vacaciones",
+      "im Urlaub sein",
+      "to be on holiday",
+      "Estoy de vacaciones hasta el lunes.",
+      "Ich bin bis Montag im Urlaub.",
+      "I’m on holiday until Monday."
+     ],
+     [
+      "la baja",
+      "die Krankmeldung",
+      "sick leave",
+      "Estoy de baja esta semana.",
+      "Ich bin diese Woche krankgeschrieben.",
+      "I’m off sick this week."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Computer heißt in Spanien *el ordenador*, in Lateinamerika *la computadora*. *Majo* (nett) ist typisch spanisch – in Mexiko sagt man eher *buena onda*.",
+   {
+    "kasten": [
+     "In spanischen E-Mails folgt nach der Anrede ein Doppelpunkt: *Estimado señor García:* – das Komma ist eher englischer Einfluss."
+    ]
+   },
+   "*Estar de baja* (krankgeschrieben) und *estar de vacaciones* (im Urlaub) – beide mit *estar*, weil es ein Zustand ist."
+  ],
+  "merk_en": [
+   "A computer is *el ordenador* in Spain and *la computadora* in Latin America. *Majo* (nice) is typically Spanish – in Mexico you’d hear *buena onda*.",
+   {
+    "kasten": [
+     "In Spanish emails the greeting is followed by a colon: *Estimado señor García:* – the comma is more of an English habit."
+    ]
+   },
+   "*Estar de baja* (off sick) and *estar de vacaciones* (on holiday) – both with *estar*, because they’re temporary states."
+  ],
+  "faq_de": [
+   [
+    "Wie beginne ich eine förmliche E-Mail auf Spanisch?",
+    "Mit *Estimado señor …:* oder *Estimada señora …:* – mit Doppelpunkt. Locker: *Hola, …:*"
+   ],
+   [
+    "Wie beende ich eine E-Mail?",
+    "*Un saludo*, *Saludos cordiales* oder förmlich *Atentamente*."
+   ],
+   [
+    "Wie sagt man „Homeoffice“ auf Spanisch?",
+    "*el teletrabajo*: *Hoy estoy en teletrabajo* oder *Hoy trabajo desde casa.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I start a formal email in Spanish?",
+    "With *Estimado señor …:* or *Estimada señora …:* – with a colon. Casual: *Hola, …:*"
+   ],
+   [
+    "How do I end an email?",
+    "*Un saludo*, *Saludos cordiales* or formally *Atentamente*."
+   ],
+   [
+    "How do you say “working from home” in Spanish?",
+    "*el teletrabajo*: *Hoy estoy en teletrabajo* or *Hoy trabajo desde casa.*"
+   ]
+  ]
+ },
+ {
+  "id": "top-verben",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-06-30",
+  "ab_en": "2027-06-30",
+  "slug_de": "die-wichtigsten-spanischen-verben",
+  "slug_en": "most-common-spanish-verbs",
+  "stichworte_de": [
+   "wichtigste spanische Verben",
+   "häufigste Verben"
+  ],
+  "stichworte_en": [
+   "most common Spanish verbs",
+   "Spanish verbs list"
+  ],
+  "titel_de": "Die wichtigsten spanischen Verben – mit Beispielsätzen",
+  "titel_en": "The most common Spanish verbs – with example sentences",
+  "seitentitel_de": "Die wichtigsten spanischen Verben: Liste mit Beispielen",
+  "seitentitel_en": "Most Common Spanish Verbs: List with Examples",
+  "beschreibung_de": "Ser, estar, tener, hacer, ir: die häufigsten spanischen Verben mit Bedeutung und Beispielsätzen – die Grundlage für fast jeden Satz.",
+  "beschreibung_en": "Ser, estar, tener, hacer, ir: the most common Spanish verbs with meanings and example sentences – the foundation of almost every sentence.",
+  "kurz_de": "Die häufigsten spanischen Verben sind **ser** und **estar** (sein), **tener** (haben), **hacer** (machen), **ir** (gehen), **poder** (können), **decir** (sagen), **ver** (sehen), **dar** (geben) und **saber** (wissen). Fast alle davon sind unregelmäßig – und genau deshalb lohnt es sich, sie zuerst zu lernen.",
+  "kurz_en": "The most common Spanish verbs are **ser** and **estar** (to be), **tener** (to have), **hacer** (to do/make), **ir** (to go), **poder** (can), **decir** (to say), **ver** (to see), **dar** (to give) and **saber** (to know). Almost all are irregular – which is exactly why it pays to learn them first.",
+  "bild_titel_de": "Die wichtigsten Verben",
+  "bild_titel_en": "Most common verbs",
+  "bild_unter_de": "Los verbos básicos",
+  "bild_unter_en": "Los verbos básicos",
+  "bild_alt_de": "Infografik: die wichtigsten spanischen Verben mit Übersetzung",
+  "bild_alt_en": "Infographic: the most common Spanish verbs with translation",
+  "intro_de": [
+   "Mit zwanzig Verben baust du die Hälfte aller Alltagssätze. Diese Liste ist nach Häufigkeit sortiert – wer sie kann, hat das Grundgerüst des Spanischen im Kopf."
+  ],
+  "intro_en": [
+   "Twenty verbs build half of all everyday sentences. This list is sorted by frequency – learn it and you have the backbone of Spanish."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Top 10",
+    "en": "The top 10",
+    "woerter": [
+     [
+      "ser",
+      "sein (dauerhaft)",
+      "to be (permanent)",
+      "Soy de Alemania.",
+      "Ich komme aus Deutschland.",
+      "I’m from Germany."
+     ],
+     [
+      "estar",
+      "sein (Zustand, Ort)",
+      "to be (state, location)",
+      "Estoy cansado.",
+      "Ich bin müde.",
+      "I’m tired."
+     ],
+     [
+      "tener",
+      "haben",
+      "to have",
+      "Tengo dos hermanos.",
+      "Ich habe zwei Geschwister.",
+      "I have two siblings."
+     ],
+     [
+      "hacer",
+      "machen, tun",
+      "to do, make",
+      "¿Qué haces?",
+      "Was machst du?",
+      "What are you doing?"
+     ],
+     [
+      "ir",
+      "gehen, fahren",
+      "to go",
+      "Voy a la playa.",
+      "Ich gehe an den Strand.",
+      "I’m going to the beach."
+     ],
+     [
+      "poder",
+      "können, dürfen",
+      "can, may",
+      "¿Puedo pagar con tarjeta?",
+      "Kann ich mit Karte zahlen?",
+      "Can I pay by card?"
+     ],
+     [
+      "decir",
+      "sagen",
+      "to say, tell",
+      "¿Qué dices?",
+      "Was sagst du?",
+      "What are you saying?"
+     ],
+     [
+      "ver",
+      "sehen",
+      "to see",
+      "¿Nos vemos mañana?",
+      "Sehen wir uns morgen?",
+      "See you tomorrow?"
+     ],
+     [
+      "dar",
+      "geben",
+      "to give",
+      "¿Me das tu número?",
+      "Gibst du mir deine Nummer?",
+      "Can I have your number?"
+     ],
+     [
+      "saber",
+      "wissen, können",
+      "to know, know how",
+      "No sé.",
+      "Ich weiß nicht.",
+      "I don’t know."
+     ]
+    ]
+   },
+   {
+    "de": "Die nächsten 10",
+    "en": "The next 10",
+    "woerter": [
+     [
+      "querer",
+      "wollen, lieben",
+      "to want, love",
+      "Quiero un café.",
+      "Ich möchte einen Kaffee.",
+      "I’d like a coffee."
+     ],
+     [
+      "llegar",
+      "ankommen",
+      "to arrive",
+      "¿A qué hora llegas?",
+      "Wann kommst du an?",
+      "What time do you arrive?"
+     ],
+     [
+      "pasar",
+      "passieren, verbringen",
+      "to happen, spend",
+      "¿Qué pasa?",
+      "Was ist los?",
+      "What’s up?"
+     ],
+     [
+      "deber",
+      "müssen, sollen",
+      "must, should",
+      "Debes descansar.",
+      "Du solltest dich ausruhen.",
+      "You should rest."
+     ],
+     [
+      "poner",
+      "stellen, legen",
+      "to put",
+      "¿Dónde pongo las llaves?",
+      "Wo lege ich die Schlüssel hin?",
+      "Where shall I put the keys?"
+     ],
+     [
+      "hablar",
+      "sprechen",
+      "to speak",
+      "Hablo un poco de español.",
+      "Ich spreche ein bisschen Spanisch.",
+      "I speak a little Spanish."
+     ],
+     [
+      "venir",
+      "kommen",
+      "to come",
+      "¿Vienes con nosotros?",
+      "Kommst du mit uns?",
+      "Are you coming with us?"
+     ],
+     [
+      "salir",
+      "ausgehen, abfahren",
+      "to go out, leave",
+      "El tren sale a las ocho.",
+      "Der Zug fährt um acht ab.",
+      "The train leaves at eight."
+     ],
+     [
+      "conocer",
+      "kennen",
+      "to know (people, places)",
+      "¿Conoces Madrid?",
+      "Kennst du Madrid?",
+      "Have you been to Madrid?"
+     ],
+     [
+      "gustar",
+      "gefallen",
+      "to like",
+      "Me gusta mucho.",
+      "Es gefällt mir sehr.",
+      "I like it a lot."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Die meisten Top-Verben sind unregelmäßig. Lern sie in den Formen *yo* und *tú* zuerst: *soy/eres, estoy/estás, tengo/tienes, hago/haces, voy/vas*.",
+   {
+    "kasten": [
+     "Mit *ir a* + Infinitiv, *poder* + Infinitiv und *querer* + Infinitiv baust du aus wenigen Verben unzählige Sätze: *Quiero ir. Puedo venir. Voy a hablar.*"
+    ]
+   },
+   "Zu vielen dieser Verben gibt es eigene Übungen hier auf der Seite – etwa zu *ser/estar*, *tener*, *saber/conocer* und *gustar*."
+  ],
+  "merk_en": [
+   "Most of the top verbs are irregular. Learn the *yo* and *tú* forms first: *soy/eres, estoy/estás, tengo/tienes, hago/haces, voy/vas*.",
+   {
+    "kasten": [
+     "With *ir a* + infinitive, *poder* + infinitive and *querer* + infinitive, a handful of verbs builds countless sentences: *Quiero ir. Puedo venir. Voy a hablar.*"
+    ]
+   },
+   "Many of these verbs have their own exercises on this site – such as *ser/estar*, *tener*, *saber/conocer* and *gustar*."
+  ],
+  "faq_de": [
+   [
+    "Welche spanischen Verben sollte ich zuerst lernen?",
+    "*ser, estar, tener, hacer, ir, poder, querer, decir, ver, saber* – sie decken einen Großteil aller Alltagssätze ab."
+   ],
+   [
+    "Warum sind die häufigsten Verben unregelmäßig?",
+    "Weil sie so oft benutzt werden, haben sie alte Formen bewahrt – das ist in vielen Sprachen so, auch im Deutschen (sein, haben)."
+   ],
+   [
+    "Wie lerne ich Verben am besten?",
+    "In ganzen Sätzen mit Ton, nicht als Tabelle – und mit *yo* und *tú* zuerst."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Which Spanish verbs should I learn first?",
+    "*ser, estar, tener, hacer, ir, poder, querer, decir, ver, saber* – they cover a large share of everyday sentences."
+   ],
+   [
+    "Why are the most common verbs irregular?",
+    "Because they’re used so often they’ve kept old forms – true in many languages, including English (be, have, go)."
+   ],
+   [
+    "What’s the best way to learn verbs?",
+    "In whole sentences with audio, not tables – and the *yo* and *tú* forms first."
+   ]
+  ]
  }
 ]
