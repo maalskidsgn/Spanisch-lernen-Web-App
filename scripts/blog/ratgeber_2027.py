@@ -486,11 +486,253 @@ RATGEBER_2027 = [
             ("Welche Serie ist gut für Anfänger?", "Am Anfang eignen sich Lernserien wie *Extra en español* und kurze Videos mit klickbaren Untertiteln besser als Netflix-Serien, die für Muttersprachler gemacht sind."),
         ],
     },
-    plan("2027-03-01", "spanischer-grundwortschatz", "vokabeln", "Vokabeln", "Spanischer Grundwortschatz", "Spanischer Grundwortschatz – die Wörter, die du zuerst brauchst", ["Grundwortschatz", "häufigsten Wörter"]),
-    plan("2027-03-08", "spanisch-lernen-mit-musik", "hoeren", "Hören & Verstehen", "Spanisch mit Musik", "Spanisch lernen mit Musik – so bleiben Lieder hängen", ["mit Musik", "Liedern", "Songtexte"]),
-    plan("2027-03-15", "spanisch-lernen-ab-50", "start", "Einstieg", "Spanisch ab 50", "Spanisch lernen ab 50 – warum es nie zu spät ist", ["ab 50", "im Alter"]),
-    plan("2027-03-22", "spanisch-lernen-auswandern", "reise", "Reise & Alltag", "Spanisch zum Auswandern", "Spanisch lernen vor dem Auswandern – was du vorher können solltest", ["Auswandern", "nach Spanien ziehen"]),
-    plan("2027-03-29", "indefinido-oder-imperfecto", "grammatik", "Grammatik", "Indefinido oder Imperfecto", "Indefinido oder Imperfecto? Die Vergangenheit einfach erklärt", ["Indefinido", "Imperfecto", "Vergangenheit"]),
+    {
+        **plan("2027-03-01", "spanischer-grundwortschatz", "vokabeln", "Vokabeln", "Spanischer Grundwortschatz", "Spanischer Grundwortschatz – die Wörter, die du zuerst brauchst", ["Grundwortschatz", "häufigsten Wörter"]),
+        "lesezeit": 8,
+        "seitentitel": "Spanischer Grundwortschatz: Die ersten 100 Wörter",
+        "beschreibung": "Welche spanischen Wörter lohnen sich zuerst? Der Grundwortschatz nach Themen, die häufigsten Verben und kleinen Wörter – und ein Plan für 100 Wörter in einem Monat.",
+        "anreisser": "Spanisch hat rund 100.000 Wörter. Für die ersten Gespräche brauchst du davon ein paar Hundert – und die ersten 100 tragen schon erstaunlich weit.",
+        "abschnitte": [
+            {"h2": "Warum die ersten 100 Wörter so viel bringen", "inhalt": [
+                "Sprache ist ungleich verteilt: Eine kleine Gruppe von Wörtern taucht ständig auf, der Rest selten. Die 100 häufigsten spanischen Wörter machen ungefähr die Hälfte eines normalen Textes aus – vor allem kleine Wörter wie *de* (von), *que* (dass, was), *y* (und), *en* (in), *el / la* (der, die) und *no*.",
+                {"kasten": ["Lern Wörter nie allein, sondern in einem kurzen Satz: nicht nur *querer* (wollen), sondern *Quiero un café* (Ich möchte einen Kaffee). Der Satz gibt dem Wort Halt – und die Grammatik lernst du nebenbei."], "titel": "Der wichtigste Tipp"},
+            ]},
+            {"h2": "Die kleinen Wörter, die überall stehen", "inhalt": [
+                {"kopf": ["Spanisch", "Deutsch", "Beispiel"], "tabelle": [
+                    ["*y*", "und", "*café y tostada*"],
+                    ["*pero*", "aber", "*Es caro, pero bueno.*"],
+                    ["*no*", "nein, nicht", "*No sé.*"],
+                    ["*de*", "von, aus", "*Soy de Berlín.*"],
+                    ["*en*", "in, an, auf", "*en casa, en Madrid*"],
+                    ["*que*", "dass, der/die/das", "*Creo que sí.*"],
+                    ["*también*", "auch", "*Yo también.*"],
+                    ["*muy*", "sehr", "*Muy bien, gracias.*"],
+                    ["*ya / todavía*", "schon / noch", "*Ya es tarde.*"],
+                    ["*aquí / allí*", "hier / dort", "*Está aquí.*"],
+                ]},
+            ]},
+            {"h2": "15 Verben, mit denen du fast alles sagst", "inhalt": [
+                "Mit diesen Verben baust du die meisten Alltagssätze. Lern sie zuerst in der ich- und du-Form, dann kannst du sofort fragen und antworten:",
+                {"liste": [
+                    "*ser / estar* (sein) – *soy, eres / estoy, estás*",
+                    "*tener* (haben) – *tengo, tienes*",
+                    "*ir* (gehen, fahren) – *voy, vas*",
+                    "*hacer* (machen) – *hago, haces*",
+                    "*querer* (wollen) – *quiero, quieres*",
+                    "*poder* (können) – *puedo, puedes*",
+                    "*saber* (wissen) – *sé, sabes*",
+                    "*hablar* (sprechen), *comer* (essen), *vivir* (wohnen)",
+                    "*decir* (sagen), *ver* (sehen), *dar* (geben), *venir* (kommen), *gustar* (gefallen)",
+                ]},
+                "Wie die Endungen funktionieren, zeigen die Übungen zu den [Verben auf -ar](/uebungen/spanische-verben-auf-ar-uebung/) und den [unregelmäßigen Verben](/uebungen/unregelmaessige-verben-spanisch-uebung/).",
+            ]},
+            {"h2": "Die Themen für die ersten Wochen", "inhalt": [
+                "Nach den kleinen Wörtern und Verben kommen die Themen, die in jedem ersten Gespräch auftauchen. Zu jedem gibt es eine Vokabelliste mit Beispielsätzen:",
+                {"liste": [
+                    "**Zahlen und Preise:** [Spanische Zahlen von 1 bis 100](/vokabeln/spanische-zahlen-1-bis-100/)",
+                    "**Familie:** [Familie auf Spanisch](/vokabeln/familie-auf-spanisch/)",
+                    "**Essen:** [Im Restaurant auf Spanisch](/vokabeln/im-restaurant-auf-spanisch/)",
+                    "**Zeit:** [Wochentage und Monate](/vokabeln/wochentage-und-monate-auf-spanisch/)",
+                    "**Beschreiben:** [Farben auf Spanisch](/vokabeln/farben-auf-spanisch/)",
+                ]},
+            ]},
+            {"h2": "So lernst du 100 Wörter in einem Monat", "inhalt": [
+                {"nummern": [
+                    "**Fünf neue Wörter am Tag, nicht mehr.** Nach 20 Tagen sind es 100 – und sie sitzen.",
+                    "**Immer mit Ton.** Ein Wort lesen und ein Wort hören sind zwei verschiedene Fähigkeiten.",
+                    "**Wiederholen in Abständen.** Am nächsten Tag, nach drei Tagen, nach einer Woche.",
+                    "**Laut sagen.** Ein Wort, das du einmal ausgesprochen hast, findest du im Gespräch schneller.",
+                ]},
+                "Viele Wörter bekommst du fast geschenkt: *hotel, chocolate, animal, música, teléfono* – Deutsch und Spanisch teilen Tausende Wörter lateinischen Ursprungs.",
+            ]},
+            {"h2": "Der Grundwortschatz in Habloo", "inhalt": [
+                "Habloo baut den Wortschatz in genau dieser Reihenfolge auf: Die ersten Module drehen sich um Begrüßen, Zahlen, Familie und Essen, jedes Wort ist vertont, und der **Vokabeltrainer** holt Wörter zurück, kurz bevor du sie vergisst. Die ersten beiden Module, die Mediathek und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
+            ]},
+        ],
+        "faq": [
+            ("Wie viele Wörter brauche ich für ein einfaches Gespräch auf Spanisch?", "Etwa 500 bis 800 Wörter reichen für einfache Alltagsgespräche. Die ersten 100 decken schon Begrüßung, Vorstellen, Zahlen und einfache Fragen ab."),
+            ("Was sind die häufigsten spanischen Wörter?", "Kleine Funktionswörter: *de, que, y, a, en, el, la, no, se, los, por, con, para, un, una* – dazu Verben wie *ser, estar, tener, ir, hacer*."),
+            ("Funktionieren Karteikarten für spanische Vokabeln?", "Ja – mit Satz und Ton statt Einzelwort und mit Wiederholung in wachsenden Abständen. Digital geht das am einfachsten."),
+        ],
+    },
+    {
+        **plan("2027-03-08", "spanisch-lernen-mit-musik", "hoeren", "Hören & Verstehen", "Spanisch mit Musik", "Spanisch lernen mit Musik – so bleiben Lieder hängen", ["mit Musik", "Liedern", "Songtexte"]),
+        "lesezeit": 6,
+        "seitentitel": "Spanisch lernen mit Musik: So funktioniert es",
+        "beschreibung": "Mit Musik Spanisch lernen: warum Lieder so gut im Kopf bleiben, wie du aus einem Song eine Lerneinheit machst und welche Künstler sich für welches Niveau eignen.",
+        "anreisser": "Ein Lied, das dir gefällt, hörst du zwanzigmal freiwillig. Kein Lehrbuchtext schafft das. Mit ein paar Kniffen wird aus dem Ohrwurm Wortschatz, der bleibt.",
+        "abschnitte": [
+            {"h2": "Warum Lieder so gut hängen bleiben", "inhalt": [
+                "Melodie und Rhythmus sind Gedächtnisstützen: Was gesungen wird, merken wir uns leichter als Gesprochenes. Dazu kommt die Wiederholung – Refrains wiederholen dieselben Sätze, und du hörst das Lied immer wieder.",
+                "Lieder liefern außerdem echte Sprache: Umgangssprache, Gefühle, Bilder. Und sie trainieren das Ohr auf Tempo und Verschleifungen.",
+                {"kasten": ["Liedtexte sind keine Grammatikvorlage. Dichter biegen die Sprache für Reim und Rhythmus, und manche Zeilen klingen im Alltag seltsam. Nimm vor allem Wortschatz und Ausdrücke mit."], "titel": "Gut zu wissen"},
+            ]},
+            {"h2": "So wird aus einem Lied eine Lerneinheit", "inhalt": [
+                {"nummern": [
+                    "**Erst nur hören.** Welche Wörter erkennst du? Worum könnte es gehen?",
+                    "**Text lesen.** Den spanischen Text suchen und mitlesen, unbekannte Wörter markieren.",
+                    "**Fünf Ausdrücke rausziehen.** Nicht alles übersetzen – nur die Zeilen, die dir gefallen.",
+                    "**Mitsingen.** Erst mit Text, dann ohne. Mitsingen ist Aussprachetraining.",
+                    "**Wiederholen.** Das Lied eine Woche lang täglich hören. Am Ende verstehst du es ohne Text.",
+                ]},
+            ]},
+            {"h2": "Welche Musik für welches Niveau", "inhalt": [
+                {"kopf": ["Niveau", "eignet sich", "warum"], "tabelle": [
+                    ["Anfänger", "langsame Balladen und Pop, z. B. Jesse & Joy, Pablo Alborán", "klare Aussprache, einfache Sätze, viele Wiederholungen"],
+                    ["Grundstufe", "Pop und Rock, z. B. Juanes, Shakira (spanische Songs), Alejandro Sanz", "Alltagswortschatz, gut verständlich"],
+                    ["Mittelstufe", "Liedermacher wie Jorge Drexler, Rozalén", "dichtere Texte, schöne Sprache"],
+                    ["Fortgeschritten", "Reggaeton, Rap, Flamenco", "schnell, viel Slang, starke Akzente"],
+                ]},
+                "Reggaeton ist der Sound des Sommers, aber nicht der einfachste Einstieg: schnelle Silben, karibischer Akzent und viel Slang. Lieber später.",
+            ]},
+            {"h2": "Kombinieren mit Wortschatz", "inhalt": [
+                "Lieder handeln von denselben Themen wie dein Kurs: Liebe, Sonne, Regen, Nacht und Sommer. Die Liste [Wetter auf Spanisch](/vokabeln/wetter-auf-spanisch/) mit Beispielsätzen passt zu erstaunlich vielen Refrains. Mehr Ideen fürs Hörtraining findest du in [Spanisch lernen mit Serien](/blog/spanisch-lernen-mit-serien/).",
+            ]},
+            {"h2": "Hören lernen mit Habloo", "inhalt": [
+                "Musik ist die Ergänzung, Habloo das Fundament: vertonte Lektionen, **Hörszenen** mit verschiedenen Stimmen und eine **Mediathek mit echten Videos und antippbaren Untertiteln** – ein Wort antippen, Übersetzung sehen, in den Vokabeltrainer übernehmen. Die Mediathek ist dauerhaft kostenlos.",
+            ]},
+        ],
+        "faq": [
+            ("Kann man mit Musik Spanisch lernen?", "Als Ergänzung sehr gut: für Wortschatz, Aussprache und Hörverstehen. Grammatik und Grundwortschatz solltest du zusätzlich strukturiert lernen."),
+            ("Welche spanischen Lieder sind gut für Anfänger?", "Langsame Pop-Balladen mit klarer Aussprache, zum Beispiel von Jesse & Joy oder Pablo Alborán. Schnelle Genres wie Reggaeton eher später."),
+            ("Soll ich Songtexte übersetzen?", "Nicht Wort für Wort. Zieh fünf Ausdrücke raus, die dir gefallen, und lern sie mit Ton."),
+        ],
+    },
+    {
+        **plan("2027-03-15", "spanisch-lernen-ab-50", "start", "Einstieg", "Spanisch ab 50", "Spanisch lernen ab 50 – warum es nie zu spät ist", ["ab 50", "im Alter"]),
+        "lesezeit": 7,
+        "seitentitel": "Spanisch lernen ab 50: So klappt es",
+        "beschreibung": "Ist man mit 50, 60 oder 70 zu alt für Spanisch? Nein. Was Erwachsene beim Sprachenlernen sogar besser können als Kinder – und wie du deinen Vorteil nutzt.",
+        "anreisser": "„Für mich ist es zu spät“ ist der häufigste Satz, den Menschen über 50 übers Sprachenlernen sagen. Er stimmt nicht. Erwachsene lernen anders als Kinder – aber nicht schlechter.",
+        "abschnitte": [
+            {"h2": "Was Erwachsene besser können", "inhalt": [
+                "Kinder lernen Aussprache nebenbei, Erwachsene lernen dafür vieles schneller: Sie verstehen Regeln, erkennen Muster, kennen Lernstrategien und bringen einen großen Wortschatz mit – auch aus anderen Sprachen. Wer Latein, Französisch oder Englisch hatte, erkennt Hunderte spanische Wörter sofort.",
+                "Dazu kommt Motivation: Wer mit 55 Spanisch lernt, tut es meist freiwillig, mit klarem Ziel – Urlaub, Enkel, Überwintern in Spanien.",
+                {"kasten": ["Studien zeigen: Erwachsene machen am Anfang oft *schneller* Fortschritte als Kinder. Kinder holen erst nach Jahren auf – vor allem bei der Aussprache."], "titel": "Gut zu wissen"},
+            ]},
+            {"h2": "Was anders ist – und wie du damit umgehst", "inhalt": [
+                {"liste": [
+                    "**Das Gedächtnis braucht mehr Wiederholung.** Kein Problem: Kurze, regelmäßige Einheiten mit Wiederholung in Abständen gleichen das aus.",
+                    "**Die Aussprache wird selten akzentfrei.** Muss sie auch nicht – verständlich reicht, und Spanisch ist für Deutschsprachige gut aussprechbar.",
+                    "**Die Angst vor Fehlern ist größer.** Erwachsene wollen es richtig machen. Erlaub dir, holprig zu sprechen – Spanier freuen sich über jeden Versuch.",
+                ]},
+            ]},
+            {"h2": "Der Plan, der für Erwachsene funktioniert", "inhalt": [
+                {"nummern": [
+                    "**Täglich 15 bis 20 Minuten**, am besten zur festen Zeit.",
+                    "**Mit Ton lernen** – jedes Wort hören, bevor du es sprichst.",
+                    "**Grammatik in kleinen Häppchen** – Erwachsene profitieren von Regeln, aber nicht von Tabellenbergen.",
+                    "**Ein konkretes Ziel**: im Urlaub bestellen, mit den Nachbarn in der Ferienwohnung plaudern, ein Telefonat führen.",
+                    "**Früh sprechen** – auch mit einer KI, wenn ein menschlicher Gesprächspartner fehlt.",
+                ]},
+                "Wer überlegt, den Winter in Spanien zu verbringen, findet die wichtigsten Wörter in [Wohnung und Möbel auf Spanisch](/vokabeln/wohnung-und-moebel-auf-spanisch/) und [Im Restaurant auf Spanisch](/vokabeln/im-restaurant-auf-spanisch/).",
+            ]},
+            {"h2": "Gut fürs Gehirn", "inhalt": [
+                "Sprachenlernen gilt als eines der besten Trainings für das Gehirn: Gedächtnis, Aufmerksamkeit und Konzentration werden gleichzeitig gefordert. Und es macht schlicht Freude, nach ein paar Monaten die erste Speisekarte ohne Übersetzung zu lesen.",
+            ]},
+            {"h2": "Habloo – auch für Späteinsteiger", "inhalt": [
+                "Habloo ist für kurze tägliche Einheiten gebaut: übersichtliche Lektionen, große Schrift, jedes Wort vertont, und ein Vokabeltrainer, der die Wiederholung übernimmt. Mit **Habla** übst du Sprechen in Ruhe, ohne Publikum. Die ersten beiden Module sind ohne Zeitlimit kostenlos.",
+            ]},
+        ],
+        "faq": [
+            ("Bin ich mit 60 zu alt, um Spanisch zu lernen?", "Nein. Erwachsene lernen anders als Kinder, aber nicht schlechter – oft am Anfang sogar schneller, weil sie Regeln und Muster verstehen."),
+            ("Wie lange dauert es, bis ich mich auf Spanisch unterhalten kann?", "Mit täglich 15 bis 20 Minuten sind einfache Gespräche nach drei bis sechs Monaten realistisch."),
+            ("Kurs oder App?", "Beides kann funktionieren. Wichtig ist Regelmäßigkeit: Eine App schafft tägliche Routine, ein Kurs oder Tandem bringt echte Gespräche."),
+        ],
+    },
+    {
+        **plan("2027-03-22", "spanisch-lernen-auswandern", "reise", "Reise & Alltag", "Spanisch zum Auswandern", "Spanisch lernen vor dem Auswandern – was du vorher können solltest", ["Auswandern", "nach Spanien ziehen"]),
+        "lesezeit": 8,
+        "seitentitel": "Spanisch lernen vor dem Auswandern: Was du brauchst",
+        "beschreibung": "Auswandern nach Spanien: Wie viel Spanisch du vorher brauchst, welche Situationen in den ersten Wochen warten, welches Niveau realistisch ist – und wie du dich gezielt vorbereitest.",
+        "anreisser": "Mieten, Behörden, Arzt, Nachbarn: Wer nach Spanien zieht, braucht Spanisch schneller, als ihm lieb ist. Englisch hilft an der Küste, aber nicht im Rathaus. Mit der richtigen Vorbereitung startest du entspannt.",
+        "abschnitte": [
+            {"h2": "Wie viel Spanisch brauchst du?", "inhalt": [
+                "Für einen guten Start reicht **A2**: Du kannst dich vorstellen, einkaufen, nach dem Weg fragen, einfache Formulare verstehen und um Hilfe bitten. Für Arbeit und tiefere Freundschaften brauchst du später **B1 bis B2**.",
+                {"kasten": ["In Katalonien, Valencia, Galicien und dem Baskenland gibt es eine zweite Amtssprache. Spanisch verstehen dort trotzdem alle – aber ein paar Wörter Katalanisch oder Galicisch öffnen Türen."], "titel": "Regionale Sprachen"},
+            ]},
+            {"h2": "Die Situationen der ersten Wochen", "inhalt": [
+                {"liste": [
+                    "**Wohnung:** Besichtigung, Mietvertrag (*el contrato de alquiler*), Kaution (*la fianza*), „Die Heizung funktioniert nicht“.",
+                    "**Behörden:** NIE-Nummer, Anmeldung beim Rathaus (*el empadronamiento*), Termine (*la cita previa*).",
+                    "**Bank und Telefon:** Konto eröffnen, Handyvertrag, Internetanschluss.",
+                    "**Gesundheit:** Arzttermin, Apotheke, Notfall – *Me duele …* (Mir tut … weh).",
+                    "**Nachbarn:** grüßen, sich vorstellen, Smalltalk im Treppenhaus.",
+                ]},
+                "Die Wörter für die neue Wohnung stehen in [Wohnung und Möbel auf Spanisch](/vokabeln/wohnung-und-moebel-auf-spanisch/), für den Arzt in [Körperteile auf Spanisch](/vokabeln/koerperteile-auf-spanisch/).",
+            ]},
+            {"h2": "Ein Plan für die sechs Monate vor dem Umzug", "inhalt": [
+                {"nummern": [
+                    "**Monat 1–2:** Grundlagen – Aussprache, Zahlen, Vorstellen, *ser/estar*, die häufigsten Verben.",
+                    "**Monat 3–4:** Alltag – Einkaufen, Wohnung, Wege, Termine, die Vergangenheit (*pretérito perfecto*).",
+                    "**Monat 5:** Behörden und Gesundheit – die Situationen oben gezielt üben, Formulare lesen.",
+                    "**Monat 6:** Sprechen, Sprechen, Sprechen – Tandem, Kurs oder KI-Gesprächspartner.",
+                ]},
+            ]},
+            {"h2": "Nach dem Umzug: dranbleiben", "inhalt": [
+                "Der größte Fehler: in der Auswanderer-Blase bleiben. Wer nur mit anderen Deutschen Kontakt hat, lernt auch nach Jahren kaum Spanisch. Sprachaustausch (*intercambio*), ein Verein, ein Kurs an der Volkshochschule (*escuela oficial de idiomas*) oder ein Ehrenamt bringen dich mit Spaniern zusammen.",
+            ]},
+            {"h2": "Vorbereitung mit Habloo", "inhalt": [
+                "Habloo deckt die Grundlagen in 150 Lektionen in sieben Modulen ab, mit Alltagsthemen, vertonten Dialogen und **Hörszenen**. Mit **Habla** übst du Gespräche – vom Telefonat mit dem Vermieter bis zum Termin auf dem Amt –, bevor sie ernst werden.",
+            ]},
+        ],
+        "faq": [
+            ("Welches Spanisch-Niveau brauche ich zum Auswandern?", "Für den Start A2, für Arbeit und Behörden ohne Hilfe B1 bis B2. Manche Berufe und die Staatsbürgerschaft verlangen offizielle Nachweise (DELE)."),
+            ("Kommt man in Spanien mit Englisch durch?", "In Touristenorten an der Küste oft ja, auf Ämtern, beim Arzt und im Landesinneren selten. Spanisch macht den Alltag deutlich leichter."),
+            ("Soll ich vor oder nach dem Umzug Spanisch lernen?", "Beides. Die Grundlagen vorher, damit die ersten Wochen entspannt sind – und danach dranbleiben, indem du so viel wie möglich mit Einheimischen sprichst."),
+        ],
+    },
+    {
+        **plan("2027-03-29", "indefinido-oder-imperfecto", "grammatik", "Grammatik", "Indefinido oder Imperfecto", "Indefinido oder Imperfecto? Die Vergangenheit einfach erklärt", ["Indefinido", "Imperfecto", "Vergangenheit"]),
+        "lesezeit": 9,
+        "seitentitel": "Indefinido oder Imperfecto? Einfach erklärt",
+        "beschreibung": "Die zwei spanischen Vergangenheiten verständlich erklärt: wann indefinido, wann imperfecto, mit Faustregel, Signalwörtern, Bildung und den Verben, die ihre Bedeutung ändern.",
+        "anreisser": "Deutsch sagt „ich sprach“ oder „ich habe gesprochen“ – Spanisch wählt zwischen *hablé* und *hablaba*, und der Unterschied ändert, was der Satz bedeutet. Ein Bild erklärt das meiste.",
+        "abschnitte": [
+            {"h2": "Das Bild: Bühne und Handlung", "inhalt": [
+                "Stell dir eine Geschichte als Film vor. Das **imperfecto** baut die Bühne: Hintergrund, Beschreibung, was gerade los war. Das **indefinido** treibt die Handlung voran: einzelne Ereignisse, die passiert und abgeschlossen sind.",
+                {"kopf": ["imperfecto (Hintergrund)", "indefinido (Ereignis)"], "tabelle": [
+                    ["*Hacía sol y la playa estaba llena.* – Die Sonne schien, der Strand war voll.", "*De repente empezó a llover.* – Plötzlich fing es an zu regnen."],
+                    ["*Cuando era niño, vivía en Sevilla.* – Als Kind wohnte ich in Sevilla.", "*En 2010 me mudé a Madrid.* – 2010 zog ich nach Madrid."],
+                    ["*Leía cuando sonó el teléfono.* – Ich las gerade, als das Telefon klingelte.", "*Leí el libro en dos días.* – Ich las das Buch in zwei Tagen."],
+                ]},
+                {"kasten": ["Frag dich: Ist das ein abgeschlossenes Ereignis in der Geschichte (indefinido) oder Beschreibung, Gewohnheit oder laufende Situation dahinter (imperfecto)?"], "titel": "Die Faustregel"},
+            ]},
+            {"h2": "Signalwörter", "inhalt": [
+                {"kopf": ["imperfecto", "indefinido"], "tabelle": [
+                    ["*siempre, normalmente, a menudo* (immer, normalerweise, oft)", "*ayer, anoche, el lunes pasado* (gestern, gestern Abend, letzten Montag)"],
+                    ["*cada día, todos los veranos* (jeden Tag, jeden Sommer)", "*una vez, de repente* (einmal, plötzlich)"],
+                    ["*mientras* (während)", "*en 2015, hace dos años* (2015, vor zwei Jahren)"],
+                ]},
+            ]},
+            {"h2": "Die Formen", "inhalt": [
+                {"h3": "Imperfecto – sehr regelmäßig"},
+                "*-ar*: *hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban*. *-er/-ir*: *comía, comías, comía …* Nur drei unregelmäßige Verben: *ser (era), ir (iba), ver (veía)*.",
+                {"h3": "Indefinido – unregelmäßiger"},
+                "Regelmäßig: *hablé, hablaste, habló, hablamos, hablasteis, hablaron* und *comí, comiste, comió …* Wichtige Ausnahmen: *ser/ir → fui, fue*; *tener → tuve*; *hacer → hice*; *estar → estuve*; *poder → pude*.",
+            ]},
+            {"h2": "Verben, die ihre Bedeutung ändern", "inhalt": [
+                {"liste": [
+                    "*conocía* = ich kannte · *conocí* = ich lernte kennen",
+                    "*sabía* = ich wusste · *supe* = ich erfuhr",
+                    "*quería* = ich wollte · *quise* = ich versuchte · *no quise* = ich weigerte mich",
+                    "*podía* = ich konnte (grundsätzlich) · *pude* = ich schaffte es",
+                ]},
+            ]},
+            {"h2": "Und das pretérito perfecto?", "inhalt": [
+                "In Spanien gibt es eine dritte Form: *he hablado* für Vergangenes, das noch zum „Heute“ gehört (*hoy, esta semana*). Wie sie gebildet wird, übst du in der [Übung zum pretérito perfecto](/uebungen/preterito-perfecto-uebung/). In Lateinamerika steht dafür meist das indefinido.",
+                "Keine Panik bei Fehlern: Wer die Zeiten verwechselt, wird fast immer verstanden. Das Gefühl kommt mit dem Hören von Geschichten.",
+            ]},
+            {"h2": "Die Vergangenheit in Habloo", "inhalt": [
+                "Habloo führt die Vergangenheitsformen über kurze Geschichten und vertonte Dialoge ein, sodass du Bühne und Handlung nebeneinander hörst. Mit **Habla** erzählst du selbst – was du am Wochenende gemacht hast, wie es als Kind war – und übst beide Zeiten laut.",
+            ]},
+        ],
+        "faq": [
+            ("Was ist der Unterschied zwischen indefinido und imperfecto?", "Das indefinido beschreibt abgeschlossene Ereignisse (*Ayer comí paella*). Das imperfecto beschreibt Hintergrund, Gewohnheiten und laufende Situationen (*De niño comía paella cada domingo*)."),
+            ("Ist „früher habe ich immer …“ imperfecto?", "Ja. Gewohnheiten in der Vergangenheit stehen im imperfecto: *Jugaba al fútbol* – Ich habe (früher) Fußball gespielt."),
+            ("Welche Vergangenheit lerne ich zuerst?", "In Spanien oft das pretérito perfecto, dann indefinido und imperfecto. Für Lateinamerika zuerst das indefinido."),
+        ],
+    },
     plan("2027-04-05", "spanisch-15-minuten-am-tag", "motivation", "Dranbleiben", "15 Minuten am Tag", "Spanisch mit 15 Minuten am Tag – was realistisch ist", ["15 Minuten", "wenig Zeit"]),
     plan("2027-04-12", "spanisch-selbst-lernen", "start", "Einstieg", "Spanisch selbst lernen", "Spanisch selbst lernen – ohne Kurs, mit Plan", ["selbst lernen", "ohne Kurs", "Selbststudium"]),
     plan("2027-04-19", "spanisch-lernen-mit-podcasts", "hoeren", "Hören & Verstehen", "Spanisch mit Podcasts", "Spanisch lernen mit Podcasts – für jedes Niveau", ["Podcasts"]),

@@ -3579,5 +3579,1479 @@
     "With *de* + person: *la casa de él / de ella / de usted / de ellos*."
    ]
   ]
+ },
+ {
+  "id": "reflexiv-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-03-05",
+  "ab_en": "2027-03-05",
+  "slug_de": "reflexive-verben-spanisch-uebung",
+  "slug_en": "spanish-reflexive-verbs-exercise",
+  "stichworte_de": [
+   "reflexive Verben",
+   "reflexiven Verben"
+  ],
+  "stichworte_en": [
+   "reflexive verbs",
+   "Spanish reflexive verbs"
+  ],
+  "titel_de": "Reflexive Verben im Spanischen: me, te, se – Übung mit Lösungen",
+  "titel_en": "Spanish reflexive verbs: me, te, se – exercise with answers",
+  "kurz_titel_de": "reflexive Verben",
+  "kurz_titel_en": "reflexive verbs",
+  "seitentitel_de": "Reflexive Verben Spanisch Übung: me, te, se",
+  "seitentitel_en": "Spanish Reflexive Verbs Exercise: me, te, se",
+  "beschreibung_de": "levantarse, llamarse, ducharse: wie spanische reflexive Verben funktionieren, wohin das Pronomen gehört und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "Levantarse, llamarse, ducharse: how Spanish reflexive verbs work, where the pronoun goes, and 12 practice sentences with answers.",
+  "kurz_de": "Reflexive Verben erkennst du an **-se** im Infinitiv: *levantarse* (aufstehen), *llamarse* (heißen). Beim Konjugieren wandert das *se* als Pronomen **vor das Verb**: **me** levanto, **te** levantas, **se** levanta, **nos** levantamos, **os** levantáis, **se** levantan. Beim Infinitiv hängt es hinten dran: *Voy a ducharme.*",
+  "kurz_en": "Reflexive verbs end in **-se** in the infinitive: *levantarse* (to get up), *llamarse* (to be called). When conjugated, the *se* becomes a pronoun **before the verb**: **me** levanto, **te** levantas, **se** levanta, **nos** levantamos, **os** levantáis, **se** levantan. With an infinitive it attaches to the end: *Voy a ducharme.*",
+  "bild_titel_de": "Reflexive Verben",
+  "bild_titel_en": "Reflexive verbs",
+  "bild_unter_de": "levantarse – aufstehen",
+  "bild_unter_en": "levantarse – to get up",
+  "bild_alt_de": "Infografik: Konjugation des spanischen reflexiven Verbs levantarse",
+  "bild_alt_en": "Infographic: conjugation of the Spanish reflexive verb levantarse",
+  "tafel_de": [
+   [
+    "ich stehe auf",
+    "me levanto"
+   ],
+   [
+    "du stehst auf",
+    "te levantas"
+   ],
+   [
+    "er / sie steht auf",
+    "se levanta"
+   ],
+   [
+    "wir stehen auf",
+    "nos levantamos"
+   ],
+   [
+    "ihr steht auf",
+    "os levantáis"
+   ],
+   [
+    "sie stehen auf",
+    "se levantan"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I get up",
+    "me levanto"
+   ],
+   [
+    "you get up",
+    "te levantas"
+   ],
+   [
+    "he / she gets up",
+    "se levanta"
+   ],
+   [
+    "we get up",
+    "nos levantamos"
+   ],
+   [
+    "you (pl.) get up",
+    "os levantáis"
+   ],
+   [
+    "they get up",
+    "se levantan"
+   ]
+  ],
+  "intro_de": [
+   "Den Tagesablauf beschreibst du auf Spanisch fast nur mit reflexiven Verben: aufstehen, duschen, sich anziehen, ins Bett gehen. Das Prinzip kennst du aus dem Deutschen – nur stehen die Pronomen woanders."
+  ],
+  "intro_en": [
+   "Spanish describes a daily routine almost entirely with reflexive verbs: get up, shower, get dressed, go to bed. The trick is knowing where the little pronoun goes."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "Pronomen",
+     "llamarse",
+     "ducharse"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*me*",
+      "*me llamo*",
+      "*me ducho*"
+     ],
+     [
+      "tú",
+      "*te*",
+      "*te llamas*",
+      "*te duchas*"
+     ],
+     [
+      "él / ella / usted",
+      "*se*",
+      "*se llama*",
+      "*se ducha*"
+     ],
+     [
+      "nosotros",
+      "*nos*",
+      "*nos llamamos*",
+      "*nos duchamos*"
+     ],
+     [
+      "vosotros",
+      "*os*",
+      "*os llamáis*",
+      "*os ducháis*"
+     ],
+     [
+      "ellos / ustedes",
+      "*se*",
+      "*se llaman*",
+      "*se duchan*"
+     ]
+    ]
+   },
+   "Mit Infinitiv oder Gerundium kann das Pronomen hinten dranhängen oder vorne stehen: *Voy a levantarme* = *Me voy a levantar*. Bei Verneinung steht *no* vor dem Pronomen: *No me acuerdo.*"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "pronoun",
+     "llamarse",
+     "ducharse"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*me*",
+      "*me llamo*",
+      "*me ducho*"
+     ],
+     [
+      "tú",
+      "*te*",
+      "*te llamas*",
+      "*te duchas*"
+     ],
+     [
+      "él / ella / usted",
+      "*se*",
+      "*se llama*",
+      "*se ducha*"
+     ],
+     [
+      "nosotros",
+      "*nos*",
+      "*nos llamamos*",
+      "*nos duchamos*"
+     ],
+     [
+      "vosotros",
+      "*os*",
+      "*os llamáis*",
+      "*os ducháis*"
+     ],
+     [
+      "ellos / ustedes",
+      "*se*",
+      "*se llaman*",
+      "*se duchan*"
+     ]
+    ]
+   },
+   "With an infinitive or gerund the pronoun can attach to the end or go in front: *Voy a levantarme* = *Me voy a levantar*. In negatives, *no* comes before the pronoun: *No me acuerdo.*"
+  ],
+  "aufgabe_de": "Wähle das passende Pronomen oder die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right pronoun or form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Yo ___ llamo Laura.",
+    "loesung": "me",
+    "optionen": [
+     "me",
+     "te",
+     "se"
+    ],
+    "de": "Ich heiße Laura.",
+    "en": "My name is Laura.",
+    "warum_de": "*yo* → *me*.",
+    "warum_en": "*yo* → *me*."
+   },
+   {
+    "satz": "¿Cómo ___ llamas?",
+    "loesung": "te",
+    "optionen": [
+     "me",
+     "te",
+     "se"
+    ],
+    "de": "Wie heißt du?",
+    "en": "What’s your name?",
+    "warum_de": "*tú* → *te*.",
+    "warum_en": "*tú* → *te*."
+   },
+   {
+    "satz": "Mi hijo ___ levanta a las siete.",
+    "loesung": "se",
+    "optionen": [
+     "le",
+     "se",
+     "te"
+    ],
+    "de": "Mein Sohn steht um sieben auf.",
+    "en": "My son gets up at seven.",
+    "warum_de": "*él* → *se*.",
+    "warum_en": "*él* → *se*."
+   },
+   {
+    "satz": "Nosotros ___ acostamos tarde.",
+    "loesung": "nos",
+    "optionen": [
+     "nos",
+     "os",
+     "se"
+    ],
+    "de": "Wir gehen spät ins Bett.",
+    "en": "We go to bed late.",
+    "warum_de": "*nosotros* → *nos*.",
+    "warum_en": "*nosotros* → *nos*."
+   },
+   {
+    "satz": "Por la mañana me ___. (duchar)",
+    "loesung": "ducho",
+    "optionen": [
+     "ducho",
+     "ducha",
+     "duchar"
+    ],
+    "de": "Morgens dusche ich.",
+    "en": "I shower in the morning.",
+    "warum_de": "*me* + ich-Form: *me ducho*.",
+    "warum_en": "*me* + yo-form: *me ducho*."
+   },
+   {
+    "satz": "¿A qué hora ___ despertáis?",
+    "loesung": "os",
+    "optionen": [
+     "nos",
+     "os",
+     "se"
+    ],
+    "de": "Um wie viel Uhr wacht ihr auf?",
+    "en": "What time do you (pl.) wake up?",
+    "warum_de": "*vosotros* → *os*.",
+    "warum_en": "*vosotros* → *os*."
+   },
+   {
+    "satz": "Voy a ___ ahora. (ducharse, yo)",
+    "loesung": "ducharme",
+    "optionen": [
+     "ducharse",
+     "ducharme",
+     "me ducho"
+    ],
+    "de": "Ich gehe jetzt duschen.",
+    "en": "I’m going to have a shower now.",
+    "warum_de": "Nach *voy a* Infinitiv, Pronomen hängt hinten: *ducharme*.",
+    "warum_en": "After *voy a* comes the infinitive with the pronoun attached: *ducharme*."
+   },
+   {
+    "satz": "Los niños ___ visten solos.",
+    "loesung": "se",
+    "optionen": [
+     "se",
+     "les",
+     "nos"
+    ],
+    "de": "Die Kinder ziehen sich allein an.",
+    "en": "The children get dressed by themselves.",
+    "warum_de": "*ellos* → *se*.",
+    "warum_en": "*ellos* → *se*."
+   },
+   {
+    "satz": "No ___ acuerdo de su nombre.",
+    "loesung": "me",
+    "optionen": [
+     "me",
+     "se",
+     "yo"
+    ],
+    "de": "Ich erinnere mich nicht an seinen Namen.",
+    "en": "I can’t remember his name.",
+    "warum_de": "*no* steht vor dem Pronomen: *No me acuerdo.*",
+    "warum_en": "*no* goes before the pronoun: *No me acuerdo.*"
+   },
+   {
+    "satz": "Mi abuela ___ siente mejor hoy.",
+    "loesung": "se",
+    "optionen": [
+     "se",
+     "le",
+     "me"
+    ],
+    "de": "Meiner Oma geht es heute besser.",
+    "en": "My grandmother feels better today.",
+    "warum_de": "*sentirse* (sich fühlen), *ella* → *se*.",
+    "warum_en": "*sentirse* (to feel), *ella* → *se*."
+   },
+   {
+    "satz": "¿Te ___ los dientes después de comer? (lavar)",
+    "loesung": "lavas",
+    "optionen": [
+     "lavo",
+     "lavas",
+     "lava"
+    ],
+    "de": "Putzt du dir nach dem Essen die Zähne?",
+    "en": "Do you brush your teeth after eating?",
+    "warum_de": "*te* + du-Form: *te lavas*.",
+    "warum_en": "*te* + tú-form: *te lavas*."
+   },
+   {
+    "satz": "¡No ___ preocupes!",
+    "loesung": "te",
+    "optionen": [
+     "te",
+     "se",
+     "me"
+    ],
+    "de": "Mach dir keine Sorgen!",
+    "en": "Don’t worry!",
+    "warum_de": "Feste Wendung an *tú*: *No te preocupes.*",
+    "warum_en": "Set phrase addressing *tú*: *No te preocupes.*"
+   }
+  ],
+  "faq_de": [
+   [
+    "Woran erkenne ich ein reflexives Verb im Spanischen?",
+    "Am *-se* am Ende des Infinitivs: *levantarse, llamarse, sentarse*. Im Wörterbuch steht es meist so."
+   ],
+   [
+    "Wohin kommt das Pronomen bei reflexiven Verben?",
+    "Vor das konjugierte Verb (*me levanto*), oder angehängt an Infinitiv, Gerundium und bejahten Imperativ (*levantarme, levantándome, ¡levántate!*)."
+   ],
+   [
+    "Ist jedes deutsche reflexive Verb auch im Spanischen reflexiv?",
+    "Nein. *aufstehen* ist auf Deutsch nicht reflexiv, *levantarse* schon. Umgekehrt ist *sich erinnern* reflexiv, *recordar* aber nicht (*acordarse* dagegen schon). Am besten lernst du die Verben mit *-se*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I recognise a reflexive verb in Spanish?",
+    "By the *-se* at the end of the infinitive: *levantarse, llamarse, sentarse*. Dictionaries list them that way."
+   ],
+   [
+    "Where does the pronoun go with reflexive verbs?",
+    "Before the conjugated verb (*me levanto*), or attached to an infinitive, gerund or positive command (*levantarme, levantándome, ¡levántate!*)."
+   ],
+   [
+    "Why is “llamarse” reflexive?",
+    "Literally *me llamo* means “I call myself”. Many everyday verbs are reflexive in Spanish where English isn’t: *levantarse* (get up), *acostarse* (go to bed), *sentarse* (sit down)."
+   ]
+  ]
+ },
+ {
+  "id": "demonstrativ-1",
+  "thema": "demonstrativ",
+  "niveau": "A1",
+  "ab_de": "2027-03-12",
+  "ab_en": "2027-03-12",
+  "slug_de": "este-ese-aquel-uebung",
+  "slug_en": "este-ese-aquel-exercise",
+  "stichworte_de": [
+   "este, ese, aquel",
+   "Demonstrativbegleiter"
+  ],
+  "stichworte_en": [
+   "este, ese, aquel",
+   "demonstrative adjectives"
+  ],
+  "titel_de": "este, ese, aquel: Demonstrativbegleiter – Übung mit Lösungen",
+  "titel_en": "Este, ese, aquel: Spanish demonstratives – exercise with answers",
+  "kurz_titel_de": "este, ese, aquel",
+  "kurz_titel_en": "este, ese, aquel",
+  "seitentitel_de": "este, ese, aquel Übung mit Lösungen (A1)",
+  "seitentitel_en": "Este, Ese, Aquel Exercise with Answers (A1)",
+  "beschreibung_de": "Dieser, der da, jener: wie die drei spanischen Demonstrativbegleiter funktionieren, alle Formen in einer Tabelle und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "This, that, that over there: how the three Spanish demonstratives work, every form in one table, and 12 practice sentences with answers.",
+  "kurz_de": "Spanisch hat drei Entfernungsstufen: **este** (dieser hier, nah bei mir), **ese** (der da, nah bei dir) und **aquel** (jener dort, weit weg). Alle passen sich an Geschlecht und Zahl an: *este libro, esta casa, estos libros, estas casas*. Für etwas Unbestimmtes gibt es die neutralen Formen **esto, eso, aquello**: *¿Qué es esto?*",
+  "kurz_en": "Spanish has three distances: **este** (this, near me), **ese** (that, near you) and **aquel** (that over there, far away). All agree in gender and number: *este libro, esta casa, estos libros, estas casas*. For something unspecified there are neuter forms **esto, eso, aquello**: *¿Qué es esto?*",
+  "bild_titel_de": "este, ese, aquel",
+  "bild_titel_en": "este, ese, aquel",
+  "bild_unter_de": "hier, da, dort",
+  "bild_unter_en": "here, there, over there",
+  "bild_alt_de": "Infografik: spanische Demonstrativbegleiter este, ese und aquel mit allen Formen",
+  "bild_alt_en": "Infographic: Spanish demonstratives este, ese and aquel with all forms",
+  "tafel_de": [
+   [
+    "dieser (hier)",
+    "este, esta"
+   ],
+   [
+    "diese (hier, Pl.)",
+    "estos, estas"
+   ],
+   [
+    "der da",
+    "ese, esa"
+   ],
+   [
+    "die da (Pl.)",
+    "esos, esas"
+   ],
+   [
+    "jener (dort)",
+    "aquel, aquella"
+   ],
+   [
+    "das hier / da",
+    "esto / eso"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "this",
+    "este, esta"
+   ],
+   [
+    "these",
+    "estos, estas"
+   ],
+   [
+    "that (near you)",
+    "ese, esa"
+   ],
+   [
+    "those (near you)",
+    "esos, esas"
+   ],
+   [
+    "that (over there)",
+    "aquel, aquella"
+   ],
+   [
+    "this / that thing",
+    "esto / eso"
+   ]
+  ],
+  "intro_de": [
+   "Auf dem Markt zeigst du auf Tomaten, im Laden auf ein Hemd, in der Bar auf eine Tapa: Ohne *este* und *ese* kommst du nicht weit. Das System ist einfach, sobald du die drei Stufen siehst."
+  ],
+  "intro_en": [
+   "At the market you point at tomatoes, in a shop at a shirt, in a bar at a tapa: you won’t get far without *este* and *ese*. The system is simple once you see the three distances."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "männlich",
+     "weiblich",
+     "männl. Plural",
+     "weibl. Plural",
+     "neutral"
+    ],
+    "tabelle": [
+     [
+      "hier (bei mir)",
+      "*este*",
+      "*esta*",
+      "*estos*",
+      "*estas*",
+      "*esto*"
+     ],
+     [
+      "da (bei dir)",
+      "*ese*",
+      "*esa*",
+      "*esos*",
+      "*esas*",
+      "*eso*"
+     ],
+     [
+      "dort (weit weg)",
+      "*aquel*",
+      "*aquella*",
+      "*aquellos*",
+      "*aquellas*",
+      "*aquello*"
+     ]
+    ]
+   },
+   "Merkhilfe: **este** hat ein *t* wie „hier“ (*aquí*) – nah. Im Alltag reichen oft *este* und *ese*; *aquel* hörst du für deutlich Entferntes oder lange Vergangenes: *en aquella época* (damals)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "masculine",
+     "feminine",
+     "masc. plural",
+     "fem. plural",
+     "neuter"
+    ],
+    "tabelle": [
+     [
+      "here (near me)",
+      "*este*",
+      "*esta*",
+      "*estos*",
+      "*estas*",
+      "*esto*"
+     ],
+     [
+      "there (near you)",
+      "*ese*",
+      "*esa*",
+      "*esos*",
+      "*esas*",
+      "*eso*"
+     ],
+     [
+      "over there (far)",
+      "*aquel*",
+      "*aquella*",
+      "*aquellos*",
+      "*aquellas*",
+      "*aquello*"
+     ]
+    ]
+   },
+   "Memory aid: “this and these have t’s” – *este, esta, estos, estas*. In everyday speech *este* and *ese* cover most needs; *aquel* is for things clearly far away or long ago: *en aquella época* (back then)."
+  ],
+  "aufgabe_de": "Wähle die passende Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Me gusta ___ camisa. (hier)",
+    "loesung": "esta",
+    "optionen": [
+     "este",
+     "esta",
+     "estas"
+    ],
+    "de": "Mir gefällt dieses Hemd.",
+    "en": "I like this shirt.",
+    "warum_de": "*camisa* weiblich Singular, nah → *esta*.",
+    "warum_en": "*camisa* feminine singular, near → *esta*."
+   },
+   {
+    "satz": "¿Cuánto cuesta ___ libro? (bei dir)",
+    "loesung": "ese",
+    "optionen": [
+     "ese",
+     "esa",
+     "eso"
+    ],
+    "de": "Wie viel kostet das Buch da?",
+    "en": "How much is that book?",
+    "warum_de": "*libro* männlich, bei dir → *ese*.",
+    "warum_en": "*libro* masculine, near you → *ese*."
+   },
+   {
+    "satz": "___ tomates son muy buenos. (hier)",
+    "loesung": "Estos",
+    "optionen": [
+     "Estos",
+     "Estas",
+     "Esos"
+    ],
+    "de": "Diese Tomaten sind sehr gut.",
+    "en": "These tomatoes are very good.",
+    "warum_de": "*tomates* männlich Plural, nah → *estos*.",
+    "warum_en": "*tomates* masculine plural, near → *estos*."
+   },
+   {
+    "satz": "¿Ves ___ montaña? (weit weg)",
+    "loesung": "aquella",
+    "optionen": [
+     "aquel",
+     "aquella",
+     "esa"
+    ],
+    "de": "Siehst du jenen Berg dort?",
+    "en": "Can you see that mountain over there?",
+    "warum_de": "*montaña* weiblich, weit weg → *aquella*.",
+    "warum_en": "*montaña* feminine, far away → *aquella*."
+   },
+   {
+    "satz": "¿Qué es ___? (hier, unbestimmt)",
+    "loesung": "esto",
+    "optionen": [
+     "este",
+     "esto",
+     "esta"
+    ],
+    "de": "Was ist das hier?",
+    "en": "What’s this?",
+    "warum_de": "Unbekanntes Ding → neutral *esto*.",
+    "warum_en": "Unknown thing → neuter *esto*."
+   },
+   {
+    "satz": "Quiero ___ zapatos. (bei dir)",
+    "loesung": "esos",
+    "optionen": [
+     "esos",
+     "esas",
+     "eso"
+    ],
+    "de": "Ich möchte die Schuhe da.",
+    "en": "I’d like those shoes.",
+    "warum_de": "*zapatos* männlich Plural, bei dir → *esos*.",
+    "warum_en": "*zapatos* masculine plural, near you → *esos*."
+   },
+   {
+    "satz": "___ semana tengo mucho trabajo. (jetzt)",
+    "loesung": "Esta",
+    "optionen": [
+     "Este",
+     "Esta",
+     "Esa"
+    ],
+    "de": "Diese Woche habe ich viel Arbeit.",
+    "en": "I have a lot of work this week.",
+    "warum_de": "Gegenwart = „nah“ → *esta semana*.",
+    "warum_en": "Present time = “near” → *esta semana*."
+   },
+   {
+    "satz": "No entiendo ___ . (das, was du sagst)",
+    "loesung": "eso",
+    "optionen": [
+     "ese",
+     "eso",
+     "esa"
+    ],
+    "de": "Das verstehe ich nicht.",
+    "en": "I don’t understand that.",
+    "warum_de": "Gemeint ist eine Aussage, kein Nomen → neutral *eso*.",
+    "warum_en": "A statement, not a noun → neuter *eso*."
+   },
+   {
+    "satz": "En ___ época no había móviles.",
+    "loesung": "aquella",
+    "optionen": [
+     "esta",
+     "aquella",
+     "aquel"
+    ],
+    "de": "Damals gab es keine Handys.",
+    "en": "Back then there were no mobile phones.",
+    "warum_de": "Weit zurück in der Zeit → *aquella* (*época* weiblich).",
+    "warum_en": "Far back in time → *aquella* (*época* is feminine)."
+   },
+   {
+    "satz": "¿Son tuyas ___ gafas? (bei dir)",
+    "loesung": "esas",
+    "optionen": [
+     "esos",
+     "esas",
+     "esa"
+    ],
+    "de": "Ist das da deine Brille?",
+    "en": "Are those your glasses?",
+    "warum_de": "*gafas* weiblich Plural → *esas*.",
+    "warum_en": "*gafas* feminine plural → *esas*."
+   },
+   {
+    "satz": "___ restaurante es nuevo. (hier)",
+    "loesung": "Este",
+    "optionen": [
+     "Este",
+     "Esto",
+     "Esta"
+    ],
+    "de": "Dieses Restaurant ist neu.",
+    "en": "This restaurant is new.",
+    "warum_de": "Vor einem Nomen nie *esto*: *este restaurante*.",
+    "warum_en": "Never *esto* before a noun: *este restaurante*."
+   },
+   {
+    "satz": "___ chicos de allí son mis primos.",
+    "loesung": "Aquellos",
+    "optionen": [
+     "Aquellos",
+     "Aquellas",
+     "Estos"
+    ],
+    "de": "Die Jungs dort drüben sind meine Cousins.",
+    "en": "Those boys over there are my cousins.",
+    "warum_de": "*de allí* (dort) + männlich Plural → *aquellos*.",
+    "warum_en": "*de allí* (over there) + masculine plural → *aquellos*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen „este“, „ese“ und „aquel“?",
+    "Die Entfernung: *este* = hier bei mir, *ese* = da bei dir, *aquel* = dort, weit weg von beiden."
+   ],
+   [
+    "Wann benutze ich „esto“ und „eso“?",
+    "Wenn kein Nomen folgt und du etwas Unbestimmtes meinst: *¿Qué es esto?*, *Eso no es verdad.* Vor einem Nomen stehen nur *este/esta*."
+   ],
+   [
+    "Haben „éste“ und „ése“ einen Akzent?",
+    "Nach den aktuellen Regeln der Real Academia nicht mehr. Ältere Texte setzen einen Akzent, wenn das Wort allein steht (*Quiero éste*)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between “este”, “ese” and “aquel”?",
+    "Distance: *este* = here near me, *ese* = there near you, *aquel* = over there, far from both."
+   ],
+   [
+    "When do I use “esto” and “eso”?",
+    "When no noun follows and you mean something unspecified: *¿Qué es esto?*, *Eso no es verdad.* Before a noun use *este/esta*."
+   ],
+   [
+    "Do “éste” and “ése” have accents?",
+    "Not under current Real Academia rules. Older texts add an accent when the word stands alone (*Quiero éste*)."
+   ]
+  ]
+ },
+ {
+  "id": "perfecto-1",
+  "thema": "vergangenheit",
+  "niveau": "A2",
+  "ab_de": "2027-03-19",
+  "ab_en": "2027-03-19",
+  "slug_de": "preterito-perfecto-uebung",
+  "slug_en": "spanish-present-perfect-exercise",
+  "stichworte_de": [
+   "pretérito perfecto",
+   "Perfekt"
+  ],
+  "stichworte_en": [
+   "present perfect",
+   "pretérito perfecto"
+  ],
+  "titel_de": "Pretérito perfecto: he hablado, has comido – Übung mit Lösungen",
+  "titel_en": "Spanish present perfect: he hablado, has comido – exercise with answers",
+  "kurz_titel_de": "pretérito perfecto",
+  "kurz_titel_en": "present perfect",
+  "seitentitel_de": "Pretérito perfecto Übung mit Lösungen (A2)",
+  "seitentitel_en": "Spanish Present Perfect Exercise with Answers (A2)",
+  "beschreibung_de": "he hablado, has comido, ha vivido: wie das spanische Perfekt gebildet wird, die unregelmäßigen Partizipien und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "He hablado, has comido, ha vivido: how the Spanish present perfect is formed, the irregular participles, and 12 practice sentences with answers.",
+  "kurz_de": "Das *pretérito perfecto* bildest du mit **haber** + Partizip: **he, has, ha, hemos, habéis, han** + *hablado / comido / vivido*. Das Partizip endet auf **-ado** (-ar-Verben) oder **-ido** (-er/-ir-Verben) und ändert sich nie. Wichtige Ausnahmen: *hecho* (gemacht), *dicho* (gesagt), *visto* (gesehen), *escrito*, *puesto*, *vuelto*, *abierto*. In Spanien benutzt man es für Vergangenes, das noch zum „Heute“ gehört.",
+  "kurz_en": "The *pretérito perfecto* is **haber** + participle: **he, has, ha, hemos, habéis, han** + *hablado / comido / vivido*. The participle ends in **-ado** (-ar verbs) or **-ido** (-er/-ir verbs) and never changes. Key exceptions: *hecho* (done), *dicho* (said), *visto* (seen), *escrito*, *puesto*, *vuelto*, *abierto*. In Spain it’s used for past events still connected to “today”.",
+  "bild_titel_de": "Pretérito perfecto",
+  "bild_titel_en": "Present perfect",
+  "bild_unter_de": "haber + Partizip",
+  "bild_unter_en": "haber + participle",
+  "bild_alt_de": "Infografik: Bildung des spanischen pretérito perfecto mit haber und Partizip",
+  "bild_alt_en": "Infographic: forming the Spanish present perfect with haber and participle",
+  "tafel_de": [
+   [
+    "ich habe gesprochen",
+    "he hablado"
+   ],
+   [
+    "du hast gegessen",
+    "has comido"
+   ],
+   [
+    "er hat gewohnt",
+    "ha vivido"
+   ],
+   [
+    "wir haben gemacht",
+    "hemos hecho"
+   ],
+   [
+    "ihr habt gesehen",
+    "habéis visto"
+   ],
+   [
+    "sie haben gesagt",
+    "han dicho"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I have spoken",
+    "he hablado"
+   ],
+   [
+    "you have eaten",
+    "has comido"
+   ],
+   [
+    "he has lived",
+    "ha vivido"
+   ],
+   [
+    "we have done",
+    "hemos hecho"
+   ],
+   [
+    "you (pl.) have seen",
+    "habéis visto"
+   ],
+   [
+    "they have said",
+    "han dicho"
+   ]
+  ],
+  "intro_de": [
+   "„Heute habe ich …“, „Diese Woche bin ich …“, „Warst du schon mal in …?“ – für all das brauchst du in Spanien das *pretérito perfecto*. Es ist die einfachste Vergangenheitsform, weil es fast keine unregelmäßigen Endungen gibt."
+  ],
+  "intro_en": [
+   "“Today I’ve …”, “This week I’ve …”, “Have you ever been to …?” – in Spain all of these need the *pretérito perfecto*. It’s the easiest past tense because there are almost no irregular endings."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "haber",
+     "-ar",
+     "-er / -ir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*he*",
+      "*he hablado*",
+      "*he comido*"
+     ],
+     [
+      "tú",
+      "*has*",
+      "*has hablado*",
+      "*has comido*"
+     ],
+     [
+      "él / ella",
+      "*ha*",
+      "*ha hablado*",
+      "*ha vivido*"
+     ],
+     [
+      "nosotros",
+      "*hemos*",
+      "*hemos hablado*",
+      "*hemos comido*"
+     ],
+     [
+      "vosotros",
+      "*habéis*",
+      "*habéis hablado*",
+      "*habéis vivido*"
+     ],
+     [
+      "ellos",
+      "*han*",
+      "*han hablado*",
+      "*han comido*"
+     ]
+    ]
+   },
+   "Signalwörter: *hoy, esta mañana, esta semana, este año, ya, todavía no, alguna vez, nunca*. Zwischen *haber* und Partizip steht nichts – auch kein Pronomen: *Lo he visto*, nicht *He lo visto*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "haber",
+     "-ar",
+     "-er / -ir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*he*",
+      "*he hablado*",
+      "*he comido*"
+     ],
+     [
+      "tú",
+      "*has*",
+      "*has hablado*",
+      "*has comido*"
+     ],
+     [
+      "él / ella",
+      "*ha*",
+      "*ha hablado*",
+      "*ha vivido*"
+     ],
+     [
+      "nosotros",
+      "*hemos*",
+      "*hemos hablado*",
+      "*hemos comido*"
+     ],
+     [
+      "vosotros",
+      "*habéis*",
+      "*habéis hablado*",
+      "*habéis vivido*"
+     ],
+     [
+      "ellos",
+      "*han*",
+      "*han hablado*",
+      "*han comido*"
+     ]
+    ]
+   },
+   "Signal words: *hoy, esta mañana, esta semana, este año, ya, todavía no, alguna vez, nunca*. Nothing goes between *haber* and the participle – not even a pronoun: *Lo he visto*, not *He lo visto*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Hoy ___ trabajado mucho. (yo)",
+    "loesung": "he",
+    "optionen": [
+     "he",
+     "ha",
+     "has"
+    ],
+    "de": "Heute habe ich viel gearbeitet.",
+    "en": "I’ve worked a lot today.",
+    "warum_de": "*yo* → *he*.",
+    "warum_en": "*yo* → *he*."
+   },
+   {
+    "satz": "¿___ comido ya? (tú)",
+    "loesung": "Has",
+    "optionen": [
+     "Has",
+     "Ha",
+     "He"
+    ],
+    "de": "Hast du schon gegessen?",
+    "en": "Have you eaten yet?",
+    "warum_de": "*tú* → *has*.",
+    "warum_en": "*tú* → *has*."
+   },
+   {
+    "satz": "Esta semana hemos ___ en la playa. (estar)",
+    "loesung": "estado",
+    "optionen": [
+     "estado",
+     "estido",
+     "estamos"
+    ],
+    "de": "Diese Woche waren wir am Strand.",
+    "en": "We’ve been at the beach this week.",
+    "warum_de": "*-ar* → *-ado*: *estado*.",
+    "warum_en": "*-ar* → *-ado*: *estado*."
+   },
+   {
+    "satz": "¿Habéis ___ la película? (ver)",
+    "loesung": "visto",
+    "optionen": [
+     "vido",
+     "visto",
+     "veído"
+    ],
+    "de": "Habt ihr den Film gesehen?",
+    "en": "Have you (pl.) seen the film?",
+    "warum_de": "Unregelmäßig: *ver → visto*.",
+    "warum_en": "Irregular: *ver → visto*."
+   },
+   {
+    "satz": "Mi hermana ___ vivido en Chile.",
+    "loesung": "ha",
+    "optionen": [
+     "ha",
+     "han",
+     "he"
+    ],
+    "de": "Meine Schwester hat in Chile gewohnt.",
+    "en": "My sister has lived in Chile.",
+    "warum_de": "*ella* → *ha*.",
+    "warum_en": "*ella* → *ha*."
+   },
+   {
+    "satz": "Todavía no he ___ los deberes. (hacer)",
+    "loesung": "hecho",
+    "optionen": [
+     "hacido",
+     "hecho",
+     "hacho"
+    ],
+    "de": "Ich habe die Hausaufgaben noch nicht gemacht.",
+    "en": "I haven’t done my homework yet.",
+    "warum_de": "Unregelmäßig: *hacer → hecho*.",
+    "warum_en": "Irregular: *hacer → hecho*."
+   },
+   {
+    "satz": "¿Quién ha ___ eso? (decir)",
+    "loesung": "dicho",
+    "optionen": [
+     "decido",
+     "dicho",
+     "dito"
+    ],
+    "de": "Wer hat das gesagt?",
+    "en": "Who said that?",
+    "warum_de": "Unregelmäßig: *decir → dicho*.",
+    "warum_en": "Irregular: *decir → dicho*."
+   },
+   {
+    "satz": "Mis padres ___ llegado esta mañana.",
+    "loesung": "han",
+    "optionen": [
+     "ha",
+     "han",
+     "hemos"
+    ],
+    "de": "Meine Eltern sind heute Morgen angekommen.",
+    "en": "My parents arrived this morning.",
+    "warum_de": "*ellos* → *han*. Auch „sein“-Verben bilden das Perfekt mit *haber*.",
+    "warum_en": "*ellos* → *han*. Spanish always uses *haber*."
+   },
+   {
+    "satz": "¿Alguna vez has ___ paella? (comer)",
+    "loesung": "comido",
+    "optionen": [
+     "comado",
+     "comido",
+     "comiendo"
+    ],
+    "de": "Hast du schon mal Paella gegessen?",
+    "en": "Have you ever eaten paella?",
+    "warum_de": "*-er* → *-ido*: *comido*.",
+    "warum_en": "*-er* → *-ido*: *comido*."
+   },
+   {
+    "satz": "Ya ___ escrito el correo. (yo)",
+    "loesung": "he",
+    "optionen": [
+     "he",
+     "ha",
+     "hemos"
+    ],
+    "de": "Ich habe die Mail schon geschrieben.",
+    "en": "I’ve already written the email.",
+    "warum_de": "*yo* → *he*; Partizip *escrito* ist unregelmäßig.",
+    "warum_en": "*yo* → *he*; the participle *escrito* is irregular."
+   },
+   {
+    "satz": "¿Quién ha ___ la ventana? (abrir)",
+    "loesung": "abierto",
+    "optionen": [
+     "abrido",
+     "abierto",
+     "abrito"
+    ],
+    "de": "Wer hat das Fenster geöffnet?",
+    "en": "Who opened the window?",
+    "warum_de": "Unregelmäßig: *abrir → abierto*.",
+    "warum_en": "Irregular: *abrir → abierto*."
+   },
+   {
+    "satz": "Lo ___ visto. (nosotros)",
+    "loesung": "hemos",
+    "optionen": [
+     "hemos",
+     "habemos",
+     "han"
+    ],
+    "de": "Wir haben es gesehen.",
+    "en": "We’ve seen it.",
+    "warum_de": "*nosotros* → *hemos*. Pronomen *lo* steht vor *haber*.",
+    "warum_en": "*nosotros* → *hemos*. The pronoun *lo* goes before *haber*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutzt man das pretérito perfecto?",
+    "In Spanien für Vergangenes in einem Zeitraum, der noch andauert (*hoy, esta semana, este año*) und für Lebenserfahrung (*¿Has estado en México?*). In Lateinamerika steht dafür oft das *indefinido*."
+   ],
+   [
+    "Gibt es „sein“ als Hilfsverb wie im Deutschen?",
+    "Nein. Spanisch bildet das Perfekt immer mit *haber*: *He ido* – ich bin gegangen, *Ha llegado* – er ist angekommen."
+   ],
+   [
+    "Welche Partizipien sind unregelmäßig?",
+    "Die wichtigsten: *hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto*. Alle anderen enden auf *-ado* oder *-ido*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do you use the pretérito perfecto?",
+    "In Spain for past events within a time period that’s still going on (*hoy, esta semana, este año*) and for life experience (*¿Has estado en México?*). Latin America often uses the preterite instead."
+   ],
+   [
+    "Does Spanish ever use “ser” as the helper, like French “être”?",
+    "No. The perfect always uses *haber*: *He ido* – I have gone, *Ha llegado* – he has arrived."
+   ],
+   [
+    "Which participles are irregular?",
+    "The key ones: *hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto*. All others end in *-ado* or *-ido*."
+   ]
+  ]
+ },
+ {
+  "id": "ir-a-1",
+  "thema": "zukunft",
+  "niveau": "A1",
+  "ab_de": "2027-03-26",
+  "ab_en": "2027-03-26",
+  "slug_de": "ir-a-infinitiv-uebung",
+  "slug_en": "ir-a-infinitive-exercise",
+  "stichworte_de": [
+   "ir a",
+   "nahe Zukunft"
+  ],
+  "stichworte_en": [
+   "ir a",
+   "near future"
+  ],
+  "titel_de": "Die Zukunft mit ir a + Infinitiv – Übung mit Lösungen",
+  "titel_en": "Spanish near future with ir a + infinitive – exercise with answers",
+  "kurz_titel_de": "ir a + Infinitiv",
+  "kurz_titel_en": "ir a + infinitive",
+  "seitentitel_de": "ir a + Infinitiv Übung mit Lösungen (A1)",
+  "seitentitel_en": "Ir a + Infinitive Exercise with Answers (A1)",
+  "beschreibung_de": "Voy a comer, vamos a viajar: die einfachste spanische Zukunftsform, wie du sie bildest und wann du sie benutzt – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Voy a comer, vamos a viajar: the easiest Spanish future form, how to build it and when to use it – with 12 practice sentences and answers.",
+  "kurz_de": "Die nahe Zukunft bildest du mit **ir** (konjugiert) + **a** + **Infinitiv**: *Voy a comer.* – Ich werde essen. Die Formen von *ir*: **voy, vas, va, vamos, vais, van**. Diese Form ist im Alltag häufiger als das Futur und drückt Pläne und Absichten aus: *Este verano vamos a viajar a Perú.*",
+  "kurz_en": "The near future is **ir** (conjugated) + **a** + **infinitive**: *Voy a comer.* – I’m going to eat. The forms of *ir*: **voy, vas, va, vamos, vais, van**. In everyday speech it’s more common than the simple future and expresses plans and intentions: *Este verano vamos a viajar a Perú.*",
+  "bild_titel_de": "ir a + Infinitiv",
+  "bild_titel_en": "ir a + infinitive",
+  "bild_unter_de": "Die nahe Zukunft",
+  "bild_unter_en": "The near future",
+  "bild_alt_de": "Infografik: spanische Zukunft mit ir a und Infinitiv",
+  "bild_alt_en": "Infographic: Spanish near future with ir a and infinitive",
+  "tafel_de": [
+   [
+    "ich werde essen",
+    "voy a comer"
+   ],
+   [
+    "du wirst arbeiten",
+    "vas a trabajar"
+   ],
+   [
+    "es wird regnen",
+    "va a llover"
+   ],
+   [
+    "wir werden reisen",
+    "vamos a viajar"
+   ],
+   [
+    "ihr werdet sehen",
+    "vais a ver"
+   ],
+   [
+    "sie werden kommen",
+    "van a venir"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I’m going to eat",
+    "voy a comer"
+   ],
+   [
+    "you’re going to work",
+    "vas a trabajar"
+   ],
+   [
+    "it’s going to rain",
+    "va a llover"
+   ],
+   [
+    "we’re going to travel",
+    "vamos a viajar"
+   ],
+   [
+    "you (pl.) are going to see",
+    "vais a ver"
+   ],
+   [
+    "they’re going to come",
+    "van a venir"
+   ]
+  ],
+  "intro_de": [
+   "Wer *voy, vas, va* kann, kann ab sofort über morgen, das Wochenende und den nächsten Urlaub sprechen – mit jedem Verb, das du im Infinitiv kennst. Das ist der schnellste Weg zu mehr Sätzen."
+  ],
+  "intro_en": [
+   "Know *voy, vas, va* and you can talk about tomorrow, the weekend and your next holiday – with every verb you know in the infinitive. It’s the fastest way to more sentences."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "ir",
+     "+ a + Infinitiv"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*voy*",
+      "*voy a estudiar*"
+     ],
+     [
+      "tú",
+      "*vas*",
+      "*vas a llamar*"
+     ],
+     [
+      "él / ella / usted",
+      "*va*",
+      "*va a llover*"
+     ],
+     [
+      "nosotros",
+      "*vamos*",
+      "*vamos a salir*"
+     ],
+     [
+      "vosotros",
+      "*vais*",
+      "*vais a ver*"
+     ],
+     [
+      "ellos / ustedes",
+      "*van*",
+      "*van a venir*"
+     ]
+    ]
+   },
+   "Das *a* darf nie fehlen: *Voy a comer*, nicht *Voy comer*. *Vamos a* + Infinitiv kann auch „Lass uns …“ heißen: *¡Vamos a bailar!* – Lass uns tanzen!"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "ir",
+     "+ a + infinitive"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*voy*",
+      "*voy a estudiar*"
+     ],
+     [
+      "tú",
+      "*vas*",
+      "*vas a llamar*"
+     ],
+     [
+      "él / ella / usted",
+      "*va*",
+      "*va a llover*"
+     ],
+     [
+      "nosotros",
+      "*vamos*",
+      "*vamos a salir*"
+     ],
+     [
+      "vosotros",
+      "*vais*",
+      "*vais a ver*"
+     ],
+     [
+      "ellos / ustedes",
+      "*van*",
+      "*van a venir*"
+     ]
+    ]
+   },
+   "Never drop the *a*: *Voy a comer*, not *Voy comer*. *Vamos a* + infinitive can also mean “Let’s …”: *¡Vamos a bailar!* – Let’s dance!"
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Mañana ___ a trabajar en casa. (yo)",
+    "loesung": "voy",
+    "optionen": [
+     "voy",
+     "va",
+     "vas"
+    ],
+    "de": "Morgen werde ich zu Hause arbeiten.",
+    "en": "Tomorrow I’m going to work from home.",
+    "warum_de": "*yo* → *voy*.",
+    "warum_en": "*yo* → *voy*."
+   },
+   {
+    "satz": "¿Qué ___ a hacer el fin de semana? (tú)",
+    "loesung": "vas",
+    "optionen": [
+     "vas",
+     "va",
+     "vais"
+    ],
+    "de": "Was machst du am Wochenende?",
+    "en": "What are you doing at the weekend?",
+    "warum_de": "*tú* → *vas*.",
+    "warum_en": "*tú* → *vas*."
+   },
+   {
+    "satz": "Mira las nubes, va ___ llover.",
+    "loesung": "a",
+    "optionen": [
+     "a",
+     "de",
+     "–"
+    ],
+    "de": "Schau die Wolken an, es wird regnen.",
+    "en": "Look at the clouds, it’s going to rain.",
+    "warum_de": "*ir* + **a** + Infinitiv – das *a* ist Pflicht.",
+    "warum_en": "*ir* + **a** + infinitive – the *a* is required."
+   },
+   {
+    "satz": "Este verano ___ a viajar a México. (nosotros)",
+    "loesung": "vamos",
+    "optionen": [
+     "vamos",
+     "van",
+     "imos"
+    ],
+    "de": "Diesen Sommer reisen wir nach Mexiko.",
+    "en": "This summer we’re going to travel to Mexico.",
+    "warum_de": "*nosotros* → *vamos*.",
+    "warum_en": "*nosotros* → *vamos*."
+   },
+   {
+    "satz": "Mis amigos van a ___ a las ocho. (venir)",
+    "loesung": "venir",
+    "optionen": [
+     "vienen",
+     "venir",
+     "viniendo"
+    ],
+    "de": "Meine Freunde kommen um acht.",
+    "en": "My friends are coming at eight.",
+    "warum_de": "Nach *ir a* steht der Infinitiv.",
+    "warum_en": "*ir a* is followed by the infinitive."
+   },
+   {
+    "satz": "¿___ a cenar con nosotros? (vosotros)",
+    "loesung": "Vais",
+    "optionen": [
+     "Vais",
+     "Vamos",
+     "Van"
+    ],
+    "de": "Esst ihr mit uns zu Abend?",
+    "en": "Are you (pl.) going to have dinner with us?",
+    "warum_de": "*vosotros* → *vais*.",
+    "warum_en": "*vosotros* → *vais*."
+   },
+   {
+    "satz": "Mi jefe ___ a llamar más tarde.",
+    "loesung": "va",
+    "optionen": [
+     "va",
+     "voy",
+     "van"
+    ],
+    "de": "Mein Chef ruft später an.",
+    "en": "My boss is going to call later.",
+    "warum_de": "*él* → *va*.",
+    "warum_en": "*él* → *va*."
+   },
+   {
+    "satz": "No voy a ___ nada. (decir)",
+    "loesung": "decir",
+    "optionen": [
+     "digo",
+     "decir",
+     "dicho"
+    ],
+    "de": "Ich werde nichts sagen.",
+    "en": "I’m not going to say anything.",
+    "warum_de": "Infinitiv nach *voy a*; *no* steht vor *voy*.",
+    "warum_en": "Infinitive after *voy a*; *no* goes before *voy*."
+   },
+   {
+    "satz": "¿Usted ___ a pagar con tarjeta?",
+    "loesung": "va",
+    "optionen": [
+     "va",
+     "vas",
+     "van"
+    ],
+    "de": "Zahlen Sie mit Karte?",
+    "en": "Are you going to pay by card?",
+    "warum_de": "*usted* hat die Form von *él*: *va*.",
+    "warum_en": "*usted* takes the *él*-form: *va*."
+   },
+   {
+    "satz": "Los niños ___ a dormir en casa de los abuelos.",
+    "loesung": "van",
+    "optionen": [
+     "va",
+     "van",
+     "vamos"
+    ],
+    "de": "Die Kinder schlafen bei den Großeltern.",
+    "en": "The kids are going to sleep at their grandparents’.",
+    "warum_de": "*ellos* → *van*.",
+    "warum_en": "*ellos* → *van*."
+   },
+   {
+    "satz": "¡___ a bailar! (Lass uns …)",
+    "loesung": "Vamos",
+    "optionen": [
+     "Vamos",
+     "Voy",
+     "Vais"
+    ],
+    "de": "Lass uns tanzen!",
+    "en": "Let’s dance!",
+    "warum_de": "*Vamos a* + Infinitiv = „Lass uns …“.",
+    "warum_en": "*Vamos a* + infinitive = “Let’s …”."
+   },
+   {
+    "satz": "Voy a ___ mañana temprano. (levantarse)",
+    "loesung": "levantarme",
+    "optionen": [
+     "levantarse",
+     "levantarme",
+     "me levanto"
+    ],
+    "de": "Ich werde morgen früh aufstehen.",
+    "en": "I’m going to get up early tomorrow.",
+    "warum_de": "Reflexives Pronomen hängt am Infinitiv: *levantarme*.",
+    "warum_en": "The reflexive pronoun attaches to the infinitive: *levantarme*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen „voy a comer“ und „comeré“?",
+    "*Voy a comer* drückt Pläne und Absichten aus und ist im Alltag viel häufiger. *Comeré* (Futur) klingt formeller oder distanzierter."
+   ],
+   [
+    "Kann ich „ir a“ mit jedem Verb benutzen?",
+    "Ja, mit jedem Verb im Infinitiv – auch mit *ir* selbst: *Voy a ir al cine.* – Ich werde ins Kino gehen."
+   ],
+   [
+    "Wie sage ich „Ich werde nicht …“?",
+    "*No* vor *ir*: *No voy a trabajar mañana.* – Morgen werde ich nicht arbeiten."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between “voy a comer” and “comeré”?",
+    "*Voy a comer* expresses plans and intentions and is far more common in speech. *Comeré* (simple future) sounds more formal or distant."
+   ],
+   [
+    "Can I use “ir a” with any verb?",
+    "Yes, with any infinitive – even *ir* itself: *Voy a ir al cine.* – I’m going to go to the cinema."
+   ],
+   [
+    "How do I say “I’m not going to …”?",
+    "Put *no* before *ir*: *No voy a trabajar mañana.* – I’m not going to work tomorrow."
+   ]
+  ]
  }
 ]

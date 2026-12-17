@@ -2714,5 +2714,1071 @@
     "*la nevera* in Spain; *el refrigerador* or *el refri* in many Latin American countries."
    ]
   ]
+ },
+ {
+  "id": "berufe",
+  "thema": "arbeit",
+  "niveau": "A1",
+  "ab_de": "2027-03-03",
+  "ab_en": "2027-03-03",
+  "slug_de": "berufe-auf-spanisch",
+  "slug_en": "jobs-in-spanish",
+  "stichworte_de": [
+   "Berufe auf Spanisch"
+  ],
+  "stichworte_en": [
+   "jobs in Spanish",
+   "professions in Spanish"
+  ],
+  "titel_de": "Berufe auf Spanisch – mit männlicher und weiblicher Form",
+  "titel_en": "Jobs in Spanish – with masculine and feminine forms",
+  "seitentitel_de": "Berufe auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Jobs in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Arzt, Lehrerin, Kellner: die häufigsten Berufe auf Spanisch mit weiblicher Form, Beispielsätzen und der Frage „Was machst du beruflich?“.",
+  "beschreibung_en": "Doctor, teacher, waiter: the most common jobs in Spanish with feminine forms, example sentences and how to ask “What do you do?”.",
+  "kurz_de": "Nach dem Beruf fragst du mit **¿A qué te dedicas?** oder **¿En qué trabajas?**. Die Antwort kommt **ohne Artikel**: *Soy profesora.* – Ich bin Lehrerin. Die meisten Berufe haben eine männliche und eine weibliche Form: *el médico / la médica*, *el camarero / la camarera*. Berufe auf **-ista** und **-e** bleiben gleich: *el / la periodista*, *el / la cantante*.",
+  "kurz_en": "Ask about someone’s job with **¿A qué te dedicas?** or **¿En qué trabajas?**. The answer has **no article**: *Soy profesora.* – I’m a teacher. Most jobs have a masculine and a feminine form: *el médico / la médica*, *el camarero / la camarera*. Jobs ending in **-ista** and **-e** don’t change: *el / la periodista*, *el / la cantante*.",
+  "bild_titel_de": "Berufe auf Spanisch",
+  "bild_titel_en": "Jobs in Spanish",
+  "bild_unter_de": "Las profesiones",
+  "bild_unter_en": "Las profesiones",
+  "bild_alt_de": "Infografik: spanische Berufsbezeichnungen mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish job titles with English translation",
+  "intro_de": [
+   "Nach dem Namen und der Herkunft kommt in fast jedem Gespräch die dritte Frage: Was machst du? Mit diesen Wörtern hast du die Antwort parat – auch für die Berufe deiner Familie."
+  ],
+  "intro_en": [
+   "After your name and where you’re from, almost every conversation gets to question three: what do you do? These words give you the answer – for your family’s jobs too."
+  ],
+  "gruppen": [
+   {
+    "de": "Häufige Berufe",
+    "en": "Common jobs",
+    "woerter": [
+     [
+      "el médico / la médica",
+      "der Arzt / die Ärztin",
+      "the doctor",
+      "Mi hermana es médica.",
+      "Meine Schwester ist Ärztin.",
+      "My sister is a doctor."
+     ],
+     [
+      "el enfermero / la enfermera",
+      "der Krankenpfleger / die Krankenschwester",
+      "the nurse",
+      "Trabaja de enfermero en un hospital.",
+      "Er arbeitet als Krankenpfleger in einem Krankenhaus.",
+      "He works as a nurse in a hospital."
+     ],
+     [
+      "el profesor / la profesora",
+      "der Lehrer / die Lehrerin",
+      "the teacher",
+      "Soy profesora de inglés.",
+      "Ich bin Englischlehrerin.",
+      "I’m an English teacher."
+     ],
+     [
+      "el camarero / la camarera",
+      "der Kellner / die Kellnerin",
+      "the waiter / waitress",
+      "El camarero es muy simpático.",
+      "Der Kellner ist sehr nett.",
+      "The waiter is very friendly."
+     ],
+     [
+      "el cocinero / la cocinera",
+      "der Koch / die Köchin",
+      "the cook",
+      "Mi padre es cocinero.",
+      "Mein Vater ist Koch.",
+      "My father is a cook."
+     ],
+     [
+      "el abogado / la abogada",
+      "der Anwalt / die Anwältin",
+      "the lawyer",
+      "Necesito un abogado.",
+      "Ich brauche einen Anwalt.",
+      "I need a lawyer."
+     ],
+     [
+      "el ingeniero / la ingeniera",
+      "der Ingenieur / die Ingenieurin",
+      "the engineer",
+      "Trabaja como ingeniera en Bilbao.",
+      "Sie arbeitet als Ingenieurin in Bilbao.",
+      "She works as an engineer in Bilbao."
+     ],
+     [
+      "el / la periodista",
+      "der Journalist / die Journalistin",
+      "the journalist",
+      "Es periodista en un periódico.",
+      "Sie ist Journalistin bei einer Zeitung.",
+      "She’s a journalist at a newspaper."
+     ],
+     [
+      "el / la dependiente",
+      "der Verkäufer / die Verkäuferin",
+      "the shop assistant",
+      "La dependienta me ayuda.",
+      "Die Verkäuferin hilft mir.",
+      "The shop assistant is helping me."
+     ]
+    ]
+   },
+   {
+    "de": "Über Arbeit sprechen",
+    "en": "Talking about work",
+    "woerter": [
+     [
+      "¿A qué te dedicas?",
+      "Was machst du beruflich?",
+      "What do you do?",
+      "¿A qué te dedicas? – Soy enfermera.",
+      "Was machst du beruflich? – Ich bin Krankenschwester.",
+      "What do you do? – I’m a nurse."
+     ],
+     [
+      "trabajar",
+      "arbeiten",
+      "to work",
+      "Trabajo en una oficina.",
+      "Ich arbeite in einem Büro.",
+      "I work in an office."
+     ],
+     [
+      "el trabajo",
+      "die Arbeit",
+      "the job, work",
+      "Me gusta mi trabajo.",
+      "Ich mag meine Arbeit.",
+      "I like my job."
+     ],
+     [
+      "la empresa",
+      "die Firma",
+      "the company",
+      "Trabajo en una empresa alemana.",
+      "Ich arbeite bei einer deutschen Firma.",
+      "I work for a German company."
+     ],
+     [
+      "estar jubilado / jubilada",
+      "in Rente sein",
+      "to be retired",
+      "Mi madre ya está jubilada.",
+      "Meine Mutter ist schon in Rente.",
+      "My mother is already retired."
+     ],
+     [
+      "estudiar",
+      "studieren",
+      "to study",
+      "Estudio Medicina en Granada.",
+      "Ich studiere Medizin in Granada.",
+      "I study medicine in Granada."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Beim Beruf fällt der Artikel weg: *Soy médico* (nicht *Soy un médico*). Den Artikel brauchst du erst mit Adjektiv: *Es un médico muy bueno.*",
+   {
+    "kasten": [
+     "Viele Berufe auf **-ista** und **-e** sind für Männer und Frauen gleich, nur der Artikel ändert sich: *el / la taxista*, *el / la estudiante*. Bei *dependiente* sagt man aber oft auch *la dependienta*."
+    ]
+   },
+   "„als … arbeiten“ heißt *trabajar de* oder *trabajar como*: *Trabajo de camarero en verano.*"
+  ],
+  "merk_en": [
+   "No article with jobs: *Soy médico* (not *Soy un médico*). You only add the article with an adjective: *Es un médico muy bueno.*",
+   {
+    "kasten": [
+     "Many jobs ending in **-ista** and **-e** are the same for men and women – only the article changes: *el / la taxista*, *el / la estudiante*. With *dependiente*, though, *la dependienta* is common too."
+    ]
+   },
+   "“To work as …” is *trabajar de* or *trabajar como*: *Trabajo de camarero en verano.*"
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich auf Spanisch nach dem Beruf?",
+    "*¿A qué te dedicas?* (wörtlich: Womit beschäftigst du dich?) oder einfacher *¿En qué trabajas?* – höflich: *¿A qué se dedica?*"
+   ],
+   [
+    "Warum heißt es „Soy profesor“ ohne Artikel?",
+    "Im Spanischen steht vor Berufen nach *ser* kein unbestimmter Artikel – wie im Deutschen: „Ich bin Lehrer“."
+   ],
+   [
+    "Wie sagt man „arbeitslos“?",
+    "*Estoy en paro* (Spanien) oder *Estoy desempleado / desempleada*. „Ich suche Arbeit“: *Busco trabajo.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask about someone’s job in Spanish?",
+    "*¿A qué te dedicas?* (literally: What do you devote yourself to?) or simply *¿En qué trabajas?* – formal: *¿A qué se dedica?*"
+   ],
+   [
+    "Why “Soy profesor” without “un”?",
+    "Spanish drops the indefinite article before jobs after *ser*: “I am teacher”. Add it only with an adjective: *Es un profesor excelente.*"
+   ],
+   [
+    "How do you say “unemployed”?",
+    "*Estoy en paro* (Spain) or *Estoy desempleado / desempleada*. “I’m looking for work”: *Busco trabajo.*"
+   ]
+  ]
+ },
+ {
+  "id": "gefuehle",
+  "thema": "gefuehle",
+  "niveau": "A1",
+  "ab_de": "2027-03-10",
+  "ab_en": "2027-03-10",
+  "slug_de": "gefuehle-auf-spanisch",
+  "slug_en": "feelings-in-spanish",
+  "stichworte_de": [
+   "Gefühle auf Spanisch"
+  ],
+  "stichworte_en": [
+   "feelings in Spanish",
+   "emotions in Spanish"
+  ],
+  "titel_de": "Gefühle auf Spanisch – wie es dir geht, mit estar und tener",
+  "titel_en": "Feelings in Spanish – how you feel, with estar and tener",
+  "seitentitel_de": "Gefühle auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Feelings in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Contento, cansado, nervioso: Gefühle und Stimmungen auf Spanisch mit Beispielsätzen – und warum man dafür meist estar oder tener braucht.",
+  "beschreibung_en": "Contento, cansado, nervioso: feelings and moods in Spanish with example sentences – and why you usually need estar or tener for them.",
+  "kurz_de": "Gefühle drückst du meist mit **estar** + Adjektiv aus: *Estoy contento* (Ich bin froh), *Estoy cansada* (Ich bin müde), *Estoy nervioso*. Einige Gefühle stehen mit **tener** + Nomen: *Tengo miedo* (Ich habe Angst), *Tengo hambre* (Ich habe Hunger). Nach dem Befinden fragst du: **¿Cómo estás?**",
+  "kurz_en": "Feelings mostly use **estar** + adjective: *Estoy contento* (I’m happy), *Estoy cansada* (I’m tired), *Estoy nervioso* (I’m nervous). Some use **tener** + noun: *Tengo miedo* (I’m scared), *Tengo hambre* (I’m hungry). Ask how someone is with **¿Cómo estás?**",
+  "bild_titel_de": "Gefühle auf Spanisch",
+  "bild_titel_en": "Feelings in Spanish",
+  "bild_unter_de": "¿Cómo estás?",
+  "bild_unter_en": "¿Cómo estás?",
+  "bild_alt_de": "Infografik: spanische Wörter für Gefühle mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for feelings with English translation",
+  "intro_de": [
+   "Auf *¿Qué tal?* nur *bien* zu antworten, ist ein Anfang. Mit diesen Wörtern kannst du sagen, wie es dir wirklich geht – und verstehen, wie es den anderen geht."
+  ],
+  "intro_en": [
+   "Answering *¿Qué tal?* with *bien* is a start. With these words you can say how you really feel – and understand how others feel."
+  ],
+  "gruppen": [
+   {
+    "de": "estar + Gefühl",
+    "en": "estar + feeling",
+    "woerter": [
+     [
+      "contento / contenta",
+      "froh, zufrieden",
+      "happy, pleased",
+      "Estoy muy contenta con el piso.",
+      "Ich bin sehr zufrieden mit der Wohnung.",
+      "I’m very happy with the flat."
+     ],
+     [
+      "feliz",
+      "glücklich",
+      "happy",
+      "Hoy estoy muy feliz.",
+      "Heute bin ich sehr glücklich.",
+      "I’m really happy today."
+     ],
+     [
+      "triste",
+      "traurig",
+      "sad",
+      "¿Por qué estás triste?",
+      "Warum bist du traurig?",
+      "Why are you sad?"
+     ],
+     [
+      "cansado / cansada",
+      "müde",
+      "tired",
+      "Estoy cansado después del viaje.",
+      "Ich bin nach der Reise müde.",
+      "I’m tired after the trip."
+     ],
+     [
+      "nervioso / nerviosa",
+      "nervös",
+      "nervous",
+      "Estoy nerviosa por el examen.",
+      "Ich bin wegen der Prüfung nervös.",
+      "I’m nervous about the exam."
+     ],
+     [
+      "enfadado / enfadada",
+      "verärgert, sauer",
+      "angry",
+      "Mi jefe está enfadado.",
+      "Mein Chef ist sauer.",
+      "My boss is angry."
+     ],
+     [
+      "preocupado / preocupada",
+      "besorgt",
+      "worried",
+      "Estamos preocupados por ti.",
+      "Wir machen uns Sorgen um dich.",
+      "We’re worried about you."
+     ],
+     [
+      "aburrido / aburrida",
+      "gelangweilt",
+      "bored",
+      "Los niños están aburridos.",
+      "Die Kinder langweilen sich.",
+      "The kids are bored."
+     ],
+     [
+      "tranquilo / tranquila",
+      "ruhig, entspannt",
+      "calm, relaxed",
+      "Tranquilo, no pasa nada.",
+      "Ruhig, es ist nichts passiert.",
+      "Relax, it’s fine."
+     ]
+    ]
+   },
+   {
+    "de": "tener + Gefühl",
+    "en": "tener + feeling",
+    "woerter": [
+     [
+      "tener miedo",
+      "Angst haben",
+      "to be scared",
+      "Tengo miedo a los perros.",
+      "Ich habe Angst vor Hunden.",
+      "I’m scared of dogs."
+     ],
+     [
+      "tener ganas de",
+      "Lust haben auf",
+      "to feel like",
+      "Tengo ganas de ir a la playa.",
+      "Ich habe Lust, an den Strand zu gehen.",
+      "I feel like going to the beach."
+     ],
+     [
+      "tener prisa",
+      "es eilig haben",
+      "to be in a hurry",
+      "Lo siento, tengo prisa.",
+      "Tut mir leid, ich habe es eilig.",
+      "Sorry, I’m in a hurry."
+     ],
+     [
+      "tener vergüenza",
+      "sich schämen",
+      "to be embarrassed",
+      "Tengo vergüenza de hablar.",
+      "Ich traue mich nicht zu sprechen.",
+      "I’m embarrassed to speak."
+     ],
+     [
+      "¿Cómo estás?",
+      "Wie geht es dir?",
+      "How are you?",
+      "¿Cómo estás? – Un poco cansada.",
+      "Wie geht es dir? – Ein bisschen müde.",
+      "How are you? – A bit tired."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Gefühle sind Zustände, deshalb **estar**: *Estoy aburrido* – mir ist langweilig. Mit *ser* ändert sich die Bedeutung: *Soy aburrido* – ich bin ein langweiliger Mensch.",
+   {
+    "kasten": [
+     "Vorsicht, falscher Freund: *embarazada* heißt „schwanger“, nicht „verlegen“. „Mir ist das peinlich“ heißt *Me da vergüenza*."
+    ]
+   },
+   "*feliz* steht oft auch mit *ser*, wenn es um das Leben allgemein geht: *Soy feliz aquí.* – Ich bin hier glücklich."
+  ],
+  "merk_en": [
+   "Feelings are states, so they take **estar**: *Estoy aburrido* – I’m bored. With *ser* the meaning changes: *Soy aburrido* – I’m a boring person.",
+   {
+    "kasten": [
+     "False friend alert: *embarazada* means “pregnant”, not “embarrassed”. “I’m embarrassed” is *Me da vergüenza* or *Tengo vergüenza*."
+    ]
+   },
+   "*feliz* often goes with *ser* when talking about life in general: *Soy feliz aquí.* – I’m happy here."
+  ],
+  "faq_de": [
+   [
+    "Warum benutzt man bei Gefühlen „estar“?",
+    "Weil Gefühle Zustände sind, die sich ändern. *ser* beschreibt dagegen Eigenschaften: *Es triste* kann heißen „Es ist eine traurige Sache“."
+   ],
+   [
+    "Wie antworte ich auf „¿Qué tal?“",
+    "*Bien, gracias, ¿y tú?* – oder ehrlicher: *Regular* (so lala), *Un poco cansado* (etwas müde), *Fenomenal* (super)."
+   ],
+   [
+    "Was heißt „Tengo ganas“?",
+    "„Ich habe Lust“: *Tengo ganas de verte* – Ich freue mich darauf, dich zu sehen."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why do feelings use “estar”?",
+    "Because feelings are changeable states. *ser* describes characteristics: *Es triste* can mean “It’s a sad thing”."
+   ],
+   [
+    "How do I answer “¿Qué tal?”",
+    "*Bien, gracias, ¿y tú?* – or more honestly: *Regular* (so-so), *Un poco cansado* (a bit tired), *Fenomenal* (great)."
+   ],
+   [
+    "What does “Tengo ganas” mean?",
+    "“I feel like / I’m looking forward to”: *Tengo ganas de verte* – I can’t wait to see you."
+   ]
+  ]
+ },
+ {
+  "id": "stadt",
+  "thema": "stadt",
+  "niveau": "A1",
+  "ab_de": "2027-03-17",
+  "ab_en": "2027-03-17",
+  "slug_de": "nach-dem-weg-fragen-spanisch",
+  "slug_en": "asking-for-directions-in-spanish",
+  "stichworte_de": [
+   "nach dem Weg fragen",
+   "Wegbeschreibung"
+  ],
+  "stichworte_en": [
+   "asking for directions",
+   "directions in Spanish"
+  ],
+  "titel_de": "Nach dem Weg fragen auf Spanisch – Stadt, Richtungen, Sätze",
+  "titel_en": "Asking for directions in Spanish – places, directions, phrases",
+  "seitentitel_de": "Nach dem Weg fragen auf Spanisch: Sätze & Vokabeln",
+  "seitentitel_en": "Asking for Directions in Spanish: Phrases and Vocabulary",
+  "beschreibung_de": "¿Dónde está …? Die wichtigsten Wörter für die Stadt, Richtungsangaben wie a la derecha und todo recto und die Sätze, mit denen du jede Wegbeschreibung verstehst.",
+  "beschreibung_en": "¿Dónde está …? The key words for getting around town, directions like a la derecha and todo recto, and the phrases to understand any directions you’re given.",
+  "kurz_de": "Nach dem Weg fragst du mit **Perdone, ¿dónde está …?** (Entschuldigung, wo ist …?) oder **¿Hay un/una … por aquí?** (Gibt es hier ein/eine …?). Die Antworten: **todo recto** (geradeaus), **a la derecha** (rechts), **a la izquierda** (links), **la primera calle** (die erste Straße), **cerca / lejos** (nah / weit).",
+  "kurz_en": "Ask for directions with **Perdone, ¿dónde está …?** (Excuse me, where is …?) or **¿Hay un/una … por aquí?** (Is there a … around here?). The answers: **todo recto** (straight on), **a la derecha** (right), **a la izquierda** (left), **la primera calle** (the first street), **cerca / lejos** (near / far).",
+  "bild_titel_de": "Nach dem Weg fragen",
+  "bild_titel_en": "Asking for directions",
+  "bild_unter_de": "¿Dónde está …?",
+  "bild_unter_en": "¿Dónde está …?",
+  "bild_alt_de": "Infografik: spanische Wörter für Orte in der Stadt und Richtungen",
+  "bild_alt_en": "Infographic: Spanish words for places in town and directions",
+  "intro_de": [
+   "Das Handy hat keinen Akku, die Altstadt ist ein Labyrinth: Spätestens dann brauchst du diese Sätze. Und die Antwort zu verstehen, ist mindestens so wichtig wie die Frage."
+  ],
+  "intro_en": [
+   "Your phone’s dead and the old town is a maze: that’s when you need these phrases. Understanding the answer matters at least as much as asking."
+  ],
+  "gruppen": [
+   {
+    "de": "Orte in der Stadt",
+    "en": "Places in town",
+    "woerter": [
+     [
+      "la calle",
+      "die Straße",
+      "the street",
+      "Vivo en la calle Mayor.",
+      "Ich wohne in der Calle Mayor.",
+      "I live on Calle Mayor."
+     ],
+     [
+      "la plaza",
+      "der Platz",
+      "the square",
+      "Nos vemos en la plaza.",
+      "Wir sehen uns auf dem Platz.",
+      "See you in the square."
+     ],
+     [
+      "la estación",
+      "der Bahnhof",
+      "the station",
+      "¿Dónde está la estación de tren?",
+      "Wo ist der Bahnhof?",
+      "Where’s the train station?"
+     ],
+     [
+      "la parada",
+      "die Haltestelle",
+      "the stop",
+      "La parada del autobús está ahí.",
+      "Die Bushaltestelle ist dort.",
+      "The bus stop is over there."
+     ],
+     [
+      "la farmacia",
+      "die Apotheke",
+      "the pharmacy",
+      "¿Hay una farmacia por aquí?",
+      "Gibt es hier eine Apotheke?",
+      "Is there a pharmacy around here?"
+     ],
+     [
+      "el banco / el cajero",
+      "die Bank / der Geldautomat",
+      "the bank / the cashpoint",
+      "Busco un cajero.",
+      "Ich suche einen Geldautomaten.",
+      "I’m looking for a cashpoint."
+     ],
+     [
+      "el mercado",
+      "der Markt",
+      "the market",
+      "El mercado abre a las nueve.",
+      "Der Markt öffnet um neun.",
+      "The market opens at nine."
+     ],
+     [
+      "la catedral",
+      "die Kathedrale",
+      "the cathedral",
+      "La catedral está en el centro.",
+      "Die Kathedrale ist im Zentrum.",
+      "The cathedral is in the centre."
+     ]
+    ]
+   },
+   {
+    "de": "Richtungen",
+    "en": "Directions",
+    "woerter": [
+     [
+      "todo recto",
+      "geradeaus",
+      "straight on",
+      "Siga todo recto.",
+      "Gehen Sie geradeaus.",
+      "Go straight on."
+     ],
+     [
+      "a la derecha",
+      "rechts",
+      "on the right",
+      "Gire a la derecha.",
+      "Biegen Sie rechts ab.",
+      "Turn right."
+     ],
+     [
+      "a la izquierda",
+      "links",
+      "on the left",
+      "Está a la izquierda.",
+      "Es ist auf der linken Seite.",
+      "It’s on the left."
+     ],
+     [
+      "la primera / segunda calle",
+      "die erste / zweite Straße",
+      "the first / second street",
+      "Tome la segunda calle.",
+      "Nehmen Sie die zweite Straße.",
+      "Take the second street."
+     ],
+     [
+      "al lado de",
+      "neben",
+      "next to",
+      "Está al lado del museo.",
+      "Es ist neben dem Museum.",
+      "It’s next to the museum."
+     ],
+     [
+      "enfrente de",
+      "gegenüber",
+      "opposite",
+      "El hotel está enfrente de la estación.",
+      "Das Hotel ist gegenüber vom Bahnhof.",
+      "The hotel is opposite the station."
+     ],
+     [
+      "cerca / lejos",
+      "nah / weit",
+      "near / far",
+      "¿Está lejos? – No, está muy cerca.",
+      "Ist es weit? – Nein, ganz nah.",
+      "Is it far? – No, it’s very close."
+     ],
+     [
+      "la esquina",
+      "die Ecke",
+      "the corner",
+      "Está en la esquina.",
+      "Es ist an der Ecke.",
+      "It’s on the corner."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "In Wegbeschreibungen hörst du oft den höflichen Imperativ: *siga* (gehen Sie weiter), *gire* (biegen Sie ab), *tome* (nehmen Sie), *cruce* (überqueren Sie). Unter Freunden: *sigue, gira, toma, cruza*.",
+   {
+    "kasten": [
+     "Nicht verwechseln: *derecho* heißt in Lateinamerika oft „geradeaus“, *a la derecha* aber „rechts“. In Spanien sagt man für geradeaus meist *todo recto*."
+    ]
+   },
+   "*de + el* wird zu *del*: *al lado del banco*, *enfrente del hotel*."
+  ],
+  "merk_en": [
+   "Directions often use the formal imperative: *siga* (keep going), *gire* (turn), *tome* (take), *cruce* (cross). Between friends: *sigue, gira, toma, cruza*.",
+   {
+    "kasten": [
+     "Don’t mix them up: in Latin America *derecho* often means “straight on”, while *a la derecha* means “right”. In Spain, straight on is usually *todo recto*."
+    ]
+   },
+   "*de + el* becomes *del*: *al lado del banco*, *enfrente del hotel*."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich höflich nach dem Weg?",
+    "*Perdone, ¿dónde está la estación?* oder *Disculpe, ¿cómo llego a la catedral?* – Entschuldigung, wie komme ich zur Kathedrale?"
+   ],
+   [
+    "Was ist der Unterschied zwischen „¿Dónde está?“ und „¿Hay …?“",
+    "*¿Dónde está el museo?* fragt nach einem bestimmten Ort. *¿Hay una farmacia por aquí?* fragt, ob es überhaupt eine gibt."
+   ],
+   [
+    "Was sage ich, wenn ich die Antwort nicht verstehe?",
+    "*¿Puede repetirlo más despacio, por favor?* – Können Sie das bitte langsamer wiederholen? Oder: *¿Me lo enseña en el mapa?* – Zeigen Sie es mir auf der Karte?"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I politely ask for directions?",
+    "*Perdone, ¿dónde está la estación?* or *Disculpe, ¿cómo llego a la catedral?* – Excuse me, how do I get to the cathedral?"
+   ],
+   [
+    "What’s the difference between “¿Dónde está?” and “¿Hay …?”",
+    "*¿Dónde está el museo?* asks where a specific place is. *¿Hay una farmacia por aquí?* asks whether there is one at all."
+   ],
+   [
+    "What if I don’t understand the answer?",
+    "*¿Puede repetirlo más despacio, por favor?* – Could you repeat that more slowly? Or: *¿Me lo enseña en el mapa?* – Could you show me on the map?"
+   ]
+  ]
+ },
+ {
+  "id": "semana-santa",
+  "thema": "feste",
+  "niveau": "A2",
+  "ab_de": "2027-03-24",
+  "ab_en": "2027-03-24",
+  "slug_de": "ostern-auf-spanisch",
+  "slug_en": "easter-in-spanish",
+  "stichworte_de": [
+   "Ostern auf Spanisch",
+   "Semana Santa"
+  ],
+  "stichworte_en": [
+   "Easter in Spanish",
+   "Semana Santa"
+  ],
+  "titel_de": "Ostern auf Spanisch – die Wörter rund um Semana Santa",
+  "titel_en": "Easter in Spanish – the words for Semana Santa",
+  "seitentitel_de": "Ostern auf Spanisch: Semana Santa Vokabeln",
+  "seitentitel_en": "Easter in Spanish: Semana Santa Vocabulary",
+  "beschreibung_de": "Semana Santa, procesión, torrijas: die spanischen Wörter rund um Ostern mit Beispielsätzen, Osterwünschen und dem, was man in Spanien in der Karwoche erlebt.",
+  "beschreibung_en": "Semana Santa, procesión, torrijas: the Spanish words around Easter with example sentences, Easter greetings and what to expect in Spain during Holy Week.",
+  "kurz_de": "Ostern heißt **la Pascua**, die Karwoche **la Semana Santa** – in Spanien das größere Fest. Wichtige Tage: **el Domingo de Ramos** (Palmsonntag), **el Jueves Santo** (Gründonnerstag), **el Viernes Santo** (Karfreitag), **el Domingo de Resurrección** (Ostersonntag). Frohe Ostern wünschst du mit **¡Felices Pascuas!**",
+  "kurz_en": "Easter is **la Pascua**, Holy Week **la Semana Santa** – the bigger celebration in Spain. Key days: **el Domingo de Ramos** (Palm Sunday), **el Jueves Santo** (Maundy Thursday), **el Viernes Santo** (Good Friday), **el Domingo de Resurrección** (Easter Sunday). Wish someone a happy Easter with **¡Felices Pascuas!**",
+  "bild_titel_de": "Ostern auf Spanisch",
+  "bild_titel_en": "Easter in Spanish",
+  "bild_unter_de": "La Semana Santa",
+  "bild_unter_en": "La Semana Santa",
+  "bild_alt_de": "Infografik: spanische Wörter rund um Ostern und Semana Santa",
+  "bild_alt_en": "Infographic: Spanish words for Easter and Semana Santa",
+  "intro_de": [
+   "Wer zu Ostern in Sevilla, Málaga oder Valladolid ist, erlebt etwas, das es in Deutschland nicht gibt: nächtliche Prozessionen, Trommeln, Weihrauch und Menschenmengen bis in die Morgenstunden. Mit diesen Wörtern verstehst du, was du siehst."
+  ],
+  "intro_en": [
+   "Spend Easter in Seville, Málaga or Valladolid and you’ll see something unique: night-time processions, drums, incense and crowds until dawn. These words help you understand what you’re watching."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Feiertage",
+    "en": "The holidays",
+    "woerter": [
+     [
+      "la Semana Santa",
+      "die Karwoche",
+      "Holy Week",
+      "En Semana Santa hay muchas procesiones.",
+      "In der Karwoche gibt es viele Prozessionen.",
+      "There are lots of processions during Holy Week."
+     ],
+     [
+      "la Pascua",
+      "Ostern",
+      "Easter",
+      "¿Qué haces en Pascua?",
+      "Was machst du an Ostern?",
+      "What are you doing at Easter?"
+     ],
+     [
+      "el Domingo de Ramos",
+      "der Palmsonntag",
+      "Palm Sunday",
+      "El Domingo de Ramos empieza la Semana Santa.",
+      "Am Palmsonntag beginnt die Karwoche.",
+      "Holy Week starts on Palm Sunday."
+     ],
+     [
+      "el Jueves Santo",
+      "der Gründonnerstag",
+      "Maundy Thursday",
+      "El Jueves Santo es festivo en casi toda España.",
+      "Gründonnerstag ist in fast ganz Spanien Feiertag.",
+      "Maundy Thursday is a holiday in most of Spain."
+     ],
+     [
+      "el Viernes Santo",
+      "der Karfreitag",
+      "Good Friday",
+      "El Viernes Santo las tiendas cierran.",
+      "Am Karfreitag schließen die Geschäfte.",
+      "Shops close on Good Friday."
+     ],
+     [
+      "el Domingo de Resurrección",
+      "der Ostersonntag",
+      "Easter Sunday",
+      "El Domingo de Resurrección comemos en familia.",
+      "Am Ostersonntag essen wir mit der Familie.",
+      "On Easter Sunday we eat with the family."
+     ],
+     [
+      "¡Felices Pascuas!",
+      "Frohe Ostern!",
+      "Happy Easter!",
+      "¡Felices Pascuas a todos!",
+      "Frohe Ostern euch allen!",
+      "Happy Easter, everyone!"
+     ]
+    ]
+   },
+   {
+    "de": "Bräuche und Essen",
+    "en": "Traditions and food",
+    "woerter": [
+     [
+      "la procesión",
+      "die Prozession",
+      "the procession",
+      "La procesión pasa a medianoche.",
+      "Die Prozession kommt um Mitternacht vorbei.",
+      "The procession passes at midnight."
+     ],
+     [
+      "el paso",
+      "der Prozessionswagen",
+      "the float",
+      "Los pasos pesan más de una tonelada.",
+      "Die Wagen wiegen über eine Tonne.",
+      "The floats weigh over a tonne."
+     ],
+     [
+      "el nazareno",
+      "der Büßer (mit Spitzhaube)",
+      "the penitent",
+      "Los nazarenos llevan velas.",
+      "Die Büßer tragen Kerzen.",
+      "The penitents carry candles."
+     ],
+     [
+      "la cofradía",
+      "die Bruderschaft",
+      "the brotherhood",
+      "Mi abuelo es de una cofradía.",
+      "Mein Opa ist in einer Bruderschaft.",
+      "My grandad belongs to a brotherhood."
+     ],
+     [
+      "las torrijas",
+      "die Torrijas (eine Art Arme Ritter)",
+      "torrijas (Spanish French toast)",
+      "En Semana Santa mi madre hace torrijas.",
+      "In der Karwoche macht meine Mutter Torrijas.",
+      "My mum makes torrijas at Easter."
+     ],
+     [
+      "la mona de Pascua",
+      "der Osterkuchen (Katalonien, Valencia)",
+      "Easter cake (Catalonia, Valencia)",
+      "El padrino regala la mona de Pascua.",
+      "Der Pate schenkt den Osterkuchen.",
+      "The godfather gives the Easter cake."
+     ],
+     [
+      "el huevo de Pascua",
+      "das Osterei",
+      "the Easter egg",
+      "Los niños buscan huevos de chocolate.",
+      "Die Kinder suchen Schokoladeneier.",
+      "The kids look for chocolate eggs."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*Pascua* kann je nach Zusammenhang auch Weihnachten meinen: *¡Felices Pascuas!* hört man in Spanien auch im Dezember. Eindeutig ist *Pascua de Resurrección* für Ostern.",
+   {
+    "kasten": [
+     "Die spitzen Kapuzen der *nazarenos* sehen für Deutsche oft verstörend aus. Sie sind ein jahrhundertealtes Zeichen der Buße und haben mit anderen, späteren Bedeutungen nichts zu tun."
+    ]
+   },
+   "Ostermontag (*Lunes de Pascua*) ist nur in einigen Regionen frei, etwa in Katalonien, Valencia und auf den Balearen."
+  ],
+  "merk_en": [
+   "*Pascua* can also mean Christmas depending on context: you’ll hear *¡Felices Pascuas!* in December too. *Pascua de Resurrección* is unambiguously Easter.",
+   {
+    "kasten": [
+     "The pointed hoods of the *nazarenos* can look unsettling to visitors. They’re a centuries-old sign of penance and have nothing to do with later associations."
+    ]
+   },
+   "Easter Monday (*Lunes de Pascua*) is only a holiday in some regions, such as Catalonia, Valencia and the Balearic Islands."
+  ],
+  "faq_de": [
+   [
+    "Wie wünscht man auf Spanisch frohe Ostern?",
+    "*¡Felices Pascuas!* oder *¡Feliz Pascua!* In Lateinamerika hört man auch *¡Felices Pascuas de Resurrección!*"
+   ],
+   [
+    "Wo sind die bekanntesten Prozessionen?",
+    "In Andalusien, vor allem in Sevilla und Málaga, und in Kastilien, etwa in Valladolid und Zamora – dort ernster und stiller."
+   ],
+   [
+    "Was sind Torrijas?",
+    "In Milch oder Wein getränktes Brot, in Ei gewendet, frittiert und mit Zucker und Zimt bestreut – das typische Ostergebäck Spaniens."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say Happy Easter in Spanish?",
+    "*¡Felices Pascuas!* or *¡Feliz Pascua!* In Latin America you’ll also hear *¡Felices Pascuas de Resurrección!*"
+   ],
+   [
+    "Where are the most famous processions?",
+    "In Andalusia, especially Seville and Málaga, and in Castile, such as Valladolid and Zamora – where they’re more solemn and quiet."
+   ],
+   [
+    "What are torrijas?",
+    "Bread soaked in milk or wine, dipped in egg, fried and dusted with sugar and cinnamon – Spain’s classic Easter treat."
+   ]
+  ]
+ },
+ {
+  "id": "verkehr",
+  "thema": "reise",
+  "niveau": "A1",
+  "ab_de": "2027-03-31",
+  "ab_en": "2027-03-31",
+  "slug_de": "verkehrsmittel-auf-spanisch",
+  "slug_en": "transport-in-spanish",
+  "stichworte_de": [
+   "Verkehrsmittel auf Spanisch"
+  ],
+  "stichworte_en": [
+   "transport in Spanish",
+   "transportation in Spanish"
+  ],
+  "titel_de": "Verkehrsmittel auf Spanisch – Bus, Zug, Metro und Ticket kaufen",
+  "titel_en": "Transport in Spanish – bus, train, metro and buying tickets",
+  "seitentitel_de": "Verkehrsmittel auf Spanisch: Vokabeln & Sätze",
+  "seitentitel_en": "Transport in Spanish: Vocabulary and Phrases",
+  "beschreibung_de": "Autobús, tren, metro: die spanischen Wörter für Verkehrsmittel mit Beispielsätzen – und wie du ein Ticket kaufst, nach dem Gleis fragst und dich im Bus zurechtfindest.",
+  "beschreibung_en": "Autobús, tren, metro: the Spanish words for transport with example sentences – plus how to buy a ticket, ask for the platform and get around by bus.",
+  "kurz_de": "Die wichtigsten Verkehrsmittel: *el autobús* (Bus), *el tren* (Zug), *el metro*, *el avión* (Flugzeug), *el taxi*, *el coche* (Auto, in Lateinamerika *el carro* oder *el auto*). Mit einem Verkehrsmittel fährst du **en**: *voy en tren*. Zu Fuß heißt **a pie**. Ein Ticket kaufst du mit **Un billete para …, por favor**.",
+  "kurz_en": "Key means of transport: *el autobús* (bus), *el tren* (train), *el metro*, *el avión* (plane), *el taxi*, *el coche* (car; in Latin America *el carro* or *el auto*). You travel **en** a vehicle: *voy en tren*. On foot is **a pie**. Buy a ticket with **Un billete para …, por favor**.",
+  "bild_titel_de": "Verkehrsmittel auf Spanisch",
+  "bild_titel_en": "Transport in Spanish",
+  "bild_unter_de": "Los medios de transporte",
+  "bild_unter_en": "Los medios de transporte",
+  "bild_alt_de": "Infografik: spanische Wörter für Verkehrsmittel mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for transport with English translation",
+  "intro_de": [
+   "Vom Flughafen in die Stadt, mit dem AVE nach Sevilla, mit dem Bus ins Bergdorf: Spanien hat ein hervorragendes Verkehrsnetz. Mit diesen Wörtern nutzt du es, ohne dich auf Englisch durchschlagen zu müssen."
+  ],
+  "intro_en": [
+   "From the airport into town, by high-speed AVE to Seville, by bus to a mountain village: Spain has excellent public transport. These words let you use it without falling back on English."
+  ],
+  "gruppen": [
+   {
+    "de": "Verkehrsmittel",
+    "en": "Transport",
+    "woerter": [
+     [
+      "el autobús",
+      "der Bus",
+      "the bus",
+      "El autobús llega en cinco minutos.",
+      "Der Bus kommt in fünf Minuten.",
+      "The bus arrives in five minutes."
+     ],
+     [
+      "el tren",
+      "der Zug",
+      "the train",
+      "Voy a Valencia en tren.",
+      "Ich fahre mit dem Zug nach Valencia.",
+      "I’m going to Valencia by train."
+     ],
+     [
+      "el metro",
+      "die U-Bahn",
+      "the underground",
+      "El metro es rápido y barato.",
+      "Die U-Bahn ist schnell und günstig.",
+      "The metro is quick and cheap."
+     ],
+     [
+      "el avión",
+      "das Flugzeug",
+      "the plane",
+      "El avión sale a las seis.",
+      "Das Flugzeug startet um sechs.",
+      "The plane leaves at six."
+     ],
+     [
+      "el coche",
+      "das Auto",
+      "the car",
+      "Alquilamos un coche.",
+      "Wir mieten ein Auto.",
+      "We’re renting a car."
+     ],
+     [
+      "la bici(cleta)",
+      "das Fahrrad",
+      "the bike",
+      "En Sevilla voy en bici.",
+      "In Sevilla fahre ich Rad.",
+      "I cycle in Seville."
+     ],
+     [
+      "a pie / andando",
+      "zu Fuß",
+      "on foot",
+      "Vamos andando, está cerca.",
+      "Wir gehen zu Fuß, es ist nah.",
+      "Let’s walk, it’s close."
+     ]
+    ]
+   },
+   {
+    "de": "Tickets und Bahnhof",
+    "en": "Tickets and stations",
+    "woerter": [
+     [
+      "el billete",
+      "die Fahrkarte",
+      "the ticket",
+      "Un billete para Toledo, por favor.",
+      "Eine Fahrkarte nach Toledo, bitte.",
+      "A ticket to Toledo, please."
+     ],
+     [
+      "de ida y vuelta",
+      "hin und zurück",
+      "return",
+      "¿Solo ida o ida y vuelta?",
+      "Nur hin oder hin und zurück?",
+      "Single or return?"
+     ],
+     [
+      "el andén / la vía",
+      "der Bahnsteig / das Gleis",
+      "the platform / the track",
+      "¿De qué vía sale el tren?",
+      "Von welchem Gleis fährt der Zug?",
+      "Which platform does the train leave from?"
+     ],
+     [
+      "salir / llegar",
+      "abfahren / ankommen",
+      "to leave / to arrive",
+      "¿A qué hora sale el próximo tren?",
+      "Wann fährt der nächste Zug?",
+      "When does the next train leave?"
+     ],
+     [
+      "el retraso",
+      "die Verspätung",
+      "the delay",
+      "El tren tiene diez minutos de retraso.",
+      "Der Zug hat zehn Minuten Verspätung.",
+      "The train is ten minutes late."
+     ],
+     [
+      "bajar(se) / subir(se)",
+      "aussteigen / einsteigen",
+      "to get off / to get on",
+      "¿Dónde me bajo para el museo?",
+      "Wo steige ich fürs Museum aus?",
+      "Where do I get off for the museum?"
+     ],
+     [
+      "la próxima parada",
+      "die nächste Haltestelle",
+      "the next stop",
+      "Me bajo en la próxima parada.",
+      "Ich steige an der nächsten Haltestelle aus.",
+      "I’m getting off at the next stop."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Mit Fahrzeugen benutzt man **en**: *en tren, en coche, en avión*. Nur zu Fuß und zu Pferd heißt es **a**: *a pie, a caballo*.",
+   {
+    "kasten": [
+     "In Mexiko und Teilen Lateinamerikas hat *coger* eine vulgäre Bedeutung. Statt *coger el autobús* sagt man dort *tomar el autobús* – das versteht auch in Spanien jeder."
+    ]
+   },
+   "Ticket heißt in Spanien *el billete*, in Lateinamerika meist *el boleto*. Der Bus heißt je nach Land *autobús, bus, camión* (Mexiko), *guagua* (Kanaren, Karibik) oder *colectivo* (Argentinien)."
+  ],
+  "merk_en": [
+   "Vehicles take **en**: *en tren, en coche, en avión*. Only on foot and on horseback use **a**: *a pie, a caballo*.",
+   {
+    "kasten": [
+     "In Mexico and parts of Latin America, *coger* is vulgar. Instead of *coger el autobús*, say *tomar el autobús* – understood in Spain too."
+    ]
+   },
+   "A ticket is *el billete* in Spain and usually *el boleto* in Latin America. The bus is *autobús, bus, camión* (Mexico), *guagua* (Canaries, Caribbean) or *colectivo* (Argentina) depending on the country."
+  ],
+  "faq_de": [
+   [
+    "Wie kaufe ich auf Spanisch ein Zugticket?",
+    "*Un billete para Madrid, por favor. Para hoy, de ida y vuelta.* – Eine Fahrkarte nach Madrid, bitte. Für heute, hin und zurück."
+   ],
+   [
+    "Heißt es „en pie“ oder „a pie“?",
+    "*a pie* – zu Fuß. Alltagssprachlich auch *andando* (Spanien) oder *caminando* (Lateinamerika)."
+   ],
+   [
+    "Was ist der AVE?",
+    "Der spanische Hochgeschwindigkeitszug (*Alta Velocidad Española*), der zum Beispiel Madrid und Sevilla in etwa zweieinhalb Stunden verbindet."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I buy a train ticket in Spanish?",
+    "*Un billete para Madrid, por favor. Para hoy, de ida y vuelta.* – A ticket to Madrid, please. For today, return."
+   ],
+   [
+    "Is it “en pie” or “a pie”?",
+    "*a pie* – on foot. In everyday speech also *andando* (Spain) or *caminando* (Latin America)."
+   ],
+   [
+    "What is the AVE?",
+    "Spain’s high-speed train (*Alta Velocidad Española*), linking Madrid and Seville in around two and a half hours, for example."
+   ]
+  ]
  }
 ]
