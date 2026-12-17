@@ -1,209 +1,1844 @@
 [
-  {
-    "id": "weihnachten", "thema": "feste", "niveau": "A1",
-    "ab_de": "2026-12-21", "ab_en": "2026-12-21",
-    "slug_de": "weihnachten-auf-spanisch", "slug_en": "christmas-in-spanish",
-    "stichworte_de": ["Weihnachten auf Spanisch", "Navidad"], "stichworte_en": ["Christmas in Spanish", "Navidad"],
-    "titel_de": "Weihnachten auf Spanisch: 24 Wörter und Wünsche", "titel_en": "Christmas in Spanish: 24 words and wishes",
-    "seitentitel_de": "Weihnachten auf Spanisch: Wörter & Weihnachtswünsche", "seitentitel_en": "Christmas in Spanish: Words, Phrases & Wishes",
-    "beschreibung_de": "Feliz Navidad und mehr: die wichtigsten spanischen Weihnachtswörter mit Beispielsätzen, Weihnachtswünsche zum Kopieren und wie Spanier feiern.",
-    "beschreibung_en": "Feliz Navidad and beyond: the key Spanish Christmas words with example sentences, wishes to copy and how Christmas is celebrated in Spain.",
-    "kurz_de": "„Frohe Weihnachten“ heißt auf Spanisch **¡Feliz Navidad!**, „Frohes neues Jahr“ **¡Feliz Año Nuevo!**. Heiligabend ist *la Nochebuena*, der Weihnachtsbaum *el árbol de Navidad*, die Geschenke bringen in Spanien oft erst am 6. Januar *los Reyes Magos*.",
-    "kurz_en": "“Merry Christmas” in Spanish is **¡Feliz Navidad!**, “Happy New Year” is **¡Feliz Año Nuevo!**. Christmas Eve is *la Nochebuena*, the Christmas tree *el árbol de Navidad*, and in Spain presents often arrive on 6 January with *los Reyes Magos* (the Three Kings).",
-    "bild_titel_de": "Weihnachten auf Spanisch", "bild_titel_en": "Christmas in Spanish",
-    "bild_unter_de": "Die wichtigsten Wörter für die Feiertage", "bild_unter_en": "The key words for the holidays",
-    "bild_alt_de": "Infografik: spanische Weihnachtswörter mit deutscher Übersetzung", "bild_alt_en": "Infographic: Spanish Christmas words with English translation",
-    "intro_de": ["Weihnachten ist in Spanien und Lateinamerika eine lange Feier: von *Nochebuena* am 24. Dezember bis zum Dreikönigstag am 6. Januar. Mit diesen Wörtern kannst du mitreden, Karten schreiben und Weihnachtslieder verstehen."],
-    "intro_en": ["In Spain and Latin America, Christmas is a long celebration: from *Nochebuena* on 24 December to Three Kings’ Day on 6 January. With these words you can join the conversation, write cards and follow the carols."],
-    "gruppen": [
-      {"de": "Die Feiertage", "en": "The holidays", "woerter": [
-        ["la Navidad", "Weihnachten", "Christmas", "¿Dónde pasas la Navidad?", "Wo verbringst du Weihnachten?", "Where are you spending Christmas?"],
-        ["la Nochebuena", "Heiligabend", "Christmas Eve", "En Nochebuena cenamos en familia.", "An Heiligabend essen wir mit der Familie.", "On Christmas Eve we have dinner with the family."],
-        ["el día de Navidad", "der erste Weihnachtstag", "Christmas Day", "El día de Navidad comemos con mis abuelos.", "Am ersten Weihnachtstag essen wir bei meinen Großeltern.", "On Christmas Day we have lunch with my grandparents."],
-        ["la Nochevieja", "Silvester", "New Year’s Eve", "En Nochevieja comemos doce uvas.", "An Silvester essen wir zwölf Trauben.", "On New Year’s Eve we eat twelve grapes."],
-        ["el Año Nuevo", "das neue Jahr", "the New Year", "¡Feliz Año Nuevo a todos!", "Frohes neues Jahr euch allen!", "Happy New Year, everyone!"],
-        ["el Día de Reyes", "Dreikönigstag", "Three Kings’ Day", "El Día de Reyes los niños abren los regalos.", "Am Dreikönigstag packen die Kinder die Geschenke aus.", "On Three Kings’ Day the children open their presents."],
-        ["las vacaciones de Navidad", "die Weihnachtsferien", "the Christmas holidays", "Las vacaciones de Navidad empiezan mañana.", "Die Weihnachtsferien beginnen morgen.", "The Christmas holidays start tomorrow."]
-      ]},
-      {"de": "Dinge und Bräuche", "en": "Things and traditions", "woerter": [
-        ["el árbol de Navidad", "der Weihnachtsbaum", "the Christmas tree", "Decoramos el árbol de Navidad el domingo.", "Wir schmücken den Weihnachtsbaum am Sonntag.", "We decorate the Christmas tree on Sunday."],
-        ["el belén", "die Krippe", "the nativity scene", "En muchas casas hay un belén.", "In vielen Häusern steht eine Krippe.", "Many homes have a nativity scene."],
-        ["el regalo", "das Geschenk", "the present", "Este regalo es para ti.", "Dieses Geschenk ist für dich.", "This present is for you."],
-        ["la vela", "die Kerze", "the candle", "Enciende la vela, por favor.", "Zünde bitte die Kerze an.", "Light the candle, please."],
-        ["la estrella", "der Stern", "the star", "La estrella está en lo alto del árbol.", "Der Stern ist oben auf dem Baum.", "The star is at the top of the tree."],
-        ["el villancico", "das Weihnachtslied", "the Christmas carol", "Los niños cantan villancicos.", "Die Kinder singen Weihnachtslieder.", "The children sing carols."],
-        ["Papá Noel", "der Weihnachtsmann", "Santa Claus", "Papá Noel viene esta noche.", "Der Weihnachtsmann kommt heute Nacht.", "Santa is coming tonight."],
-        ["los Reyes Magos", "die Heiligen Drei Könige", "the Three Wise Men", "Los Reyes Magos traen regalos.", "Die Heiligen Drei Könige bringen Geschenke.", "The Three Wise Men bring presents."],
-        ["la nieve", "der Schnee", "the snow", "¡Mira, hay nieve!", "Schau, es liegt Schnee!", "Look, there’s snow!"]
-      ]},
-      {"de": "Essen und Wünsche", "en": "Food and wishes", "woerter": [
-        ["el turrón", "der Turrón (Nougat)", "turrón (nougat)", "El turrón de Alicante es duro.", "Der Turrón aus Alicante ist hart.", "Turrón from Alicante is hard."],
-        ["las uvas", "die Trauben", "the grapes", "Tengo las uvas preparadas.", "Ich habe die Trauben bereit.", "I have the grapes ready."],
-        ["el roscón de Reyes", "der Dreikönigskuchen", "the Three Kings’ cake", "En el roscón hay una sorpresa.", "Im Dreikönigskuchen ist eine Überraschung.", "There’s a surprise inside the roscón."],
-        ["la cena", "das Abendessen", "dinner", "La cena es a las diez.", "Das Abendessen ist um zehn.", "Dinner is at ten."],
-        ["¡Feliz Navidad!", "Frohe Weihnachten!", "Merry Christmas!", "¡Feliz Navidad, Marta!", "Frohe Weihnachten, Marta!", "Merry Christmas, Marta!"],
-        ["¡Felices fiestas!", "Frohe Feiertage!", "Happy holidays!", "¡Felices fiestas a toda la familia!", "Frohe Feiertage an die ganze Familie!", "Happy holidays to the whole family!"],
-        ["¡Próspero Año Nuevo!", "Ein erfolgreiches neues Jahr!", "A prosperous New Year!", "Feliz Navidad y próspero Año Nuevo.", "Frohe Weihnachten und ein erfolgreiches neues Jahr.", "Merry Christmas and a prosperous New Year."],
-        ["brindar", "anstoßen", "to make a toast", "¡Vamos a brindar!", "Lasst uns anstoßen!", "Let’s make a toast!"]
-      ]}
-    ],
-    "merk_de": [
-      "Lerne die Wörter in kleinen Szenen: *Nochebuena – la cena – brindar* gehören zusammen, *Día de Reyes – los Reyes Magos – el roscón* auch. Szenen bleiben besser hängen als Listen.",
-      {"kasten": ["In Spanien isst man an Silvester zu jedem der zwölf Glockenschläge um Mitternacht eine Traube – *las doce uvas de la suerte*. Wer alle schafft, hat Glück im neuen Jahr."]}
-    ],
-    "merk_en": [
-      "Learn the words in small scenes: *Nochebuena – la cena – brindar* belong together, so do *Día de Reyes – los Reyes Magos – el roscón*. Scenes stick better than lists.",
-      {"kasten": ["In Spain people eat one grape on each of the twelve chimes at midnight on New Year’s Eve – *las doce uvas de la suerte*. Finish them all and you’ll have a lucky year."]}
-    ],
-    "faq_de": [
-      ["Wie sagt man „Frohe Weihnachten“ auf Spanisch?", "*¡Feliz Navidad!* Wer neutral bleiben will, schreibt *¡Felices fiestas!* – frohe Feiertage."],
-      ["Wann gibt es in Spanien Geschenke?", "Traditionell am 6. Januar, dem *Día de Reyes*. Viele Familien beschenken sich inzwischen auch an Heiligabend oder am 25. Dezember."],
-      ["Was heißt „Nochebuena“?", "Wörtlich „gute Nacht“ – gemeint ist Heiligabend, der 24. Dezember."]
-    ],
-    "faq_en": [
-      ["How do you say “Merry Christmas” in Spanish?", "*¡Feliz Navidad!* For a neutral greeting, write *¡Felices fiestas!* – happy holidays."],
-      ["When do Spanish children get their presents?", "Traditionally on 6 January, *Día de Reyes*. Many families now also give presents on Christmas Eve or Christmas Day."],
-      ["What does “Nochebuena” mean?", "Literally “good night” – it is Christmas Eve, 24 December."]
+ {
+  "id": "weihnachten",
+  "thema": "feste",
+  "niveau": "A1",
+  "ab_de": "2026-12-21",
+  "ab_en": "2026-12-21",
+  "slug_de": "weihnachten-auf-spanisch",
+  "slug_en": "christmas-in-spanish",
+  "stichworte_de": [
+   "Weihnachten auf Spanisch",
+   "Navidad"
+  ],
+  "stichworte_en": [
+   "Christmas in Spanish",
+   "Navidad"
+  ],
+  "titel_de": "Weihnachten auf Spanisch: 24 Wörter und Wünsche",
+  "titel_en": "Christmas in Spanish: 24 words and wishes",
+  "seitentitel_de": "Weihnachten auf Spanisch: Wörter & Weihnachtswünsche",
+  "seitentitel_en": "Christmas in Spanish: Words, Phrases & Wishes",
+  "beschreibung_de": "Feliz Navidad und mehr: die wichtigsten spanischen Weihnachtswörter mit Beispielsätzen, Weihnachtswünsche zum Kopieren und wie Spanier feiern.",
+  "beschreibung_en": "Feliz Navidad and beyond: the key Spanish Christmas words with example sentences, wishes to copy and how Christmas is celebrated in Spain.",
+  "kurz_de": "„Frohe Weihnachten“ heißt auf Spanisch **¡Feliz Navidad!**, „Frohes neues Jahr“ **¡Feliz Año Nuevo!**. Heiligabend ist *la Nochebuena*, der Weihnachtsbaum *el árbol de Navidad*, die Geschenke bringen in Spanien oft erst am 6. Januar *los Reyes Magos*.",
+  "kurz_en": "“Merry Christmas” in Spanish is **¡Feliz Navidad!**, “Happy New Year” is **¡Feliz Año Nuevo!**. Christmas Eve is *la Nochebuena*, the Christmas tree *el árbol de Navidad*, and in Spain presents often arrive on 6 January with *los Reyes Magos* (the Three Kings).",
+  "bild_titel_de": "Weihnachten auf Spanisch",
+  "bild_titel_en": "Christmas in Spanish",
+  "bild_unter_de": "Die wichtigsten Wörter für die Feiertage",
+  "bild_unter_en": "The key words for the holidays",
+  "bild_alt_de": "Infografik: spanische Weihnachtswörter mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish Christmas words with English translation",
+  "intro_de": [
+   "Weihnachten ist in Spanien und Lateinamerika eine lange Feier: von *Nochebuena* am 24. Dezember bis zum Dreikönigstag am 6. Januar. Mit diesen Wörtern kannst du mitreden, Karten schreiben und Weihnachtslieder verstehen."
+  ],
+  "intro_en": [
+   "In Spain and Latin America, Christmas is a long celebration: from *Nochebuena* on 24 December to Three Kings’ Day on 6 January. With these words you can join the conversation, write cards and follow the carols."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Feiertage",
+    "en": "The holidays",
+    "woerter": [
+     [
+      "la Navidad",
+      "Weihnachten",
+      "Christmas",
+      "¿Dónde pasas la Navidad?",
+      "Wo verbringst du Weihnachten?",
+      "Where are you spending Christmas?"
+     ],
+     [
+      "la Nochebuena",
+      "Heiligabend",
+      "Christmas Eve",
+      "En Nochebuena cenamos en familia.",
+      "An Heiligabend essen wir mit der Familie.",
+      "On Christmas Eve we have dinner with the family."
+     ],
+     [
+      "el día de Navidad",
+      "der erste Weihnachtstag",
+      "Christmas Day",
+      "El día de Navidad comemos con mis abuelos.",
+      "Am ersten Weihnachtstag essen wir bei meinen Großeltern.",
+      "On Christmas Day we have lunch with my grandparents."
+     ],
+     [
+      "la Nochevieja",
+      "Silvester",
+      "New Year’s Eve",
+      "En Nochevieja comemos doce uvas.",
+      "An Silvester essen wir zwölf Trauben.",
+      "On New Year’s Eve we eat twelve grapes."
+     ],
+     [
+      "el Año Nuevo",
+      "das neue Jahr",
+      "the New Year",
+      "¡Feliz Año Nuevo a todos!",
+      "Frohes neues Jahr euch allen!",
+      "Happy New Year, everyone!"
+     ],
+     [
+      "el Día de Reyes",
+      "Dreikönigstag",
+      "Three Kings’ Day",
+      "El Día de Reyes los niños abren los regalos.",
+      "Am Dreikönigstag packen die Kinder die Geschenke aus.",
+      "On Three Kings’ Day the children open their presents."
+     ],
+     [
+      "las vacaciones de Navidad",
+      "die Weihnachtsferien",
+      "the Christmas holidays",
+      "Las vacaciones de Navidad empiezan mañana.",
+      "Die Weihnachtsferien beginnen morgen.",
+      "The Christmas holidays start tomorrow."
+     ]
     ]
-  },
-  {
-    "id": "zahlen", "thema": "zahlen", "niveau": "A1",
-    "ab_de": "2026-12-23", "ab_en": "2026-12-23",
-    "slug_de": "spanische-zahlen-1-bis-100", "slug_en": "spanish-numbers-1-to-100",
-    "stichworte_de": ["Zahlen auf Spanisch", "spanischen Zahlen", "Zahlen bis 100"], "stichworte_en": ["numbers in Spanish", "Spanish numbers"],
-    "titel_de": "Spanische Zahlen von 1 bis 100 – mit Regeln und Beispielen", "titel_en": "Spanish numbers 1 to 100 – with rules and examples",
-    "seitentitel_de": "Spanische Zahlen 1 bis 100: Liste & Regeln", "seitentitel_en": "Spanish Numbers 1 to 100: List and Rules",
-    "beschreibung_de": "Die spanischen Zahlen von 1 bis 100 als Liste, die drei Regeln für alle Zahlen dazwischen, Beispielsätze für Preis, Alter und Uhrzeit und ein Selbsttest.",
-    "beschreibung_en": "Spanish numbers from 1 to 100 as a list, the three rules that build every number in between, example sentences for prices, age and time, plus a quick test.",
-    "kurz_de": "Die Zahlen 1 bis 15 lernst du auswendig (*uno, dos, tres … quince*). Ab 16 bis 29 werden sie zusammengeschrieben (*dieciséis, veintiuno*), ab 31 mit *y* verbunden (*treinta y uno*). Die Zehner sind *veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa*, 100 ist *cien*.",
-    "kurz_en": "Learn 1 to 15 by heart (*uno, dos, tres … quince*). From 16 to 29 the numbers are written as one word (*dieciséis, veintiuno*), from 31 they are joined with *y* (*treinta y uno*). The tens are *veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa*, and 100 is *cien*.",
-    "bild_titel_de": "Spanische Zahlen", "bild_titel_en": "Spanish numbers",
-    "bild_unter_de": "Die wichtigsten Zahlen auf einen Blick", "bild_unter_en": "The key numbers at a glance",
-    "bild_alt_de": "Infografik: spanische Zahlen mit deutscher Übersetzung", "bild_alt_en": "Infographic: Spanish numbers with English translation",
-    "intro_de": ["Zahlen brauchst du ab dem ersten Tag: beim Bezahlen, bei der Uhrzeit, beim Alter, bei Telefonnummern. Die gute Nachricht: Ab 16 folgt alles drei einfachen Regeln."],
-    "intro_en": ["You need numbers from day one: paying, telling the time, saying your age, giving a phone number. The good news: from 16 onwards everything follows three simple rules."],
-    "gruppen": [
-      {"de": "1 bis 15 – auswendig lernen", "en": "1 to 15 – learn by heart", "woerter": [
-        ["uno", "eins", "one", "Un café, por favor.", "Einen Kaffee, bitte.", "One coffee, please."],
-        ["dos", "zwei", "two", "Somos dos.", "Wir sind zu zweit.", "There are two of us."],
-        ["tres", "drei", "three", "Tengo tres hermanos.", "Ich habe drei Geschwister.", "I have three siblings."],
-        ["cuatro", "vier", "four", "Son las cuatro.", "Es ist vier Uhr.", "It’s four o’clock."],
-        ["cinco", "fünf", "five", "Cuesta cinco euros.", "Es kostet fünf Euro.", "It costs five euros."],
-        ["seis", "sechs", "six", "Vivo en el piso seis.", "Ich wohne im sechsten Stock.", "I live on the sixth floor."],
-        ["siete", "sieben", "seven", "La semana tiene siete días.", "Die Woche hat sieben Tage.", "A week has seven days."],
-        ["ocho", "acht", "eight", "Empiezo a las ocho.", "Ich fange um acht an.", "I start at eight."],
-        ["nueve", "neun", "nine", "Mi hijo tiene nueve años.", "Mein Sohn ist neun Jahre alt.", "My son is nine."],
-        ["diez", "zehn", "ten", "Diez minutos, nada más.", "Zehn Minuten, mehr nicht.", "Ten minutes, no more."],
-        ["once", "elf", "eleven", "El tren sale a las once.", "Der Zug fährt um elf.", "The train leaves at eleven."],
-        ["doce", "zwölf", "twelve", "Doce huevos, por favor.", "Zwölf Eier, bitte.", "Twelve eggs, please."],
-        ["trece", "dreizehn", "thirteen", "La habitación trece.", "Zimmer dreizehn.", "Room thirteen."],
-        ["catorce", "vierzehn", "fourteen", "Hoy es catorce de febrero.", "Heute ist der vierzehnte Februar.", "Today is the fourteenth of February."],
-        ["quince", "fünfzehn", "fifteen", "Llego en quince minutos.", "Ich bin in fünfzehn Minuten da.", "I’ll be there in fifteen minutes."]
-      ]},
-      {"de": "16 bis 29 – in einem Wort", "en": "16 to 29 – one word", "woerter": [
-        ["dieciséis", "sechzehn", "sixteen", "Tengo dieciséis años.", "Ich bin sechzehn.", "I’m sixteen."],
-        ["diecisiete", "siebzehn", "seventeen", "El autobús diecisiete.", "Der Bus siebzehn.", "Bus seventeen."],
-        ["veinte", "zwanzig", "twenty", "Son veinte euros.", "Das sind zwanzig Euro.", "That’s twenty euros."],
-        ["veintiuno", "einundzwanzig", "twenty-one", "Tiene veintiún años.", "Sie ist einundzwanzig.", "She is twenty-one."],
-        ["veinticinco", "fünfundzwanzig", "twenty-five", "Nos vemos el veinticinco.", "Wir sehen uns am Fünfundzwanzigsten.", "See you on the twenty-fifth."]
-      ]},
-      {"de": "Zehner und 100", "en": "Tens and 100", "woerter": [
-        ["treinta", "dreißig", "thirty", "Treinta y cinco euros.", "Fünfunddreißig Euro.", "Thirty-five euros."],
-        ["cuarenta", "vierzig", "forty", "Mi padre tiene cuarenta y ocho años.", "Mein Vater ist achtundvierzig.", "My father is forty-eight."],
-        ["cincuenta", "fünfzig", "fifty", "Cincuenta por ciento.", "Fünfzig Prozent.", "Fifty percent."],
-        ["sesenta", "sechzig", "sixty", "Una hora tiene sesenta minutos.", "Eine Stunde hat sechzig Minuten.", "An hour has sixty minutes."],
-        ["setenta", "siebzig", "seventy", "Setenta kilómetros.", "Siebzig Kilometer.", "Seventy kilometres."],
-        ["ochenta", "achtzig", "eighty", "Mi abuela tiene ochenta años.", "Meine Oma ist achtzig.", "My grandmother is eighty."],
-        ["noventa", "neunzig", "ninety", "Noventa y nueve céntimos.", "Neunundneunzig Cent.", "Ninety-nine cents."],
-        ["cien", "hundert", "one hundred", "Cien gramos de jamón, por favor.", "Hundert Gramm Schinken, bitte.", "A hundred grams of ham, please."]
-      ]}
-    ],
-    "merk_de": [
-      {"h3": "Die drei Regeln"},
-      {"liste": ["**16 bis 19:** *dieci* + Zahl: *dieciséis, diecisiete, dieciocho, diecinueve*.", "**21 bis 29:** *veinti* + Zahl: *veintidós, veintitrés, veintiocho*.", "**ab 31:** Zehner + *y* + Zahl: *treinta y uno, sesenta y siete, noventa y nueve*."]},
-      "Vor einem männlichen Nomen wird *uno* zu *un* (*un café*, *veintiún años*), vor einem weiblichen zu *una* (*una cerveza*, *treinta y una personas*).",
-      "Am schnellsten lernst du Zahlen beim Hören: Preise im Supermarkt, Hausnummern, Uhrzeiten. Sag Zahlen, die dir im Alltag begegnen, im Kopf auf Spanisch."
-    ],
-    "merk_en": [
-      {"h3": "The three rules"},
-      {"liste": ["**16 to 19:** *dieci* + number: *dieciséis, diecisiete, dieciocho, diecinueve*.", "**21 to 29:** *veinti* + number: *veintidós, veintitrés, veintiocho*.", "**from 31:** ten + *y* + number: *treinta y uno, sesenta y siete, noventa y nueve*."]},
-      "Before a masculine noun *uno* becomes *un* (*un café*, *veintiún años*), before a feminine noun *una* (*una cerveza*, *treinta y una personas*).",
-      "You learn numbers fastest by listening: prices in the supermarket, house numbers, times. Say numbers you see during your day in Spanish in your head."
-    ],
-    "faq_de": [
-      ["Heißt 100 „cien“ oder „ciento“?", "Allein und vor Nomen *cien* (*cien euros*). In Zusammensetzungen *ciento*: 101 ist *ciento uno*, 150 *ciento cincuenta*."],
-      ["Warum hat „dieciséis“ einen Akzent?", "Weil die Betonung auf der letzten Silbe liegt und das Wort auf *s* endet – nach den spanischen Betonungsregeln braucht es dann einen Akzent. Genauso *veintidós, veintitrés, veintiséis*."],
-      ["Wie sage ich mein Alter auf Spanisch?", "Mit *tener*: *Tengo treinta y dos años* – wörtlich „ich habe 32 Jahre“."]
-    ],
-    "faq_en": [
-      ["Is 100 “cien” or “ciento”?", "On its own and before nouns it is *cien* (*cien euros*). In compound numbers it is *ciento*: 101 is *ciento uno*, 150 *ciento cincuenta*."],
-      ["Why does “dieciséis” have an accent?", "Because the stress falls on the last syllable and the word ends in *s* – Spanish stress rules then require a written accent. The same goes for *veintidós, veintitrés, veintiséis*."],
-      ["How do I say my age in Spanish?", "With *tener*: *Tengo treinta y dos años* – literally “I have 32 years”."]
+   },
+   {
+    "de": "Dinge und Bräuche",
+    "en": "Things and traditions",
+    "woerter": [
+     [
+      "el árbol de Navidad",
+      "der Weihnachtsbaum",
+      "the Christmas tree",
+      "Decoramos el árbol de Navidad el domingo.",
+      "Wir schmücken den Weihnachtsbaum am Sonntag.",
+      "We decorate the Christmas tree on Sunday."
+     ],
+     [
+      "el belén",
+      "die Krippe",
+      "the nativity scene",
+      "En muchas casas hay un belén.",
+      "In vielen Häusern steht eine Krippe.",
+      "Many homes have a nativity scene."
+     ],
+     [
+      "el regalo",
+      "das Geschenk",
+      "the present",
+      "Este regalo es para ti.",
+      "Dieses Geschenk ist für dich.",
+      "This present is for you."
+     ],
+     [
+      "la vela",
+      "die Kerze",
+      "the candle",
+      "Enciende la vela, por favor.",
+      "Zünde bitte die Kerze an.",
+      "Light the candle, please."
+     ],
+     [
+      "la estrella",
+      "der Stern",
+      "the star",
+      "La estrella está en lo alto del árbol.",
+      "Der Stern ist oben auf dem Baum.",
+      "The star is at the top of the tree."
+     ],
+     [
+      "el villancico",
+      "das Weihnachtslied",
+      "the Christmas carol",
+      "Los niños cantan villancicos.",
+      "Die Kinder singen Weihnachtslieder.",
+      "The children sing carols."
+     ],
+     [
+      "Papá Noel",
+      "der Weihnachtsmann",
+      "Santa Claus",
+      "Papá Noel viene esta noche.",
+      "Der Weihnachtsmann kommt heute Nacht.",
+      "Santa is coming tonight."
+     ],
+     [
+      "los Reyes Magos",
+      "die Heiligen Drei Könige",
+      "the Three Wise Men",
+      "Los Reyes Magos traen regalos.",
+      "Die Heiligen Drei Könige bringen Geschenke.",
+      "The Three Wise Men bring presents."
+     ],
+     [
+      "la nieve",
+      "der Schnee",
+      "the snow",
+      "¡Mira, hay nieve!",
+      "Schau, es liegt Schnee!",
+      "Look, there’s snow!"
+     ]
     ]
-  },
-  {
-    "id": "familie", "thema": "familie", "niveau": "A1",
-    "ab_de": "2026-12-30", "ab_en": "2026-12-30",
-    "slug_de": "familie-auf-spanisch", "slug_en": "family-in-spanish",
-    "stichworte_de": ["Familie auf Spanisch", "Familienmitglieder"], "stichworte_en": ["family in Spanish", "family members"],
-    "titel_de": "Familie auf Spanisch: 22 Wörter mit Beispielsätzen", "titel_en": "Family in Spanish: 22 words with example sentences",
-    "seitentitel_de": "Familie auf Spanisch: Vokabeln mit Beispielen", "seitentitel_en": "Family in Spanish: Vocabulary with Examples",
-    "beschreibung_de": "Mutter, Vater, Schwiegereltern: die spanischen Wörter für die Familie mit Beispielsätzen, die Sache mit den Doppelnachnamen und ein Selbsttest.",
-    "beschreibung_en": "Mother, father, in-laws: the Spanish words for family members with example sentences, how double surnames work and a quick self-test.",
-    "kurz_de": "Die wichtigsten Wörter: *la madre* (Mutter), *el padre* (Vater), *los padres* (Eltern), *el hermano / la hermana* (Bruder/Schwester), *el hijo / la hija* (Sohn/Tochter), *los abuelos* (Großeltern). Achtung: *los padres* heißt „die Eltern“, *los hermanos* „die Geschwister“.",
-    "kurz_en": "The key words: *la madre* (mother), *el padre* (father), *los padres* (parents), *el hermano / la hermana* (brother/sister), *el hijo / la hija* (son/daughter), *los abuelos* (grandparents). Note: *los padres* means “parents” and *los hermanos* “siblings”.",
-    "bild_titel_de": "Familie auf Spanisch", "bild_titel_en": "Family in Spanish",
-    "bild_unter_de": "Von den Großeltern bis zu den Enkeln", "bild_unter_en": "From grandparents to grandchildren",
-    "bild_alt_de": "Infografik: spanische Wörter für Familienmitglieder mit deutscher Übersetzung", "bild_alt_en": "Infographic: Spanish words for family members with English translation",
-    "intro_de": ["Familie ist in Spanien und Lateinamerika ein großes Thema – die erste Frage nach „Woher kommst du?“ ist oft „Hast du Geschwister?“. Mit diesen Wörtern kannst du antworten und zurückfragen."],
-    "intro_en": ["Family matters a lot in Spain and Latin America – after “Where are you from?”, the next question is often “Do you have brothers or sisters?”. With these words you can answer and ask back."],
-    "gruppen": [
-      {"de": "Die engste Familie", "en": "Close family", "woerter": [
-        ["la familia", "die Familie", "the family", "Mi familia es pequeña.", "Meine Familie ist klein.", "My family is small."],
-        ["la madre", "die Mutter", "the mother", "Mi madre es profesora.", "Meine Mutter ist Lehrerin.", "My mother is a teacher."],
-        ["el padre", "der Vater", "the father", "Mi padre cocina muy bien.", "Mein Vater kocht sehr gut.", "My father cooks very well."],
-        ["los padres", "die Eltern", "the parents", "Mis padres viven en Sevilla.", "Meine Eltern wohnen in Sevilla.", "My parents live in Seville."],
-        ["el hermano", "der Bruder", "the brother", "Tengo un hermano mayor.", "Ich habe einen älteren Bruder.", "I have an older brother."],
-        ["la hermana", "die Schwester", "the sister", "Mi hermana tiene dos hijos.", "Meine Schwester hat zwei Kinder.", "My sister has two children."],
-        ["los hermanos", "die Geschwister", "siblings", "¿Tienes hermanos?", "Hast du Geschwister?", "Do you have any siblings?"],
-        ["el hijo", "der Sohn", "the son", "Mi hijo va al colegio.", "Mein Sohn geht zur Schule.", "My son goes to school."],
-        ["la hija", "die Tochter", "the daughter", "Mi hija estudia en Madrid.", "Meine Tochter studiert in Madrid.", "My daughter studies in Madrid."],
-        ["el marido", "der Ehemann", "the husband", "Mi marido es de Valencia.", "Mein Mann ist aus Valencia.", "My husband is from Valencia."],
-        ["la mujer", "die Ehefrau", "the wife", "Te presento a mi mujer.", "Darf ich dir meine Frau vorstellen?", "Let me introduce my wife."]
-      ]},
-      {"de": "Die weitere Familie", "en": "Extended family", "woerter": [
-        ["los abuelos", "die Großeltern", "the grandparents", "Los domingos comemos con los abuelos.", "Sonntags essen wir bei den Großeltern.", "On Sundays we have lunch with my grandparents."],
-        ["la abuela", "die Großmutter", "the grandmother", "Mi abuela hace la mejor paella.", "Meine Oma macht die beste Paella.", "My grandmother makes the best paella."],
-        ["el nieto", "der Enkel", "the grandson", "Tiene cuatro nietos.", "Er hat vier Enkel.", "He has four grandchildren."],
-        ["el tío", "der Onkel", "the uncle", "Mi tío vive en México.", "Mein Onkel wohnt in Mexiko.", "My uncle lives in Mexico."],
-        ["la tía", "die Tante", "the aunt", "Mi tía es muy divertida.", "Meine Tante ist sehr lustig.", "My aunt is very funny."],
-        ["el primo", "der Cousin", "the cousin", "Mi primo y yo tenemos la misma edad.", "Mein Cousin und ich sind gleich alt.", "My cousin and I are the same age."],
-        ["el sobrino", "der Neffe", "the nephew", "Mi sobrino tiene cinco años.", "Mein Neffe ist fünf.", "My nephew is five."],
-        ["los suegros", "die Schwiegereltern", "the in-laws", "Este fin de semana visitamos a los suegros.", "Dieses Wochenende besuchen wir die Schwiegereltern.", "This weekend we’re visiting the in-laws."],
-        ["el cuñado", "der Schwager", "the brother-in-law", "Mi cuñado trabaja en un banco.", "Mein Schwager arbeitet bei einer Bank.", "My brother-in-law works at a bank."],
-        ["la pareja", "der Partner / die Partnerin", "the partner", "Vivo con mi pareja.", "Ich wohne mit meinem Partner zusammen.", "I live with my partner."],
-        ["mayor / menor", "älter / jünger", "older / younger", "Mi hermana menor tiene veinte años.", "Meine jüngere Schwester ist zwanzig.", "My younger sister is twenty."]
-      ]}
-    ],
-    "merk_de": [
-      "Die männliche Mehrzahl steht im Spanischen oft für gemischte Gruppen: *los padres* (Vater + Mutter = Eltern), *los hermanos* (Geschwister), *los tíos* (Onkel und Tante), *los abuelos* (Großeltern).",
-      {"kasten": ["In Spanien hat jeder zwei Nachnamen: den ersten des Vaters und den ersten der Mutter. Aus *Ana García López* und *Juan Martín Ruiz* wird beim Kind *Martín García*. Beim Heiraten ändert man den Namen nicht."]},
-      "Zum Üben: Zeichne deinen Stammbaum und beschrifte ihn auf Spanisch. Dann erzähle laut über drei Personen: *Mi tía se llama …, vive en …, tiene …*"
-    ],
-    "merk_en": [
-      "In Spanish the masculine plural often stands for mixed groups: *los padres* (father + mother = parents), *los hermanos* (siblings), *los tíos* (aunt and uncle), *los abuelos* (grandparents).",
-      {"kasten": ["In Spain everyone has two surnames: the father’s first surname and the mother’s first surname. A child of *Ana García López* and *Juan Martín Ruiz* becomes *Martín García*. Names don’t change when people marry."]},
-      "To practise: draw your family tree and label it in Spanish. Then talk about three people out loud: *Mi tía se llama …, vive en …, tiene …*"
-    ],
-    "faq_de": [
-      ["Was ist der Unterschied zwischen „mujer“ und „esposa“?", "Beides heißt Ehefrau. *Mi mujer* ist im Alltag in Spanien üblicher, *mi esposa* klingt formeller und ist in Lateinamerika verbreiteter."],
-      ["Wie sagt man „Eltern“ auf Spanisch?", "*Los padres.* *Los parientes* sind dagegen alle Verwandten – ein typischer falscher Freund."],
-      ["Wie frage ich nach Geschwistern?", "*¿Tienes hermanos?* – Hast du Geschwister? Antwort zum Beispiel: *Sí, tengo una hermana* oder *No, soy hijo único / hija única.*"]
-    ],
-    "faq_en": [
-      ["What’s the difference between “mujer” and “esposa”?", "Both mean wife. *Mi mujer* is more common in everyday Spain, *mi esposa* sounds more formal and is more widespread in Latin America."],
-      ["How do you say “parents” in Spanish?", "*Los padres.* *Los parientes* means all your relatives – a classic false friend."],
-      ["How do I ask whether someone has siblings?", "*¿Tienes hermanos?* Possible answers: *Sí, tengo una hermana* or *No, soy hijo único / hija única* (I’m an only child)."]
+   },
+   {
+    "de": "Essen und Wünsche",
+    "en": "Food and wishes",
+    "woerter": [
+     [
+      "el turrón",
+      "der Turrón (Nougat)",
+      "turrón (nougat)",
+      "El turrón de Alicante es duro.",
+      "Der Turrón aus Alicante ist hart.",
+      "Turrón from Alicante is hard."
+     ],
+     [
+      "las uvas",
+      "die Trauben",
+      "the grapes",
+      "Tengo las uvas preparadas.",
+      "Ich habe die Trauben bereit.",
+      "I have the grapes ready."
+     ],
+     [
+      "el roscón de Reyes",
+      "der Dreikönigskuchen",
+      "the Three Kings’ cake",
+      "En el roscón hay una sorpresa.",
+      "Im Dreikönigskuchen ist eine Überraschung.",
+      "There’s a surprise inside the roscón."
+     ],
+     [
+      "la cena",
+      "das Abendessen",
+      "dinner",
+      "La cena es a las diez.",
+      "Das Abendessen ist um zehn.",
+      "Dinner is at ten."
+     ],
+     [
+      "¡Feliz Navidad!",
+      "Frohe Weihnachten!",
+      "Merry Christmas!",
+      "¡Feliz Navidad, Marta!",
+      "Frohe Weihnachten, Marta!",
+      "Merry Christmas, Marta!"
+     ],
+     [
+      "¡Felices fiestas!",
+      "Frohe Feiertage!",
+      "Happy holidays!",
+      "¡Felices fiestas a toda la familia!",
+      "Frohe Feiertage an die ganze Familie!",
+      "Happy holidays to the whole family!"
+     ],
+     [
+      "¡Próspero Año Nuevo!",
+      "Ein erfolgreiches neues Jahr!",
+      "A prosperous New Year!",
+      "Feliz Navidad y próspero Año Nuevo.",
+      "Frohe Weihnachten und ein erfolgreiches neues Jahr.",
+      "Merry Christmas and a prosperous New Year."
+     ],
+     [
+      "brindar",
+      "anstoßen",
+      "to make a toast",
+      "¡Vamos a brindar!",
+      "Lasst uns anstoßen!",
+      "Let’s make a toast!"
+     ]
     ]
-  }
+   }
+  ],
+  "merk_de": [
+   "Lerne die Wörter in kleinen Szenen: *Nochebuena – la cena – brindar* gehören zusammen, *Día de Reyes – los Reyes Magos – el roscón* auch. Szenen bleiben besser hängen als Listen.",
+   {
+    "kasten": [
+     "In Spanien isst man an Silvester zu jedem der zwölf Glockenschläge um Mitternacht eine Traube – *las doce uvas de la suerte*. Wer alle schafft, hat Glück im neuen Jahr."
+    ]
+   }
+  ],
+  "merk_en": [
+   "Learn the words in small scenes: *Nochebuena – la cena – brindar* belong together, so do *Día de Reyes – los Reyes Magos – el roscón*. Scenes stick better than lists.",
+   {
+    "kasten": [
+     "In Spain people eat one grape on each of the twelve chimes at midnight on New Year’s Eve – *las doce uvas de la suerte*. Finish them all and you’ll have a lucky year."
+    ]
+   }
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Frohe Weihnachten“ auf Spanisch?",
+    "*¡Feliz Navidad!* Wer neutral bleiben will, schreibt *¡Felices fiestas!* – frohe Feiertage."
+   ],
+   [
+    "Wann gibt es in Spanien Geschenke?",
+    "Traditionell am 6. Januar, dem *Día de Reyes*. Viele Familien beschenken sich inzwischen auch an Heiligabend oder am 25. Dezember."
+   ],
+   [
+    "Was heißt „Nochebuena“?",
+    "Wörtlich „gute Nacht“ – gemeint ist Heiligabend, der 24. Dezember."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “Merry Christmas” in Spanish?",
+    "*¡Feliz Navidad!* For a neutral greeting, write *¡Felices fiestas!* – happy holidays."
+   ],
+   [
+    "When do Spanish children get their presents?",
+    "Traditionally on 6 January, *Día de Reyes*. Many families now also give presents on Christmas Eve or Christmas Day."
+   ],
+   [
+    "What does “Nochebuena” mean?",
+    "Literally “good night” – it is Christmas Eve, 24 December."
+   ]
+  ]
+ },
+ {
+  "id": "zahlen",
+  "thema": "zahlen",
+  "niveau": "A1",
+  "ab_de": "2026-12-23",
+  "ab_en": "2026-12-23",
+  "slug_de": "spanische-zahlen-1-bis-100",
+  "slug_en": "spanish-numbers-1-to-100",
+  "stichworte_de": [
+   "Zahlen auf Spanisch",
+   "spanischen Zahlen",
+   "Zahlen bis 100"
+  ],
+  "stichworte_en": [
+   "numbers in Spanish",
+   "Spanish numbers"
+  ],
+  "titel_de": "Spanische Zahlen von 1 bis 100 – mit Regeln und Beispielen",
+  "titel_en": "Spanish numbers 1 to 100 – with rules and examples",
+  "seitentitel_de": "Spanische Zahlen 1 bis 100: Liste & Regeln",
+  "seitentitel_en": "Spanish Numbers 1 to 100: List and Rules",
+  "beschreibung_de": "Die spanischen Zahlen von 1 bis 100 als Liste, die drei Regeln für alle Zahlen dazwischen, Beispielsätze für Preis, Alter und Uhrzeit und ein Selbsttest.",
+  "beschreibung_en": "Spanish numbers from 1 to 100 as a list, the three rules that build every number in between, example sentences for prices, age and time, plus a quick test.",
+  "kurz_de": "Die Zahlen 1 bis 15 lernst du auswendig (*uno, dos, tres … quince*). Ab 16 bis 29 werden sie zusammengeschrieben (*dieciséis, veintiuno*), ab 31 mit *y* verbunden (*treinta y uno*). Die Zehner sind *veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa*, 100 ist *cien*.",
+  "kurz_en": "Learn 1 to 15 by heart (*uno, dos, tres … quince*). From 16 to 29 the numbers are written as one word (*dieciséis, veintiuno*), from 31 they are joined with *y* (*treinta y uno*). The tens are *veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa*, and 100 is *cien*.",
+  "bild_titel_de": "Spanische Zahlen",
+  "bild_titel_en": "Spanish numbers",
+  "bild_unter_de": "Die wichtigsten Zahlen auf einen Blick",
+  "bild_unter_en": "The key numbers at a glance",
+  "bild_alt_de": "Infografik: spanische Zahlen mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish numbers with English translation",
+  "intro_de": [
+   "Zahlen brauchst du ab dem ersten Tag: beim Bezahlen, bei der Uhrzeit, beim Alter, bei Telefonnummern. Die gute Nachricht: Ab 16 folgt alles drei einfachen Regeln."
+  ],
+  "intro_en": [
+   "You need numbers from day one: paying, telling the time, saying your age, giving a phone number. The good news: from 16 onwards everything follows three simple rules."
+  ],
+  "gruppen": [
+   {
+    "de": "1 bis 15 – auswendig lernen",
+    "en": "1 to 15 – learn by heart",
+    "woerter": [
+     [
+      "uno",
+      "eins",
+      "one",
+      "Un café, por favor.",
+      "Einen Kaffee, bitte.",
+      "One coffee, please."
+     ],
+     [
+      "dos",
+      "zwei",
+      "two",
+      "Somos dos.",
+      "Wir sind zu zweit.",
+      "There are two of us."
+     ],
+     [
+      "tres",
+      "drei",
+      "three",
+      "Tengo tres hermanos.",
+      "Ich habe drei Geschwister.",
+      "I have three siblings."
+     ],
+     [
+      "cuatro",
+      "vier",
+      "four",
+      "Son las cuatro.",
+      "Es ist vier Uhr.",
+      "It’s four o’clock."
+     ],
+     [
+      "cinco",
+      "fünf",
+      "five",
+      "Cuesta cinco euros.",
+      "Es kostet fünf Euro.",
+      "It costs five euros."
+     ],
+     [
+      "seis",
+      "sechs",
+      "six",
+      "Vivo en el piso seis.",
+      "Ich wohne im sechsten Stock.",
+      "I live on the sixth floor."
+     ],
+     [
+      "siete",
+      "sieben",
+      "seven",
+      "La semana tiene siete días.",
+      "Die Woche hat sieben Tage.",
+      "A week has seven days."
+     ],
+     [
+      "ocho",
+      "acht",
+      "eight",
+      "Empiezo a las ocho.",
+      "Ich fange um acht an.",
+      "I start at eight."
+     ],
+     [
+      "nueve",
+      "neun",
+      "nine",
+      "Mi hijo tiene nueve años.",
+      "Mein Sohn ist neun Jahre alt.",
+      "My son is nine."
+     ],
+     [
+      "diez",
+      "zehn",
+      "ten",
+      "Diez minutos, nada más.",
+      "Zehn Minuten, mehr nicht.",
+      "Ten minutes, no more."
+     ],
+     [
+      "once",
+      "elf",
+      "eleven",
+      "El tren sale a las once.",
+      "Der Zug fährt um elf.",
+      "The train leaves at eleven."
+     ],
+     [
+      "doce",
+      "zwölf",
+      "twelve",
+      "Doce huevos, por favor.",
+      "Zwölf Eier, bitte.",
+      "Twelve eggs, please."
+     ],
+     [
+      "trece",
+      "dreizehn",
+      "thirteen",
+      "La habitación trece.",
+      "Zimmer dreizehn.",
+      "Room thirteen."
+     ],
+     [
+      "catorce",
+      "vierzehn",
+      "fourteen",
+      "Hoy es catorce de febrero.",
+      "Heute ist der vierzehnte Februar.",
+      "Today is the fourteenth of February."
+     ],
+     [
+      "quince",
+      "fünfzehn",
+      "fifteen",
+      "Llego en quince minutos.",
+      "Ich bin in fünfzehn Minuten da.",
+      "I’ll be there in fifteen minutes."
+     ]
+    ]
+   },
+   {
+    "de": "16 bis 29 – in einem Wort",
+    "en": "16 to 29 – one word",
+    "woerter": [
+     [
+      "dieciséis",
+      "sechzehn",
+      "sixteen",
+      "Tengo dieciséis años.",
+      "Ich bin sechzehn.",
+      "I’m sixteen."
+     ],
+     [
+      "diecisiete",
+      "siebzehn",
+      "seventeen",
+      "El autobús diecisiete.",
+      "Der Bus siebzehn.",
+      "Bus seventeen."
+     ],
+     [
+      "veinte",
+      "zwanzig",
+      "twenty",
+      "Son veinte euros.",
+      "Das sind zwanzig Euro.",
+      "That’s twenty euros."
+     ],
+     [
+      "veintiuno",
+      "einundzwanzig",
+      "twenty-one",
+      "Tiene veintiún años.",
+      "Sie ist einundzwanzig.",
+      "She is twenty-one."
+     ],
+     [
+      "veinticinco",
+      "fünfundzwanzig",
+      "twenty-five",
+      "Nos vemos el veinticinco.",
+      "Wir sehen uns am Fünfundzwanzigsten.",
+      "See you on the twenty-fifth."
+     ]
+    ]
+   },
+   {
+    "de": "Zehner und 100",
+    "en": "Tens and 100",
+    "woerter": [
+     [
+      "treinta",
+      "dreißig",
+      "thirty",
+      "Treinta y cinco euros.",
+      "Fünfunddreißig Euro.",
+      "Thirty-five euros."
+     ],
+     [
+      "cuarenta",
+      "vierzig",
+      "forty",
+      "Mi padre tiene cuarenta y ocho años.",
+      "Mein Vater ist achtundvierzig.",
+      "My father is forty-eight."
+     ],
+     [
+      "cincuenta",
+      "fünfzig",
+      "fifty",
+      "Cincuenta por ciento.",
+      "Fünfzig Prozent.",
+      "Fifty percent."
+     ],
+     [
+      "sesenta",
+      "sechzig",
+      "sixty",
+      "Una hora tiene sesenta minutos.",
+      "Eine Stunde hat sechzig Minuten.",
+      "An hour has sixty minutes."
+     ],
+     [
+      "setenta",
+      "siebzig",
+      "seventy",
+      "Setenta kilómetros.",
+      "Siebzig Kilometer.",
+      "Seventy kilometres."
+     ],
+     [
+      "ochenta",
+      "achtzig",
+      "eighty",
+      "Mi abuela tiene ochenta años.",
+      "Meine Oma ist achtzig.",
+      "My grandmother is eighty."
+     ],
+     [
+      "noventa",
+      "neunzig",
+      "ninety",
+      "Noventa y nueve céntimos.",
+      "Neunundneunzig Cent.",
+      "Ninety-nine cents."
+     ],
+     [
+      "cien",
+      "hundert",
+      "one hundred",
+      "Cien gramos de jamón, por favor.",
+      "Hundert Gramm Schinken, bitte.",
+      "A hundred grams of ham, please."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   {
+    "h3": "Die drei Regeln"
+   },
+   {
+    "liste": [
+     "**16 bis 19:** *dieci* + Zahl: *dieciséis, diecisiete, dieciocho, diecinueve*.",
+     "**21 bis 29:** *veinti* + Zahl: *veintidós, veintitrés, veintiocho*.",
+     "**ab 31:** Zehner + *y* + Zahl: *treinta y uno, sesenta y siete, noventa y nueve*."
+    ]
+   },
+   "Vor einem männlichen Nomen wird *uno* zu *un* (*un café*, *veintiún años*), vor einem weiblichen zu *una* (*una cerveza*, *treinta y una personas*).",
+   "Am schnellsten lernst du Zahlen beim Hören: Preise im Supermarkt, Hausnummern, Uhrzeiten. Sag Zahlen, die dir im Alltag begegnen, im Kopf auf Spanisch."
+  ],
+  "merk_en": [
+   {
+    "h3": "The three rules"
+   },
+   {
+    "liste": [
+     "**16 to 19:** *dieci* + number: *dieciséis, diecisiete, dieciocho, diecinueve*.",
+     "**21 to 29:** *veinti* + number: *veintidós, veintitrés, veintiocho*.",
+     "**from 31:** ten + *y* + number: *treinta y uno, sesenta y siete, noventa y nueve*."
+    ]
+   },
+   "Before a masculine noun *uno* becomes *un* (*un café*, *veintiún años*), before a feminine noun *una* (*una cerveza*, *treinta y una personas*).",
+   "You learn numbers fastest by listening: prices in the supermarket, house numbers, times. Say numbers you see during your day in Spanish in your head."
+  ],
+  "faq_de": [
+   [
+    "Heißt 100 „cien“ oder „ciento“?",
+    "Allein und vor Nomen *cien* (*cien euros*). In Zusammensetzungen *ciento*: 101 ist *ciento uno*, 150 *ciento cincuenta*."
+   ],
+   [
+    "Warum hat „dieciséis“ einen Akzent?",
+    "Weil die Betonung auf der letzten Silbe liegt und das Wort auf *s* endet – nach den spanischen Betonungsregeln braucht es dann einen Akzent. Genauso *veintidós, veintitrés, veintiséis*."
+   ],
+   [
+    "Wie sage ich mein Alter auf Spanisch?",
+    "Mit *tener*: *Tengo treinta y dos años* – wörtlich „ich habe 32 Jahre“."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Is 100 “cien” or “ciento”?",
+    "On its own and before nouns it is *cien* (*cien euros*). In compound numbers it is *ciento*: 101 is *ciento uno*, 150 *ciento cincuenta*."
+   ],
+   [
+    "Why does “dieciséis” have an accent?",
+    "Because the stress falls on the last syllable and the word ends in *s* – Spanish stress rules then require a written accent. The same goes for *veintidós, veintitrés, veintiséis*."
+   ],
+   [
+    "How do I say my age in Spanish?",
+    "With *tener*: *Tengo treinta y dos años* – literally “I have 32 years”."
+   ]
+  ]
+ },
+ {
+  "id": "familie",
+  "thema": "familie",
+  "niveau": "A1",
+  "ab_de": "2026-12-30",
+  "ab_en": "2026-12-30",
+  "slug_de": "familie-auf-spanisch",
+  "slug_en": "family-in-spanish",
+  "stichworte_de": [
+   "Familie auf Spanisch",
+   "Familienmitglieder"
+  ],
+  "stichworte_en": [
+   "family in Spanish",
+   "family members"
+  ],
+  "titel_de": "Familie auf Spanisch: 22 Wörter mit Beispielsätzen",
+  "titel_en": "Family in Spanish: 22 words with example sentences",
+  "seitentitel_de": "Familie auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Family in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Mutter, Vater, Schwiegereltern: die spanischen Wörter für die Familie mit Beispielsätzen, die Sache mit den Doppelnachnamen und ein Selbsttest.",
+  "beschreibung_en": "Mother, father, in-laws: the Spanish words for family members with example sentences, how double surnames work and a quick self-test.",
+  "kurz_de": "Die wichtigsten Wörter: *la madre* (Mutter), *el padre* (Vater), *los padres* (Eltern), *el hermano / la hermana* (Bruder/Schwester), *el hijo / la hija* (Sohn/Tochter), *los abuelos* (Großeltern). Achtung: *los padres* heißt „die Eltern“, *los hermanos* „die Geschwister“.",
+  "kurz_en": "The key words: *la madre* (mother), *el padre* (father), *los padres* (parents), *el hermano / la hermana* (brother/sister), *el hijo / la hija* (son/daughter), *los abuelos* (grandparents). Note: *los padres* means “parents” and *los hermanos* “siblings”.",
+  "bild_titel_de": "Familie auf Spanisch",
+  "bild_titel_en": "Family in Spanish",
+  "bild_unter_de": "Von den Großeltern bis zu den Enkeln",
+  "bild_unter_en": "From grandparents to grandchildren",
+  "bild_alt_de": "Infografik: spanische Wörter für Familienmitglieder mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for family members with English translation",
+  "intro_de": [
+   "Familie ist in Spanien und Lateinamerika ein großes Thema – die erste Frage nach „Woher kommst du?“ ist oft „Hast du Geschwister?“. Mit diesen Wörtern kannst du antworten und zurückfragen."
+  ],
+  "intro_en": [
+   "Family matters a lot in Spain and Latin America – after “Where are you from?”, the next question is often “Do you have brothers or sisters?”. With these words you can answer and ask back."
+  ],
+  "gruppen": [
+   {
+    "de": "Die engste Familie",
+    "en": "Close family",
+    "woerter": [
+     [
+      "la familia",
+      "die Familie",
+      "the family",
+      "Mi familia es pequeña.",
+      "Meine Familie ist klein.",
+      "My family is small."
+     ],
+     [
+      "la madre",
+      "die Mutter",
+      "the mother",
+      "Mi madre es profesora.",
+      "Meine Mutter ist Lehrerin.",
+      "My mother is a teacher."
+     ],
+     [
+      "el padre",
+      "der Vater",
+      "the father",
+      "Mi padre cocina muy bien.",
+      "Mein Vater kocht sehr gut.",
+      "My father cooks very well."
+     ],
+     [
+      "los padres",
+      "die Eltern",
+      "the parents",
+      "Mis padres viven en Sevilla.",
+      "Meine Eltern wohnen in Sevilla.",
+      "My parents live in Seville."
+     ],
+     [
+      "el hermano",
+      "der Bruder",
+      "the brother",
+      "Tengo un hermano mayor.",
+      "Ich habe einen älteren Bruder.",
+      "I have an older brother."
+     ],
+     [
+      "la hermana",
+      "die Schwester",
+      "the sister",
+      "Mi hermana tiene dos hijos.",
+      "Meine Schwester hat zwei Kinder.",
+      "My sister has two children."
+     ],
+     [
+      "los hermanos",
+      "die Geschwister",
+      "siblings",
+      "¿Tienes hermanos?",
+      "Hast du Geschwister?",
+      "Do you have any siblings?"
+     ],
+     [
+      "el hijo",
+      "der Sohn",
+      "the son",
+      "Mi hijo va al colegio.",
+      "Mein Sohn geht zur Schule.",
+      "My son goes to school."
+     ],
+     [
+      "la hija",
+      "die Tochter",
+      "the daughter",
+      "Mi hija estudia en Madrid.",
+      "Meine Tochter studiert in Madrid.",
+      "My daughter studies in Madrid."
+     ],
+     [
+      "el marido",
+      "der Ehemann",
+      "the husband",
+      "Mi marido es de Valencia.",
+      "Mein Mann ist aus Valencia.",
+      "My husband is from Valencia."
+     ],
+     [
+      "la mujer",
+      "die Ehefrau",
+      "the wife",
+      "Te presento a mi mujer.",
+      "Darf ich dir meine Frau vorstellen?",
+      "Let me introduce my wife."
+     ]
+    ]
+   },
+   {
+    "de": "Die weitere Familie",
+    "en": "Extended family",
+    "woerter": [
+     [
+      "los abuelos",
+      "die Großeltern",
+      "the grandparents",
+      "Los domingos comemos con los abuelos.",
+      "Sonntags essen wir bei den Großeltern.",
+      "On Sundays we have lunch with my grandparents."
+     ],
+     [
+      "la abuela",
+      "die Großmutter",
+      "the grandmother",
+      "Mi abuela hace la mejor paella.",
+      "Meine Oma macht die beste Paella.",
+      "My grandmother makes the best paella."
+     ],
+     [
+      "el nieto",
+      "der Enkel",
+      "the grandson",
+      "Tiene cuatro nietos.",
+      "Er hat vier Enkel.",
+      "He has four grandchildren."
+     ],
+     [
+      "el tío",
+      "der Onkel",
+      "the uncle",
+      "Mi tío vive en México.",
+      "Mein Onkel wohnt in Mexiko.",
+      "My uncle lives in Mexico."
+     ],
+     [
+      "la tía",
+      "die Tante",
+      "the aunt",
+      "Mi tía es muy divertida.",
+      "Meine Tante ist sehr lustig.",
+      "My aunt is very funny."
+     ],
+     [
+      "el primo",
+      "der Cousin",
+      "the cousin",
+      "Mi primo y yo tenemos la misma edad.",
+      "Mein Cousin und ich sind gleich alt.",
+      "My cousin and I are the same age."
+     ],
+     [
+      "el sobrino",
+      "der Neffe",
+      "the nephew",
+      "Mi sobrino tiene cinco años.",
+      "Mein Neffe ist fünf.",
+      "My nephew is five."
+     ],
+     [
+      "los suegros",
+      "die Schwiegereltern",
+      "the in-laws",
+      "Este fin de semana visitamos a los suegros.",
+      "Dieses Wochenende besuchen wir die Schwiegereltern.",
+      "This weekend we’re visiting the in-laws."
+     ],
+     [
+      "el cuñado",
+      "der Schwager",
+      "the brother-in-law",
+      "Mi cuñado trabaja en un banco.",
+      "Mein Schwager arbeitet bei einer Bank.",
+      "My brother-in-law works at a bank."
+     ],
+     [
+      "la pareja",
+      "der Partner / die Partnerin",
+      "the partner",
+      "Vivo con mi pareja.",
+      "Ich wohne mit meinem Partner zusammen.",
+      "I live with my partner."
+     ],
+     [
+      "mayor / menor",
+      "älter / jünger",
+      "older / younger",
+      "Mi hermana menor tiene veinte años.",
+      "Meine jüngere Schwester ist zwanzig.",
+      "My younger sister is twenty."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Die männliche Mehrzahl steht im Spanischen oft für gemischte Gruppen: *los padres* (Vater + Mutter = Eltern), *los hermanos* (Geschwister), *los tíos* (Onkel und Tante), *los abuelos* (Großeltern).",
+   {
+    "kasten": [
+     "In Spanien hat jeder zwei Nachnamen: den ersten des Vaters und den ersten der Mutter. Aus *Ana García López* und *Juan Martín Ruiz* wird beim Kind *Martín García*. Beim Heiraten ändert man den Namen nicht."
+    ]
+   },
+   "Zum Üben: Zeichne deinen Stammbaum und beschrifte ihn auf Spanisch. Dann erzähle laut über drei Personen: *Mi tía se llama …, vive en …, tiene …*"
+  ],
+  "merk_en": [
+   "In Spanish the masculine plural often stands for mixed groups: *los padres* (father + mother = parents), *los hermanos* (siblings), *los tíos* (aunt and uncle), *los abuelos* (grandparents).",
+   {
+    "kasten": [
+     "In Spain everyone has two surnames: the father’s first surname and the mother’s first surname. A child of *Ana García López* and *Juan Martín Ruiz* becomes *Martín García*. Names don’t change when people marry."
+    ]
+   },
+   "To practise: draw your family tree and label it in Spanish. Then talk about three people out loud: *Mi tía se llama …, vive en …, tiene …*"
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen „mujer“ und „esposa“?",
+    "Beides heißt Ehefrau. *Mi mujer* ist im Alltag in Spanien üblicher, *mi esposa* klingt formeller und ist in Lateinamerika verbreiteter."
+   ],
+   [
+    "Wie sagt man „Eltern“ auf Spanisch?",
+    "*Los padres.* *Los parientes* sind dagegen alle Verwandten – ein typischer falscher Freund."
+   ],
+   [
+    "Wie frage ich nach Geschwistern?",
+    "*¿Tienes hermanos?* – Hast du Geschwister? Antwort zum Beispiel: *Sí, tengo una hermana* oder *No, soy hijo único / hija única.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between “mujer” and “esposa”?",
+    "Both mean wife. *Mi mujer* is more common in everyday Spain, *mi esposa* sounds more formal and is more widespread in Latin America."
+   ],
+   [
+    "How do you say “parents” in Spanish?",
+    "*Los padres.* *Los parientes* means all your relatives – a classic false friend."
+   ],
+   [
+    "How do I ask whether someone has siblings?",
+    "*¿Tienes hermanos?* Possible answers: *Sí, tengo una hermana* or *No, soy hijo único / hija única* (I’m an only child)."
+   ]
+  ]
+ },
+ {
+  "id": "restaurant",
+  "thema": "essen",
+  "niveau": "A1",
+  "ab_de": "2027-01-06",
+  "ab_en": "2027-01-06",
+  "slug_de": "im-restaurant-auf-spanisch",
+  "slug_en": "ordering-food-in-spanish",
+  "stichworte_de": [
+   "im Restaurant auf Spanisch",
+   "auf Spanisch bestellen"
+  ],
+  "stichworte_en": [
+   "ordering food in Spanish",
+   "at a restaurant in Spanish"
+  ],
+  "titel_de": "Im Restaurant auf Spanisch: Wörter und Sätze zum Bestellen",
+  "titel_en": "Ordering food in Spanish: words and phrases for restaurants",
+  "seitentitel_de": "Im Restaurant auf Spanisch bestellen: Vokabeln",
+  "seitentitel_en": "Ordering Food in Spanish: Restaurant Vocabulary",
+  "beschreibung_de": "Bestellen, nach der Rechnung fragen, Tapas teilen: die wichtigsten spanischen Wörter und Sätze fürs Restaurant und Café, mit Beispielsätzen.",
+  "beschreibung_en": "Order, ask for the bill, share tapas: the key Spanish words and phrases for restaurants and cafés, with example sentences.",
+  "kurz_de": "Bestellen geht am einfachsten mit **Para mí, …, por favor** (Für mich …, bitte) oder **Quería …** (Ich hätte gern …). Die Rechnung bekommst du mit **La cuenta, por favor**. Wichtige Wörter: *la carta* (Speisekarte), *el menú del día* (Mittagsmenü), *la bebida* (Getränk), *el postre* (Nachtisch).",
+  "kurz_en": "The easiest way to order is **Para mí, …, por favor** (For me …, please) or **Quería …** (I’d like …). Ask for the bill with **La cuenta, por favor**. Key words: *la carta* (menu), *el menú del día* (set lunch menu), *la bebida* (drink), *el postre* (dessert).",
+  "bild_titel_de": "Im Restaurant",
+  "bild_titel_en": "At the restaurant",
+  "bild_unter_de": "Spanisch zum Bestellen",
+  "bild_unter_en": "Spanish for ordering food",
+  "bild_alt_de": "Infografik: spanische Wörter und Sätze fürs Restaurant mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish restaurant words and phrases with English translation",
+  "intro_de": [
+   "Essen gehen ist die erste Situation, in der du im Urlaub wirklich Spanisch sprichst. Mit diesen Wörtern und Sätzen bestellst du, fragst nach und zahlst – ohne auf die Speisekarte zu zeigen."
+  ],
+  "intro_en": [
+   "Eating out is the first situation where you really speak Spanish on holiday. With these words and phrases you can order, ask questions and pay – without pointing at the menu."
+  ],
+  "gruppen": [
+   {
+    "de": "Am Tisch",
+    "en": "At the table",
+    "woerter": [
+     [
+      "la carta",
+      "die Speisekarte",
+      "the menu",
+      "¿Nos trae la carta, por favor?",
+      "Bringen Sie uns bitte die Karte?",
+      "Could you bring us the menu, please?"
+     ],
+     [
+      "el menú del día",
+      "das Tagesmenü",
+      "the set menu of the day",
+      "El menú del día cuesta doce euros.",
+      "Das Tagesmenü kostet zwölf Euro.",
+      "The set menu costs twelve euros."
+     ],
+     [
+      "el primer plato",
+      "die Vorspeise, der erste Gang",
+      "the starter",
+      "De primer plato, una ensalada.",
+      "Als ersten Gang einen Salat.",
+      "A salad for the starter."
+     ],
+     [
+      "el segundo plato",
+      "das Hauptgericht",
+      "the main course",
+      "De segundo, pescado.",
+      "Als Hauptgericht Fisch.",
+      "Fish for the main course."
+     ],
+     [
+      "el postre",
+      "der Nachtisch",
+      "the dessert",
+      "¿Qué hay de postre?",
+      "Was gibt es zum Nachtisch?",
+      "What’s for dessert?"
+     ],
+     [
+      "la bebida",
+      "das Getränk",
+      "the drink",
+      "¿Y de bebida?",
+      "Und zu trinken?",
+      "And to drink?"
+     ],
+     [
+      "el agua con gas",
+      "das Sprudelwasser",
+      "sparkling water",
+      "Un agua con gas, por favor.",
+      "Ein Sprudelwasser, bitte.",
+      "A sparkling water, please."
+     ],
+     [
+      "la cuenta",
+      "die Rechnung",
+      "the bill",
+      "La cuenta, por favor.",
+      "Die Rechnung, bitte.",
+      "The bill, please."
+     ],
+     [
+      "la propina",
+      "das Trinkgeld",
+      "the tip",
+      "Dejamos un poco de propina.",
+      "Wir lassen etwas Trinkgeld da.",
+      "We’ll leave a small tip."
+     ]
+    ]
+   },
+   {
+    "de": "Sätze zum Bestellen",
+    "en": "Phrases for ordering",
+    "woerter": [
+     [
+      "Para mí, …",
+      "Für mich …",
+      "For me …",
+      "Para mí, la paella.",
+      "Für mich die Paella.",
+      "The paella for me."
+     ],
+     [
+      "Quería …",
+      "Ich hätte gern …",
+      "I’d like …",
+      "Quería un café con leche.",
+      "Ich hätte gern einen Milchkaffee.",
+      "I’d like a coffee with milk."
+     ],
+     [
+      "¿Qué me recomienda?",
+      "Was empfehlen Sie mir?",
+      "What do you recommend?",
+      "No sé qué pedir. ¿Qué me recomienda?",
+      "Ich weiß nicht, was ich bestellen soll. Was empfehlen Sie?",
+      "I don’t know what to order. What do you recommend?"
+     ],
+     [
+      "para compartir",
+      "zum Teilen",
+      "to share",
+      "Unas tapas para compartir.",
+      "Ein paar Tapas zum Teilen.",
+      "Some tapas to share."
+     ],
+     [
+      "sin gluten",
+      "glutenfrei",
+      "gluten-free",
+      "¿Tienen pan sin gluten?",
+      "Haben Sie glutenfreies Brot?",
+      "Do you have gluten-free bread?"
+     ],
+     [
+      "Soy vegetariano / vegetariana",
+      "Ich bin Vegetarier / Vegetarierin",
+      "I’m vegetarian",
+      "Soy vegetariana. ¿Qué platos no llevan carne?",
+      "Ich bin Vegetarierin. Welche Gerichte sind ohne Fleisch?",
+      "I’m vegetarian. Which dishes have no meat?"
+     ],
+     [
+      "¿Se puede pagar con tarjeta?",
+      "Kann man mit Karte zahlen?",
+      "Can I pay by card?",
+      "Perdone, ¿se puede pagar con tarjeta?",
+      "Entschuldigung, kann man mit Karte zahlen?",
+      "Excuse me, can I pay by card?"
+     ],
+     [
+      "¡Qué rico!",
+      "Wie lecker!",
+      "Delicious!",
+      "¡Qué rica está la tortilla!",
+      "Die Tortilla ist so lecker!",
+      "The tortilla is delicious!"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "In Spanien isst man spät: Mittagessen gegen 14 Uhr, Abendessen ab 21 Uhr. Das günstige *menú del día* gibt es meist nur mittags unter der Woche – mit Vorspeise, Hauptgericht, Nachtisch und Getränk.",
+   {
+    "kasten": [
+     "*Quería* klingt höflicher als *quiero* (ich will). Wer mit *Para mí …* oder *Quería …* bestellt, liegt immer richtig."
+    ]
+   },
+   "Die Rechnung bringt dir in Spanien niemand ungefragt – das gilt als unhöflich. Du musst also aktiv nach *la cuenta* fragen."
+  ],
+  "merk_en": [
+   "Spaniards eat late: lunch around 2 pm, dinner from 9 pm. The good-value *menú del día* is usually only served at lunchtime on weekdays – starter, main, dessert and a drink.",
+   {
+    "kasten": [
+     "*Quería* sounds more polite than *quiero* (I want). Ordering with *Para mí …* or *Quería …* is always right."
+    ]
+   },
+   "Nobody in Spain brings the bill without being asked – that would be rude. You have to ask for *la cuenta* yourself."
+  ],
+  "faq_de": [
+   [
+    "Wie bestelle ich auf Spanisch?",
+    "Mit *Para mí, …, por favor* oder *Quería …*: *Para mí, una cerveza, por favor.* – Für mich ein Bier, bitte."
+   ],
+   [
+    "Wie frage ich nach der Rechnung?",
+    "*La cuenta, por favor.* Oft reicht auch ein Blickkontakt mit einer Schreibgeste in der Luft."
+   ],
+   [
+    "Gibt man in Spanien Trinkgeld?",
+    "Trinkgeld ist nicht Pflicht. Üblich ist, auf- oder ein paar Münzen liegen zu lassen – im Restaurant etwa 5 bis 10 Prozent, wenn man zufrieden war."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I order in Spanish?",
+    "With *Para mí, …, por favor* or *Quería …*: *Para mí, una cerveza, por favor.* – A beer for me, please."
+   ],
+   [
+    "How do I ask for the bill?",
+    "*La cuenta, por favor.* Making eye contact and miming writing in the air works too."
+   ],
+   [
+    "Do you tip in Spain?",
+    "Tipping isn’t compulsory. People round up or leave a few coins – around 5 to 10 percent in restaurants if they were happy."
+   ]
+  ]
+ },
+ {
+  "id": "wochentage",
+  "thema": "zeit",
+  "niveau": "A1",
+  "ab_de": "2027-01-13",
+  "ab_en": "2027-01-13",
+  "slug_de": "wochentage-und-monate-auf-spanisch",
+  "slug_en": "days-and-months-in-spanish",
+  "stichworte_de": [
+   "Wochentage auf Spanisch",
+   "Monate auf Spanisch"
+  ],
+  "stichworte_en": [
+   "days of the week in Spanish",
+   "months in Spanish"
+  ],
+  "titel_de": "Wochentage und Monate auf Spanisch – mit Datum und Beispielen",
+  "titel_en": "Days of the week and months in Spanish – with dates and examples",
+  "seitentitel_de": "Wochentage und Monate auf Spanisch: Liste",
+  "seitentitel_en": "Days and Months in Spanish: List and Examples",
+  "beschreibung_de": "Lunes bis domingo, enero bis diciembre: alle Wochentage und Monate auf Spanisch, wie man ein Datum sagt und warum alles kleingeschrieben wird.",
+  "beschreibung_en": "Lunes to domingo, enero to diciembre: all the days and months in Spanish, how to say a date, and why they’re written in lower case.",
+  "kurz_de": "Die Wochentage: *lunes, martes, miércoles, jueves, viernes, sábado, domingo*. Die Monate: *enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre*. Beide schreibt man **klein**. Ein Datum sagt man so: **el 6 de enero** (der 6. Januar).",
+  "kurz_en": "The days: *lunes, martes, miércoles, jueves, viernes, sábado, domingo*. The months: *enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre*. Both are written in **lower case**. A date works like this: **el 6 de enero** (6 January).",
+  "bild_titel_de": "Wochentage auf Spanisch",
+  "bild_titel_en": "Days in Spanish",
+  "bild_unter_de": "Die Woche und das Jahr auf einen Blick",
+  "bild_unter_en": "The week and the year at a glance",
+  "bild_alt_de": "Infografik: spanische Wochentage und Monate mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish days of the week and months with English translation",
+  "intro_de": [
+   "Termine, Öffnungszeiten, Geburtstage: Wochentage und Monate brauchst du ständig. Die gute Nachricht – fast alle Monate erkennst du sofort wieder."
+  ],
+  "intro_en": [
+   "Appointments, opening hours, birthdays: you need days and months all the time. The good news – you’ll recognise almost every month straight away."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Wochentage",
+    "en": "Days of the week",
+    "woerter": [
+     [
+      "el lunes",
+      "Montag",
+      "Monday",
+      "El lunes empiezo el curso.",
+      "Am Montag fange ich mit dem Kurs an.",
+      "I start the course on Monday."
+     ],
+     [
+      "el martes",
+      "Dienstag",
+      "Tuesday",
+      "Los martes voy al gimnasio.",
+      "Dienstags gehe ich ins Fitnessstudio.",
+      "I go to the gym on Tuesdays."
+     ],
+     [
+      "el miércoles",
+      "Mittwoch",
+      "Wednesday",
+      "¿Quedamos el miércoles?",
+      "Treffen wir uns am Mittwoch?",
+      "Shall we meet on Wednesday?"
+     ],
+     [
+      "el jueves",
+      "Donnerstag",
+      "Thursday",
+      "El jueves tengo una reunión.",
+      "Am Donnerstag habe ich ein Meeting.",
+      "I have a meeting on Thursday."
+     ],
+     [
+      "el viernes",
+      "Freitag",
+      "Friday",
+      "¡Por fin es viernes!",
+      "Endlich Freitag!",
+      "Finally, it’s Friday!"
+     ],
+     [
+      "el sábado",
+      "Samstag",
+      "Saturday",
+      "El sábado vamos a la playa.",
+      "Am Samstag gehen wir an den Strand.",
+      "We’re going to the beach on Saturday."
+     ],
+     [
+      "el domingo",
+      "Sonntag",
+      "Sunday",
+      "Los domingos comemos en familia.",
+      "Sonntags essen wir mit der Familie.",
+      "We eat as a family on Sundays."
+     ],
+     [
+      "el fin de semana",
+      "das Wochenende",
+      "the weekend",
+      "¿Qué haces el fin de semana?",
+      "Was machst du am Wochenende?",
+      "What are you doing at the weekend?"
+     ]
+    ]
+   },
+   {
+    "de": "Die Monate",
+    "en": "The months",
+    "woerter": [
+     [
+      "enero",
+      "Januar",
+      "January",
+      "En enero hace frío.",
+      "Im Januar ist es kalt.",
+      "It’s cold in January."
+     ],
+     [
+      "febrero",
+      "Februar",
+      "February",
+      "Mi cumpleaños es en febrero.",
+      "Mein Geburtstag ist im Februar.",
+      "My birthday is in February."
+     ],
+     [
+      "marzo",
+      "März",
+      "March",
+      "En marzo empieza la primavera.",
+      "Im März beginnt der Frühling.",
+      "Spring starts in March."
+     ],
+     [
+      "abril",
+      "April",
+      "April",
+      "Viajamos a Sevilla en abril.",
+      "Im April reisen wir nach Sevilla.",
+      "We’re going to Seville in April."
+     ],
+     [
+      "mayo",
+      "Mai",
+      "May",
+      "El examen es en mayo.",
+      "Die Prüfung ist im Mai.",
+      "The exam is in May."
+     ],
+     [
+      "junio",
+      "Juni",
+      "June",
+      "En junio terminan las clases.",
+      "Im Juni endet die Schule.",
+      "School finishes in June."
+     ],
+     [
+      "julio",
+      "Juli",
+      "July",
+      "En julio hace mucho calor.",
+      "Im Juli ist es sehr heiß.",
+      "It’s very hot in July."
+     ],
+     [
+      "agosto",
+      "August",
+      "August",
+      "En agosto todo el mundo está de vacaciones.",
+      "Im August sind alle im Urlaub.",
+      "Everyone’s on holiday in August."
+     ],
+     [
+      "septiembre",
+      "September",
+      "September",
+      "Vuelvo en septiembre.",
+      "Ich komme im September zurück.",
+      "I’ll be back in September."
+     ],
+     [
+      "octubre",
+      "Oktober",
+      "October",
+      "En octubre llueve bastante.",
+      "Im Oktober regnet es ziemlich viel.",
+      "It rains quite a lot in October."
+     ],
+     [
+      "noviembre",
+      "November",
+      "November",
+      "Nos vemos en noviembre.",
+      "Wir sehen uns im November.",
+      "See you in November."
+     ],
+     [
+      "diciembre",
+      "Dezember",
+      "December",
+      "En diciembre celebramos la Navidad.",
+      "Im Dezember feiern wir Weihnachten.",
+      "We celebrate Christmas in December."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "**Am Montag** heißt einfach *el lunes* – ohne Präposition. **Montags** (jeden Montag) heißt *los lunes*.",
+   {
+    "kasten": [
+     "Ein Datum: *Hoy es el 13 de enero.* – Heute ist der 13. Januar. Nur der Erste darf auch *el primero de mayo* heißen; sonst immer die normale Zahl."
+    ]
+   },
+   "Wochentage und Monate werden im Spanischen kleingeschrieben – groß nur am Satzanfang."
+  ],
+  "merk_en": [
+   "**On Monday** is simply *el lunes* – no preposition. **On Mondays** (every Monday) is *los lunes*.",
+   {
+    "kasten": [
+     "A date: *Hoy es el 13 de enero.* – Today is 13 January. Only the first of the month can also be *el primero de mayo*; otherwise use the normal number."
+    ]
+   },
+   "Days and months are written in lower case in Spanish – a capital letter only appears at the start of a sentence."
+  ],
+  "faq_de": [
+   [
+    "Schreibt man spanische Wochentage groß?",
+    "Nein. *lunes, martes* … und *enero, febrero* … werden kleingeschrieben."
+   ],
+   [
+    "Wie sage ich „am Wochenende“?",
+    "*el fin de semana* – zum Beispiel *¿Qué haces el fin de semana?*"
+   ],
+   [
+    "Wie frage ich nach dem Datum?",
+    "*¿Qué fecha es hoy?* oder *¿A qué estamos hoy?* – Antwort: *Estamos a 13 de enero.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "Are Spanish days of the week capitalised?",
+    "No. *lunes, martes* … and *enero, febrero* … are written in lower case."
+   ],
+   [
+    "How do I say “at the weekend”?",
+    "*el fin de semana* – for example *¿Qué haces el fin de semana?*"
+   ],
+   [
+    "How do I ask for the date?",
+    "*¿Qué fecha es hoy?* or *¿A qué estamos hoy?* – answer: *Estamos a 13 de enero.*"
+   ]
+  ]
+ },
+ {
+  "id": "uhrzeit",
+  "thema": "zeit",
+  "niveau": "A1",
+  "ab_de": "2027-01-20",
+  "ab_en": "2027-01-20",
+  "slug_de": "uhrzeit-auf-spanisch",
+  "slug_en": "telling-time-in-spanish",
+  "stichworte_de": [
+   "Uhrzeit auf Spanisch",
+   "Wie spät ist es"
+  ],
+  "stichworte_en": [
+   "telling time in Spanish",
+   "what time is it in Spanish"
+  ],
+  "titel_de": "Uhrzeit auf Spanisch: So sagst du, wie spät es ist",
+  "titel_en": "Telling time in Spanish: how to say what time it is",
+  "seitentitel_de": "Uhrzeit auf Spanisch: Regeln und Beispiele",
+  "seitentitel_en": "Telling Time in Spanish: Rules and Examples",
+  "beschreibung_de": "¿Qué hora es? Die Uhrzeit auf Spanisch mit es la una und son las dos, y cuarto, y media, menos cuarto – mit Beispielen und Tageszeiten.",
+  "beschreibung_en": "¿Qué hora es? Telling time in Spanish with es la una and son las dos, y cuarto, y media, menos cuarto – with examples and times of day.",
+  "kurz_de": "Nach der Uhrzeit fragst du mit **¿Qué hora es?**. Die Antwort: **Es la una** (1 Uhr), sonst **Son las …** (*Son las tres* = 3 Uhr). Viertel nach = **y cuarto**, halb = **y media** (*las tres y media* = halb vier), Viertel vor = **menos cuarto**. „Um“ heißt **a las …**.",
+  "kurz_en": "Ask for the time with **¿Qué hora es?**. The answer: **Es la una** (1 o’clock), otherwise **Son las …** (*Son las tres* = 3 o’clock). Quarter past = **y cuarto**, half past = **y media** (*las tres y media* = half past three), quarter to = **menos cuarto**. “At” is **a las …**.",
+  "bild_titel_de": "Uhrzeit auf Spanisch",
+  "bild_titel_en": "Time in Spanish",
+  "bild_unter_de": "Wie spät ist es? – ¿Qué hora es?",
+  "bild_unter_en": "What time is it? – ¿Qué hora es?",
+  "bild_alt_de": "Infografik: Uhrzeiten auf Spanisch mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: telling time in Spanish with English translation",
+  "intro_de": [
+   "Die spanische Uhrzeit ist einfacher als die deutsche: Es gibt kein „halb vier“ für 3:30, sondern *las tres y media* – drei und eine halbe. Du brauchst nur die Zahlen bis 12 und ein paar feste Wörter."
+  ],
+  "intro_en": [
+   "Telling time in Spanish is logical: you only need the numbers up to 12 and a handful of fixed words."
+  ],
+  "gruppen": [
+   {
+    "de": "Uhrzeiten",
+    "en": "Times",
+    "woerter": [
+     [
+      "¿Qué hora es?",
+      "Wie spät ist es?",
+      "What time is it?",
+      "Perdona, ¿qué hora es?",
+      "Entschuldige, wie spät ist es?",
+      "Excuse me, what time is it?"
+     ],
+     [
+      "Es la una.",
+      "Es ist ein Uhr.",
+      "It’s one o’clock.",
+      "Es la una y diez.",
+      "Es ist zehn nach eins.",
+      "It’s ten past one."
+     ],
+     [
+      "Son las dos.",
+      "Es ist zwei Uhr.",
+      "It’s two o’clock.",
+      "Ya son las dos.",
+      "Es ist schon zwei.",
+      "It’s already two."
+     ],
+     [
+      "y cuarto",
+      "Viertel nach",
+      "quarter past",
+      "Son las cuatro y cuarto.",
+      "Es ist Viertel nach vier.",
+      "It’s quarter past four."
+     ],
+     [
+      "y media",
+      "halb (+30 Minuten)",
+      "half past",
+      "Son las siete y media.",
+      "Es ist halb acht.",
+      "It’s half past seven."
+     ],
+     [
+      "menos cuarto",
+      "Viertel vor",
+      "quarter to",
+      "Son las nueve menos cuarto.",
+      "Es ist Viertel vor neun.",
+      "It’s quarter to nine."
+     ],
+     [
+      "en punto",
+      "genau, Punkt",
+      "on the dot",
+      "Son las seis en punto.",
+      "Es ist Punkt sechs.",
+      "It’s six o’clock on the dot."
+     ],
+     [
+      "a las …",
+      "um … Uhr",
+      "at … o’clock",
+      "La clase empieza a las diez.",
+      "Der Unterricht beginnt um zehn.",
+      "The class starts at ten."
+     ]
+    ]
+   },
+   {
+    "de": "Tageszeiten",
+    "en": "Times of day",
+    "woerter": [
+     [
+      "de la mañana",
+      "morgens, vormittags",
+      "in the morning",
+      "Me levanto a las siete de la mañana.",
+      "Ich stehe um sieben Uhr morgens auf.",
+      "I get up at seven in the morning."
+     ],
+     [
+      "de la tarde",
+      "nachmittags, abends",
+      "in the afternoon / evening",
+      "Llego a las cinco de la tarde.",
+      "Ich komme um fünf Uhr nachmittags an.",
+      "I arrive at five in the afternoon."
+     ],
+     [
+      "de la noche",
+      "abends, nachts",
+      "at night",
+      "Cenamos a las diez de la noche.",
+      "Wir essen um zehn Uhr abends.",
+      "We have dinner at ten at night."
+     ],
+     [
+      "el mediodía",
+      "der Mittag",
+      "midday",
+      "Nos vemos al mediodía.",
+      "Wir sehen uns mittags.",
+      "See you at midday."
+     ],
+     [
+      "la medianoche",
+      "Mitternacht",
+      "midnight",
+      "El bar cierra a medianoche.",
+      "Die Bar schließt um Mitternacht.",
+      "The bar closes at midnight."
+     ],
+     [
+      "temprano",
+      "früh",
+      "early",
+      "Mañana tengo que levantarme temprano.",
+      "Morgen muss ich früh aufstehen.",
+      "I have to get up early tomorrow."
+     ],
+     [
+      "tarde",
+      "spät",
+      "late",
+      "Perdón, llego tarde.",
+      "Entschuldigung, ich bin spät dran.",
+      "Sorry, I’m late."
+     ],
+     [
+      "¿A qué hora …?",
+      "Um wie viel Uhr …?",
+      "At what time …?",
+      "¿A qué hora abre el museo?",
+      "Um wie viel Uhr öffnet das Museum?",
+      "What time does the museum open?"
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Bei 1 Uhr steht der Singular (*es la una*), ab 2 Uhr der Plural (*son las dos*). Das *las* steht für *las horas* – die Stunden.",
+   {
+    "kasten": [
+     "Achtung, deutsche Falle: „halb vier“ ist **3:30** – auf Spanisch *las tres y media*, also mit der **drei**, nicht mit der vier."
+    ]
+   },
+   "Ab 30 Minuten wird oft von der nächsten Stunde abgezogen: 8:40 = *las nueve menos veinte*. Im Alltag hört man aber auch einfach *las ocho y cuarenta*."
+  ],
+  "merk_en": [
+   "One o’clock takes the singular (*es la una*), from two o’clock on it’s plural (*son las dos*). The *las* stands for *las horas* – the hours.",
+   {
+    "kasten": [
+     "After half past, Spanish often counts back from the next hour: 8:40 = *las nueve menos veinte* (nine minus twenty). In everyday speech you’ll also hear *las ocho y cuarenta*."
+    ]
+   },
+   "Spaniards use *de la tarde* until it gets dark – so 8 pm in summer is often still *las ocho de la tarde*."
+  ],
+  "faq_de": [
+   [
+    "Warum heißt es „es la una“, aber „son las dos“?",
+    "Eine Stunde ist Singular, ab zwei Stunden Plural – das Verb passt sich an."
+   ],
+   [
+    "Wie sage ich 15:30 auf Spanisch?",
+    "*Son las tres y media de la tarde.* Bei Fahrplänen und Terminen hört man auch *las quince treinta*."
+   ],
+   [
+    "Was ist der Unterschied zwischen „tarde“ und „la tarde“?",
+    "*tarde* heißt „spät“, *la tarde* „der Nachmittag/Abend“. *Llego tarde por la tarde* – ich komme am Nachmittag spät."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why “es la una” but “son las dos”?",
+    "One hour is singular, two or more hours are plural – the verb agrees."
+   ],
+   [
+    "How do I say 3:30 pm in Spanish?",
+    "*Son las tres y media de la tarde.* Timetables and appointments also use the 24-hour clock: *las quince treinta*."
+   ],
+   [
+    "What’s the difference between “tarde” and “la tarde”?",
+    "*tarde* means “late”, *la tarde* means “the afternoon/evening”."
+   ]
+  ]
+ },
+ {
+  "id": "koerper",
+  "thema": "koerper",
+  "niveau": "A1",
+  "ab_de": "2027-01-27",
+  "ab_en": "2027-01-27",
+  "slug_de": "koerperteile-auf-spanisch",
+  "slug_en": "body-parts-in-spanish",
+  "stichworte_de": [
+   "Körperteile auf Spanisch"
+  ],
+  "stichworte_en": [
+   "body parts in Spanish"
+  ],
+  "titel_de": "Körperteile auf Spanisch – mit Beispielsätzen für den Arztbesuch",
+  "titel_en": "Body parts in Spanish – with example sentences for the doctor",
+  "seitentitel_de": "Körperteile auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Body Parts in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Kopf, Hand, Bauch: die wichtigsten Körperteile auf Spanisch mit Artikel und Beispielsätzen – und wie du sagst, was dir wehtut.",
+  "beschreibung_en": "Head, hand, stomach: the key body parts in Spanish with articles and example sentences – and how to say what hurts.",
+  "kurz_de": "Die wichtigsten Körperteile: *la cabeza* (Kopf), *el brazo* (Arm), *la mano* (Hand), *la pierna* (Bein), *el pie* (Fuß), *el estómago* (Magen), *la espalda* (Rücken). Was wehtut, sagst du mit **Me duele …**: *Me duele la cabeza* – Ich habe Kopfschmerzen. Bei Plural: **Me duelen los pies**.",
+  "kurz_en": "Key body parts: *la cabeza* (head), *el brazo* (arm), *la mano* (hand), *la pierna* (leg), *el pie* (foot), *el estómago* (stomach), *la espalda* (back). Say what hurts with **Me duele …**: *Me duele la cabeza* – I have a headache. With plurals: **Me duelen los pies**.",
+  "bild_titel_de": "Körperteile auf Spanisch",
+  "bild_titel_en": "Body parts in Spanish",
+  "bild_unter_de": "Von Kopf bis Fuß",
+  "bild_unter_en": "From head to toe",
+  "bild_alt_de": "Infografik: spanische Wörter für Körperteile mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for body parts with English translation",
+  "intro_de": [
+   "Körperteile lernt man am besten mit einem Satz, den man wirklich braucht: *Me duele …* – mir tut … weh. Damit kommst du in jeder Apotheke weiter."
+  ],
+  "intro_en": [
+   "Body parts are best learned with a phrase you’ll actually need: *Me duele …* – my … hurts. It gets you through any pharmacy visit."
+  ],
+  "gruppen": [
+   {
+    "de": "Kopf und Oberkörper",
+    "en": "Head and upper body",
+    "woerter": [
+     [
+      "la cabeza",
+      "der Kopf",
+      "the head",
+      "Me duele la cabeza.",
+      "Ich habe Kopfschmerzen.",
+      "I have a headache."
+     ],
+     [
+      "la cara",
+      "das Gesicht",
+      "the face",
+      "Lávate la cara.",
+      "Wasch dir das Gesicht.",
+      "Wash your face."
+     ],
+     [
+      "los ojos",
+      "die Augen",
+      "the eyes",
+      "Tiene los ojos verdes.",
+      "Sie hat grüne Augen.",
+      "She has green eyes."
+     ],
+     [
+      "la nariz",
+      "die Nase",
+      "the nose",
+      "Tengo la nariz tapada.",
+      "Meine Nase ist verstopft.",
+      "My nose is blocked."
+     ],
+     [
+      "la boca",
+      "der Mund",
+      "the mouth",
+      "Abra la boca, por favor.",
+      "Öffnen Sie bitte den Mund.",
+      "Open your mouth, please."
+     ],
+     [
+      "los dientes",
+      "die Zähne",
+      "the teeth",
+      "Me duelen los dientes.",
+      "Mir tun die Zähne weh.",
+      "My teeth hurt."
+     ],
+     [
+      "la garganta",
+      "der Hals (innen)",
+      "the throat",
+      "Me duele la garganta.",
+      "Ich habe Halsschmerzen.",
+      "I have a sore throat."
+     ],
+     [
+      "la espalda",
+      "der Rücken",
+      "the back",
+      "Me duele la espalda de estar sentado.",
+      "Mir tut der Rücken vom Sitzen weh.",
+      "My back hurts from sitting."
+     ],
+     [
+      "el estómago",
+      "der Magen, der Bauch",
+      "the stomach",
+      "Tengo dolor de estómago.",
+      "Ich habe Bauchschmerzen.",
+      "I have a stomach ache."
+     ]
+    ]
+   },
+   {
+    "de": "Arme und Beine",
+    "en": "Arms and legs",
+    "woerter": [
+     [
+      "el brazo",
+      "der Arm",
+      "the arm",
+      "Me he roto el brazo.",
+      "Ich habe mir den Arm gebrochen.",
+      "I’ve broken my arm."
+     ],
+     [
+      "la mano",
+      "die Hand",
+      "the hand",
+      "Dame la mano.",
+      "Gib mir die Hand.",
+      "Give me your hand."
+     ],
+     [
+      "el dedo",
+      "der Finger",
+      "the finger",
+      "Me he cortado el dedo.",
+      "Ich habe mich in den Finger geschnitten.",
+      "I’ve cut my finger."
+     ],
+     [
+      "la pierna",
+      "das Bein",
+      "the leg",
+      "Tengo las piernas cansadas.",
+      "Meine Beine sind müde.",
+      "My legs are tired."
+     ],
+     [
+      "la rodilla",
+      "das Knie",
+      "the knee",
+      "Me duele la rodilla al correr.",
+      "Mir tut beim Laufen das Knie weh.",
+      "My knee hurts when I run."
+     ],
+     [
+      "el pie",
+      "der Fuß",
+      "the foot",
+      "Me duelen los pies.",
+      "Mir tun die Füße weh.",
+      "My feet hurt."
+     ],
+     [
+      "el tobillo",
+      "der Knöchel",
+      "the ankle",
+      "Me he torcido el tobillo.",
+      "Ich habe mir den Knöchel verstaucht.",
+      "I’ve twisted my ankle."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*Me duele* funktioniert wie *me gusta*: Das Körperteil ist das Subjekt. Bei einem Körperteil *duele*, bei mehreren *duelen*: *Me duele el pie*, *Me duelen los pies*.",
+   {
+    "kasten": [
+     "Spanisch nimmt bei Körperteilen den Artikel, nicht „mein“: *Me duele **la** cabeza*, nicht *mi cabeza*. Wem es wehtut, zeigt schon das *me*."
+    ]
+   },
+   "*la mano* endet auf -o, ist aber weiblich – eine der wenigen Ausnahmen."
+  ],
+  "merk_en": [
+   "*Me duele* works like *me gusta*: the body part is the subject. One body part takes *duele*, several take *duelen*: *Me duele el pie*, *Me duelen los pies*.",
+   {
+    "kasten": [
+     "Spanish uses the article with body parts, not “my”: *Me duele **la** cabeza*, not *mi cabeza*. The *me* already shows whose head it is."
+    ]
+   },
+   "*la mano* ends in -o but is feminine – one of the few exceptions."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich „Ich habe Kopfschmerzen“ auf Spanisch?",
+    "*Me duele la cabeza* oder *Tengo dolor de cabeza*."
+   ],
+   [
+    "Warum heißt es „la mano“ und nicht „el mano“?",
+    "*mano* ist eine Ausnahme: Es endet auf -o, ist aber weiblich. Das gilt auch im Plural: *las manos*."
+   ],
+   [
+    "Was ist der Unterschied zwischen „el cuello“ und „la garganta“?",
+    "*el cuello* ist der Hals von außen (Nacken, Halsbereich), *la garganta* der Rachen innen – bei Halsschmerzen sagt man *me duele la garganta*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have a headache” in Spanish?",
+    "*Me duele la cabeza* or *Tengo dolor de cabeza*."
+   ],
+   [
+    "Why is it “la mano” and not “el mano”?",
+    "*mano* is an exception: it ends in -o but is feminine. The plural is *las manos*."
+   ],
+   [
+    "What’s the difference between “el cuello” and “la garganta”?",
+    "*el cuello* is the neck from the outside, *la garganta* is the throat inside – for a sore throat say *me duele la garganta*."
+   ]
+  ]
+ }
 ]

@@ -1,113 +1,2152 @@
 [
-  {
-    "id": "ar-verben", "thema": "verben", "niveau": "A1",
-    "ab_de": "2026-12-25", "ab_en": "2026-12-25",
-    "slug_de": "spanische-verben-auf-ar-uebung", "slug_en": "spanish-ar-verbs-exercise",
-    "stichworte_de": ["Verben auf -ar", "regelmäßige Verben"], "stichworte_en": ["-ar verbs", "regular verbs"],
-    "titel_de": "Spanische Verben auf -ar: Übung zur Gegenwart (mit Lösungen)", "titel_en": "Spanish -ar verbs: present tense exercise (with answers)",
-    "kurz_titel_de": "Verben auf -ar", "kurz_titel_en": "-ar verbs",
-    "seitentitel_de": "Verben auf -ar Spanisch: Übung mit Lösungen", "seitentitel_en": "Spanish -ar Verbs Exercise with Answers",
-    "beschreibung_de": "Regelmäßige spanische Verben auf -ar im Präsens: die Endungen auf einen Blick und 12 Lückensätze zum Üben, direkt im Browser mit Lösungen.",
-    "beschreibung_en": "Regular Spanish -ar verbs in the present tense: the endings at a glance and 12 fill-in-the-blank sentences, solved right in your browser with answers.",
-    "kurz_de": "Regelmäßige Verben auf **-ar** (z. B. *hablar*) bilden das Präsens so: Stamm *habl-* + Endung **-o, -as, -a, -amos, -áis, -an**: *hablo, hablas, habla, hablamos, habláis, hablan*.",
-    "kurz_en": "Regular **-ar** verbs (e.g. *hablar*, to speak) form the present tense like this: stem *habl-* + ending **-o, -as, -a, -amos, -áis, -an**: *hablo, hablas, habla, hablamos, habláis, hablan*.",
-    "bild_titel_de": "Verben auf -ar", "bild_titel_en": "Spanish -ar verbs",
-    "bild_unter_de": "Präsens am Beispiel hablar (sprechen)", "bild_unter_en": "Present tense of hablar (to speak)",
-    "bild_alt_de": "Infografik: Konjugation von hablar im spanischen Präsens", "bild_alt_en": "Infographic: conjugation of hablar in the Spanish present tense",
-    "tafel_de": [["ich", "hablo"], ["du", "hablas"], ["er / sie / Sie", "habla"], ["wir", "hablamos"], ["ihr", "habláis"], ["sie / Sie (Pl.)", "hablan"]],
-    "tafel_en": [["I", "hablo"], ["you", "hablas"], ["he / she / you (formal)", "habla"], ["we", "hablamos"], ["you (plural)", "habláis"], ["they / you (pl. formal)", "hablan"]],
-    "intro_de": ["Die Verben auf -ar sind die größte Gruppe im Spanischen – und fast alle sind regelmäßig. Wer diese sechs Endungen kann, beherrscht auf einen Schlag Hunderte Verben: *hablar, trabajar, estudiar, comprar, cocinar, llamar, escuchar …*"],
-    "intro_en": ["Verbs ending in -ar are the largest group in Spanish – and almost all of them are regular. Learn these six endings and you can use hundreds of verbs at once: *hablar, trabajar, estudiar, comprar, cocinar, llamar, escuchar …*"],
-    "regel_de": [
-      "Nimm die Grundform, streiche **-ar** und hänge die Endung für die Person an:",
-      {"kopf": ["Person", "Endung", "trabajar (arbeiten)"], "tabelle": [["yo", "-o", "trabajo"], ["tú", "-as", "trabajas"], ["él / ella / usted", "-a", "trabaja"], ["nosotros", "-amos", "trabajamos"], ["vosotros", "-áis", "trabajáis"], ["ellos / ellas / ustedes", "-an", "trabajan"]]},
-      {"kasten": ["Das Personalpronomen lässt man meist weg, weil die Endung die Person schon zeigt: *Trabajo en Berlín* statt *Yo trabajo en Berlín*."]}
+ {
+  "id": "ar-verben",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2026-12-25",
+  "ab_en": "2026-12-25",
+  "slug_de": "spanische-verben-auf-ar-uebung",
+  "slug_en": "spanish-ar-verbs-exercise",
+  "stichworte_de": [
+   "Verben auf -ar",
+   "regelmäßige Verben"
+  ],
+  "stichworte_en": [
+   "-ar verbs",
+   "regular verbs"
+  ],
+  "titel_de": "Spanische Verben auf -ar: Übung zur Gegenwart (mit Lösungen)",
+  "titel_en": "Spanish -ar verbs: present tense exercise (with answers)",
+  "kurz_titel_de": "Verben auf -ar",
+  "kurz_titel_en": "-ar verbs",
+  "seitentitel_de": "Verben auf -ar Spanisch: Übung mit Lösungen",
+  "seitentitel_en": "Spanish -ar Verbs Exercise with Answers",
+  "beschreibung_de": "Regelmäßige spanische Verben auf -ar im Präsens: die Endungen auf einen Blick und 12 Lückensätze zum Üben, direkt im Browser mit Lösungen.",
+  "beschreibung_en": "Regular Spanish -ar verbs in the present tense: the endings at a glance and 12 fill-in-the-blank sentences, solved right in your browser with answers.",
+  "kurz_de": "Regelmäßige Verben auf **-ar** (z. B. *hablar*) bilden das Präsens so: Stamm *habl-* + Endung **-o, -as, -a, -amos, -áis, -an**: *hablo, hablas, habla, hablamos, habláis, hablan*.",
+  "kurz_en": "Regular **-ar** verbs (e.g. *hablar*, to speak) form the present tense like this: stem *habl-* + ending **-o, -as, -a, -amos, -áis, -an**: *hablo, hablas, habla, hablamos, habláis, hablan*.",
+  "bild_titel_de": "Verben auf -ar",
+  "bild_titel_en": "Spanish -ar verbs",
+  "bild_unter_de": "Präsens am Beispiel hablar (sprechen)",
+  "bild_unter_en": "Present tense of hablar (to speak)",
+  "bild_alt_de": "Infografik: Konjugation von hablar im spanischen Präsens",
+  "bild_alt_en": "Infographic: conjugation of hablar in the Spanish present tense",
+  "tafel_de": [
+   [
+    "ich",
+    "hablo"
+   ],
+   [
+    "du",
+    "hablas"
+   ],
+   [
+    "er / sie / Sie",
+    "habla"
+   ],
+   [
+    "wir",
+    "hablamos"
+   ],
+   [
+    "ihr",
+    "habláis"
+   ],
+   [
+    "sie / Sie (Pl.)",
+    "hablan"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I",
+    "hablo"
+   ],
+   [
+    "you",
+    "hablas"
+   ],
+   [
+    "he / she / you (formal)",
+    "habla"
+   ],
+   [
+    "we",
+    "hablamos"
+   ],
+   [
+    "you (plural)",
+    "habláis"
+   ],
+   [
+    "they / you (pl. formal)",
+    "hablan"
+   ]
+  ],
+  "intro_de": [
+   "Die Verben auf -ar sind die größte Gruppe im Spanischen – und fast alle sind regelmäßig. Wer diese sechs Endungen kann, beherrscht auf einen Schlag Hunderte Verben: *hablar, trabajar, estudiar, comprar, cocinar, llamar, escuchar …*"
+  ],
+  "intro_en": [
+   "Verbs ending in -ar are the largest group in Spanish – and almost all of them are regular. Learn these six endings and you can use hundreds of verbs at once: *hablar, trabajar, estudiar, comprar, cocinar, llamar, escuchar …*"
+  ],
+  "regel_de": [
+   "Nimm die Grundform, streiche **-ar** und hänge die Endung für die Person an:",
+   {
+    "kopf": [
+     "Person",
+     "Endung",
+     "trabajar (arbeiten)"
     ],
-    "regel_en": [
-      "Take the infinitive, drop **-ar** and add the ending for the person:",
-      {"kopf": ["Person", "Ending", "trabajar (to work)"], "tabelle": [["yo", "-o", "trabajo"], ["tú", "-as", "trabajas"], ["él / ella / usted", "-a", "trabaja"], ["nosotros", "-amos", "trabajamos"], ["vosotros", "-áis", "trabajáis"], ["ellos / ellas / ustedes", "-an", "trabajan"]]},
-      {"kasten": ["The subject pronoun is usually dropped because the ending already shows the person: *Trabajo en Berlín* rather than *Yo trabajo en Berlín*."]}
-    ],
-    "aufgabe_de": "Setze das Verb in Klammern in die richtige Form. Dann auf **Prüfen** tippen.",
-    "aufgabe_en": "Put the verb in brackets into the correct form, then tap **Check**.",
-    "aufgaben": [
-      {"satz": "Yo ___ español todos los días. (estudiar)", "loesung": "estudio", "de": "Ich lerne jeden Tag Spanisch.", "en": "I study Spanish every day.", "warum_de": "yo → -o", "warum_en": "yo → -o"},
-      {"satz": "¿Tú ___ en una oficina? (trabajar)", "loesung": "trabajas", "de": "Arbeitest du in einem Büro?", "en": "Do you work in an office?", "warum_de": "tú → -as", "warum_en": "tú → -as"},
-      {"satz": "Mi madre ___ muy bien. (cocinar)", "loesung": "cocina", "de": "Meine Mutter kocht sehr gut.", "en": "My mother cooks very well.", "warum_de": "mi madre = ella → -a", "warum_en": "mi madre = ella → -a"},
-      {"satz": "Nosotros ___ música en el coche. (escuchar)", "loesung": "escuchamos", "de": "Wir hören Musik im Auto.", "en": "We listen to music in the car.", "warum_de": "nosotros → -amos", "warum_en": "nosotros → -amos"},
-      {"satz": "¿Vosotros ___ inglés? (hablar)", "loesung": "habláis", "de": "Sprecht ihr Englisch?", "en": "Do you (all) speak English?", "warum_de": "vosotros → -áis (mit Akzent)", "warum_en": "vosotros → -áis (with accent)"},
-      {"satz": "Ellos ___ un piso pequeño. (alquilar)", "loesung": "alquilan", "de": "Sie mieten eine kleine Wohnung.", "en": "They rent a small flat.", "warum_de": "ellos → -an", "warum_en": "ellos → -an"},
-      {"satz": "Usted ___ muy rápido. (caminar)", "loesung": "camina", "de": "Sie gehen sehr schnell.", "en": "You walk very fast.", "warum_de": "usted wird wie él/ella konjugiert → -a", "warum_en": "usted takes the él/ella form → -a"},
-      {"satz": "Los niños ___ en el parque. (saltar)", "loesung": "saltan", "de": "Die Kinder springen im Park.", "en": "The children jump in the park.", "warum_de": "los niños = ellos → -an", "warum_en": "los niños = ellos → -an"},
-      {"satz": "Yo te ___ mañana. (llamar)", "loesung": "llamo", "de": "Ich rufe dich morgen an.", "en": "I’ll call you tomorrow.", "warum_de": "yo → -o; das Präsens steht oft auch für die nahe Zukunft", "warum_en": "yo → -o; the present often covers the near future"},
-      {"satz": "¿Qué ___ tú los sábados? (comprar)", "loesung": "compras", "de": "Was kaufst du samstags?", "en": "What do you buy on Saturdays?", "warum_de": "tú → -as", "warum_en": "tú → -as"},
-      {"satz": "Mi hermano y yo ___ la casa juntos. (limpiar)", "loesung": "limpiamos", "de": "Mein Bruder und ich putzen das Haus zusammen.", "en": "My brother and I clean the house together.", "warum_de": "mi hermano y yo = nosotros → -amos", "warum_en": "my brother and I = nosotros → -amos"},
-      {"satz": "Ustedes ___ demasiado. (trabajar)", "loesung": "trabajan", "de": "Sie (Plural) arbeiten zu viel.", "en": "You (plural) work too much.", "warum_de": "ustedes wird wie ellos konjugiert → -an", "warum_en": "ustedes takes the ellos form → -an"}
-    ],
-    "faq_de": [
-      ["Sind alle spanischen Verben auf -ar regelmäßig?", "Fast alle. Wichtige Ausnahmen sind *estar* (*estoy*), *dar* (*doy*) und Verben mit Stammwechsel wie *pensar* (*pienso*) oder *contar* (*cuento*)."],
-      ["Warum hat „habláis“ einen Akzent?", "Ohne Akzent läge die Betonung nach den spanischen Regeln auf der vorletzten Silbe. Der Akzent zeigt, dass *-áis* betont wird."],
-      ["Wie geht es mit -er und -ir weiter?", "Gleiches Prinzip, andere Endungen: *comer* → *como, comes, come, comemos, coméis, comen*; *vivir* → *vivo, vives, vive, vivimos, vivís, viven*."]
-    ],
-    "faq_en": [
-      ["Are all Spanish -ar verbs regular?", "Almost all. Important exceptions are *estar* (*estoy*), *dar* (*doy*) and stem-changing verbs like *pensar* (*pienso*) or *contar* (*cuento*)."],
-      ["Why does “habláis” have an accent?", "Without it, Spanish stress rules would put the stress on the second-to-last syllable. The accent shows that *-áis* is stressed."],
-      ["What about -er and -ir verbs?", "Same idea, different endings: *comer* → *como, comes, come, comemos, coméis, comen*; *vivir* → *vivo, vives, vive, vivimos, vivís, viven*."]
+    "tabelle": [
+     [
+      "yo",
+      "-o",
+      "trabajo"
+     ],
+     [
+      "tú",
+      "-as",
+      "trabajas"
+     ],
+     [
+      "él / ella / usted",
+      "-a",
+      "trabaja"
+     ],
+     [
+      "nosotros",
+      "-amos",
+      "trabajamos"
+     ],
+     [
+      "vosotros",
+      "-áis",
+      "trabajáis"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "-an",
+      "trabajan"
+     ]
     ]
-  },
-  {
-    "id": "ser-estar-1", "thema": "ser-estar", "niveau": "A1",
-    "ab_de": "2027-01-01", "ab_en": "2027-01-01",
-    "slug_de": "ser-oder-estar-uebung", "slug_en": "ser-vs-estar-exercise",
-    "stichworte_de": ["ser-oder-estar-Übung"], "stichworte_en": ["ser vs estar exercise"],
-    "ratgeber_de": "ser-und-estar-unterschied", "ratgeber_titel_de": "ser oder estar? Der Unterschied einfach erklärt",
-    "titel_de": "ser oder estar? Übung mit 12 Sätzen und Lösungen", "titel_en": "Ser vs estar: exercise with 12 sentences and answers",
-    "kurz_titel_de": "ser oder estar", "kurz_titel_en": "ser vs estar",
-    "seitentitel_de": "ser oder estar Übung mit Lösungen (A1)", "seitentitel_en": "Ser vs Estar Exercise with Answers (A1)",
-    "beschreibung_de": "ser oder estar? Die Faustregel in zwei Sätzen und 12 Übungssätze zum Auswählen – direkt im Browser lösen, mit Erklärung zu jeder Lösung.",
-    "beschreibung_en": "Ser or estar? The rule of thumb in two sentences and 12 practice sentences to choose from – solve them in your browser, with an explanation for every answer.",
-    "kurz_de": "**ser** sagt, *was* etwas ist (Name, Herkunft, Beruf, Eigenschaft, Uhrzeit). **estar** sagt, *wie* oder *wo* etwas gerade ist (Befinden, Ort, Zustand). *Soy médica* – ich bin Ärztin. *Estoy cansada* – ich bin müde.",
-    "kurz_en": "**ser** says *what* something is (name, origin, job, characteristic, time). **estar** says *how* or *where* something is right now (feelings, location, state). *Soy médica* – I am a doctor. *Estoy cansada* – I am tired.",
-    "bild_titel_de": "ser oder estar?", "bild_titel_en": "Ser vs estar",
-    "bild_unter_de": "Die Faustregel mit Beispielen", "bild_unter_en": "The rule of thumb with examples",
-    "bild_alt_de": "Infografik: Wann man ser und wann estar benutzt, mit Beispielsätzen", "bild_alt_en": "Infographic: when to use ser and when to use estar, with example sentences",
-    "tafel_de": [["Herkunft (ser)", "Soy de Berlín."], ["Beruf (ser)", "Es profesora."], ["Eigenschaft (ser)", "La casa es grande."], ["Uhrzeit (ser)", "Son las tres."], ["Befinden (estar)", "Estoy cansado."], ["Ort (estar)", "Estamos en Madrid."], ["Zustand (estar)", "La sopa está fría."], ["gerade (estar)", "Está comiendo."]],
-    "tafel_en": [["origin (ser)", "Soy de Berlín."], ["job (ser)", "Es profesora."], ["trait (ser)", "La casa es grande."], ["time (ser)", "Son las tres."], ["feeling (estar)", "Estoy cansado."], ["location (estar)", "Estamos en Madrid."], ["state (estar)", "La sopa está fría."], ["right now (estar)", "Está comiendo."]],
-    "intro_de": ["Zwei Verben für „sein“ – das ist die erste große Hürde im Spanischen. Mit der Faustregel unten und ein paar Durchgängen dieser Übung sitzt der Unterschied schneller, als du denkst."],
-    "intro_en": ["Two verbs for “to be” – that’s the first big hurdle in Spanish. With the rule of thumb below and a few rounds of this exercise, the difference will click faster than you think."],
-    "regel_de": [
-      {"kopf": ["ser", "estar"], "tabelle": [["Name, Identität: *Soy Ana.*", "Befinden: *Estoy bien.*"], ["Herkunft: *Es de México.*", "Ort: *El baño está allí.*"], ["Beruf: *Somos estudiantes.*", "Zustand: *La puerta está abierta.*"], ["Eigenschaft: *Es simpático.*", "Verlaufsform: *Estoy leyendo.*"], ["Uhrzeit, Datum: *Es lunes.*", "Ergebnis einer Änderung: *Está casada.*"]]},
-      {"kasten": ["Die Falle: Der Ort eines **Ereignisses** steht mit *ser* – *La fiesta es en mi casa.* Der Ort einer Person oder Sache mit *estar* – *Estoy en casa.*"]}
-    ],
-    "regel_en": [
-      {"kopf": ["ser", "estar"], "tabelle": [["name, identity: *Soy Ana.*", "feelings: *Estoy bien.*"], ["origin: *Es de México.*", "location: *El baño está allí.*"], ["job: *Somos estudiantes.*", "state: *La puerta está abierta.*"], ["characteristic: *Es simpático.*", "-ing form: *Estoy leyendo.*"], ["time, date: *Es lunes.*", "result of a change: *Está casada.*"]]},
-      {"kasten": ["The trap: the location of an **event** takes *ser* – *La fiesta es en mi casa.* The location of a person or thing takes *estar* – *Estoy en casa.*"]}
-    ],
-    "aufgabe_de": "Wähle die richtige Form von *ser* oder *estar*. Dann auf **Prüfen** tippen.",
-    "aufgabe_en": "Choose the correct form of *ser* or *estar*, then tap **Check**.",
-    "aufgaben": [
-      {"satz": "Yo ___ de Hamburgo.", "loesung": "soy", "optionen": ["soy", "estoy"], "de": "Ich komme aus Hamburg.", "en": "I’m from Hamburg.", "warum_de": "Herkunft → ser", "warum_en": "origin → ser"},
-      {"satz": "¿Cómo ___ tú? – Bien, gracias.", "loesung": "estás", "optionen": ["eres", "estás"], "de": "Wie geht es dir? – Gut, danke.", "en": "How are you? – Fine, thanks.", "warum_de": "Befinden → estar", "warum_en": "how you feel → estar"},
-      {"satz": "Mi hermana ___ enfermera.", "loesung": "es", "optionen": ["es", "está"], "de": "Meine Schwester ist Krankenschwester.", "en": "My sister is a nurse.", "warum_de": "Beruf → ser", "warum_en": "job → ser"},
-      {"satz": "Las llaves ___ en la mesa.", "loesung": "están", "optionen": ["son", "están"], "de": "Die Schlüssel liegen auf dem Tisch.", "en": "The keys are on the table.", "warum_de": "Ort einer Sache → estar", "warum_en": "location of a thing → estar"},
-      {"satz": "Hoy ___ martes.", "loesung": "es", "optionen": ["es", "está"], "de": "Heute ist Dienstag.", "en": "Today is Tuesday.", "warum_de": "Datum, Wochentag → ser", "warum_en": "date, day of the week → ser"},
-      {"satz": "El café ___ muy caliente.", "loesung": "está", "optionen": ["es", "está"], "de": "Der Kaffee ist sehr heiß.", "en": "The coffee is very hot.", "warum_de": "Zustand gerade jetzt → estar", "warum_en": "state right now → estar"},
-      {"satz": "Nosotros ___ alemanes.", "loesung": "somos", "optionen": ["somos", "estamos"], "de": "Wir sind Deutsche.", "en": "We are German.", "warum_de": "Nationalität → ser", "warum_en": "nationality → ser"},
-      {"satz": "Los niños ___ jugando en el jardín.", "loesung": "están", "optionen": ["son", "están"], "de": "Die Kinder spielen gerade im Garten.", "en": "The children are playing in the garden.", "warum_de": "Verlaufsform estar + -ando/-iendo", "warum_en": "continuous form: estar + -ando/-iendo"},
-      {"satz": "La boda ___ en una iglesia antigua.", "loesung": "es", "optionen": ["es", "está"], "de": "Die Hochzeit findet in einer alten Kirche statt.", "en": "The wedding is in an old church.", "warum_de": "Ort eines Ereignisses → ser", "warum_en": "location of an event → ser"},
-      {"satz": "Mi novio ___ muy simpático.", "loesung": "es", "optionen": ["es", "está"], "de": "Mein Freund ist sehr nett.", "en": "My boyfriend is very nice.", "warum_de": "Charaktereigenschaft → ser", "warum_en": "personality trait → ser"},
-      {"satz": "¿Dónde ___ la estación de tren?", "loesung": "está", "optionen": ["es", "está"], "de": "Wo ist der Bahnhof?", "en": "Where is the train station?", "warum_de": "Ort eines Gebäudes → estar", "warum_en": "location of a building → estar"},
-      {"satz": "¡Qué guapa ___ hoy!", "loesung": "estás", "optionen": ["eres", "estás"], "de": "Wie hübsch du heute aussiehst!", "en": "You look lovely today!", "warum_de": "heute, gerade → estar (eres guapa = du bist grundsätzlich hübsch)", "warum_en": "today, right now → estar (eres guapa = you’re beautiful in general)"}
-    ],
-    "faq_de": [
-      ["Gibt es eine einfache Regel für ser und estar?", "*ser* = was etwas ist, *estar* = wie oder wo es gerade ist. Die ausführliche Erklärung mit allen Fällen steht im [Ratgeber zu ser und estar](/blog/ser-und-estar-unterschied/)."],
-      ["Ist „dauerhaft = ser, vorübergehend = estar“ richtig?", "Als Faustregel meistens, aber nicht immer: *Está muerto* (estar, obwohl dauerhaft) und *Es joven* (ser, obwohl es sich ändert). Besser: Identität und Eigenschaft → ser, Zustand und Ort → estar."],
-      ["Wie oft sollte ich die Übung machen?", "Zwei- bis dreimal mit ein paar Tagen Abstand. Beim dritten Mal entscheidest du nicht mehr nach Regel, sondern nach Gefühl – genau das ist das Ziel."]
-    ],
-    "faq_en": [
-      ["Is there a simple rule for ser and estar?", "*ser* = what something is, *estar* = how or where it is right now. Identity and characteristics take ser, states and locations take estar."],
-      ["Is “permanent = ser, temporary = estar” correct?", "Often, but not always: *Está muerto* (estar, although permanent) and *Es joven* (ser, although it changes). The identity/state distinction works better."],
-      ["How often should I do this exercise?", "Two or three times, a few days apart. By the third round you’ll choose by feel rather than by rule – and that’s the goal."]
+   },
+   {
+    "kasten": [
+     "Das Personalpronomen lässt man meist weg, weil die Endung die Person schon zeigt: *Trabajo en Berlín* statt *Yo trabajo en Berlín*."
     ]
-  }
+   }
+  ],
+  "regel_en": [
+   "Take the infinitive, drop **-ar** and add the ending for the person:",
+   {
+    "kopf": [
+     "Person",
+     "Ending",
+     "trabajar (to work)"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "-o",
+      "trabajo"
+     ],
+     [
+      "tú",
+      "-as",
+      "trabajas"
+     ],
+     [
+      "él / ella / usted",
+      "-a",
+      "trabaja"
+     ],
+     [
+      "nosotros",
+      "-amos",
+      "trabajamos"
+     ],
+     [
+      "vosotros",
+      "-áis",
+      "trabajáis"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "-an",
+      "trabajan"
+     ]
+    ]
+   },
+   {
+    "kasten": [
+     "The subject pronoun is usually dropped because the ending already shows the person: *Trabajo en Berlín* rather than *Yo trabajo en Berlín*."
+    ]
+   }
+  ],
+  "aufgabe_de": "Setze das Verb in Klammern in die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Put the verb in brackets into the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Yo ___ español todos los días. (estudiar)",
+    "loesung": "estudio",
+    "de": "Ich lerne jeden Tag Spanisch.",
+    "en": "I study Spanish every day.",
+    "warum_de": "yo → -o",
+    "warum_en": "yo → -o"
+   },
+   {
+    "satz": "¿Tú ___ en una oficina? (trabajar)",
+    "loesung": "trabajas",
+    "de": "Arbeitest du in einem Büro?",
+    "en": "Do you work in an office?",
+    "warum_de": "tú → -as",
+    "warum_en": "tú → -as"
+   },
+   {
+    "satz": "Mi madre ___ muy bien. (cocinar)",
+    "loesung": "cocina",
+    "de": "Meine Mutter kocht sehr gut.",
+    "en": "My mother cooks very well.",
+    "warum_de": "mi madre = ella → -a",
+    "warum_en": "mi madre = ella → -a"
+   },
+   {
+    "satz": "Nosotros ___ música en el coche. (escuchar)",
+    "loesung": "escuchamos",
+    "de": "Wir hören Musik im Auto.",
+    "en": "We listen to music in the car.",
+    "warum_de": "nosotros → -amos",
+    "warum_en": "nosotros → -amos"
+   },
+   {
+    "satz": "¿Vosotros ___ inglés? (hablar)",
+    "loesung": "habláis",
+    "de": "Sprecht ihr Englisch?",
+    "en": "Do you (all) speak English?",
+    "warum_de": "vosotros → -áis (mit Akzent)",
+    "warum_en": "vosotros → -áis (with accent)"
+   },
+   {
+    "satz": "Ellos ___ un piso pequeño. (alquilar)",
+    "loesung": "alquilan",
+    "de": "Sie mieten eine kleine Wohnung.",
+    "en": "They rent a small flat.",
+    "warum_de": "ellos → -an",
+    "warum_en": "ellos → -an"
+   },
+   {
+    "satz": "Usted ___ muy rápido. (caminar)",
+    "loesung": "camina",
+    "de": "Sie gehen sehr schnell.",
+    "en": "You walk very fast.",
+    "warum_de": "usted wird wie él/ella konjugiert → -a",
+    "warum_en": "usted takes the él/ella form → -a"
+   },
+   {
+    "satz": "Los niños ___ en el parque. (saltar)",
+    "loesung": "saltan",
+    "de": "Die Kinder springen im Park.",
+    "en": "The children jump in the park.",
+    "warum_de": "los niños = ellos → -an",
+    "warum_en": "los niños = ellos → -an"
+   },
+   {
+    "satz": "Yo te ___ mañana. (llamar)",
+    "loesung": "llamo",
+    "de": "Ich rufe dich morgen an.",
+    "en": "I’ll call you tomorrow.",
+    "warum_de": "yo → -o; das Präsens steht oft auch für die nahe Zukunft",
+    "warum_en": "yo → -o; the present often covers the near future"
+   },
+   {
+    "satz": "¿Qué ___ tú los sábados? (comprar)",
+    "loesung": "compras",
+    "de": "Was kaufst du samstags?",
+    "en": "What do you buy on Saturdays?",
+    "warum_de": "tú → -as",
+    "warum_en": "tú → -as"
+   },
+   {
+    "satz": "Mi hermano y yo ___ la casa juntos. (limpiar)",
+    "loesung": "limpiamos",
+    "de": "Mein Bruder und ich putzen das Haus zusammen.",
+    "en": "My brother and I clean the house together.",
+    "warum_de": "mi hermano y yo = nosotros → -amos",
+    "warum_en": "my brother and I = nosotros → -amos"
+   },
+   {
+    "satz": "Ustedes ___ demasiado. (trabajar)",
+    "loesung": "trabajan",
+    "de": "Sie (Plural) arbeiten zu viel.",
+    "en": "You (plural) work too much.",
+    "warum_de": "ustedes wird wie ellos konjugiert → -an",
+    "warum_en": "ustedes takes the ellos form → -an"
+   }
+  ],
+  "faq_de": [
+   [
+    "Sind alle spanischen Verben auf -ar regelmäßig?",
+    "Fast alle. Wichtige Ausnahmen sind *estar* (*estoy*), *dar* (*doy*) und Verben mit Stammwechsel wie *pensar* (*pienso*) oder *contar* (*cuento*)."
+   ],
+   [
+    "Warum hat „habláis“ einen Akzent?",
+    "Ohne Akzent läge die Betonung nach den spanischen Regeln auf der vorletzten Silbe. Der Akzent zeigt, dass *-áis* betont wird."
+   ],
+   [
+    "Wie geht es mit -er und -ir weiter?",
+    "Gleiches Prinzip, andere Endungen: *comer* → *como, comes, come, comemos, coméis, comen*; *vivir* → *vivo, vives, vive, vivimos, vivís, viven*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Are all Spanish -ar verbs regular?",
+    "Almost all. Important exceptions are *estar* (*estoy*), *dar* (*doy*) and stem-changing verbs like *pensar* (*pienso*) or *contar* (*cuento*)."
+   ],
+   [
+    "Why does “habláis” have an accent?",
+    "Without it, Spanish stress rules would put the stress on the second-to-last syllable. The accent shows that *-áis* is stressed."
+   ],
+   [
+    "What about -er and -ir verbs?",
+    "Same idea, different endings: *comer* → *como, comes, come, comemos, coméis, comen*; *vivir* → *vivo, vives, vive, vivimos, vivís, viven*."
+   ]
+  ]
+ },
+ {
+  "id": "ser-estar-1",
+  "thema": "ser-estar",
+  "niveau": "A1",
+  "ab_de": "2027-01-01",
+  "ab_en": "2027-01-01",
+  "slug_de": "ser-oder-estar-uebung",
+  "slug_en": "ser-vs-estar-exercise",
+  "stichworte_de": [
+   "ser-oder-estar-Übung"
+  ],
+  "stichworte_en": [
+   "ser vs estar exercise"
+  ],
+  "ratgeber_de": "ser-und-estar-unterschied",
+  "ratgeber_titel_de": "ser oder estar? Der Unterschied einfach erklärt",
+  "titel_de": "ser oder estar? Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "Ser vs estar: exercise with 12 sentences and answers",
+  "kurz_titel_de": "ser oder estar",
+  "kurz_titel_en": "ser vs estar",
+  "seitentitel_de": "ser oder estar Übung mit Lösungen (A1)",
+  "seitentitel_en": "Ser vs Estar Exercise with Answers (A1)",
+  "beschreibung_de": "ser oder estar? Die Faustregel in zwei Sätzen und 12 Übungssätze zum Auswählen – direkt im Browser lösen, mit Erklärung zu jeder Lösung.",
+  "beschreibung_en": "Ser or estar? The rule of thumb in two sentences and 12 practice sentences to choose from – solve them in your browser, with an explanation for every answer.",
+  "kurz_de": "**ser** sagt, *was* etwas ist (Name, Herkunft, Beruf, Eigenschaft, Uhrzeit). **estar** sagt, *wie* oder *wo* etwas gerade ist (Befinden, Ort, Zustand). *Soy médica* – ich bin Ärztin. *Estoy cansada* – ich bin müde.",
+  "kurz_en": "**ser** says *what* something is (name, origin, job, characteristic, time). **estar** says *how* or *where* something is right now (feelings, location, state). *Soy médica* – I am a doctor. *Estoy cansada* – I am tired.",
+  "bild_titel_de": "ser oder estar?",
+  "bild_titel_en": "Ser vs estar",
+  "bild_unter_de": "Die Faustregel mit Beispielen",
+  "bild_unter_en": "The rule of thumb with examples",
+  "bild_alt_de": "Infografik: Wann man ser und wann estar benutzt, mit Beispielsätzen",
+  "bild_alt_en": "Infographic: when to use ser and when to use estar, with example sentences",
+  "tafel_de": [
+   [
+    "Herkunft (ser)",
+    "Soy de Berlín."
+   ],
+   [
+    "Beruf (ser)",
+    "Es profesora."
+   ],
+   [
+    "Eigenschaft (ser)",
+    "La casa es grande."
+   ],
+   [
+    "Uhrzeit (ser)",
+    "Son las tres."
+   ],
+   [
+    "Befinden (estar)",
+    "Estoy cansado."
+   ],
+   [
+    "Ort (estar)",
+    "Estamos en Madrid."
+   ],
+   [
+    "Zustand (estar)",
+    "La sopa está fría."
+   ],
+   [
+    "gerade (estar)",
+    "Está comiendo."
+   ]
+  ],
+  "tafel_en": [
+   [
+    "origin (ser)",
+    "Soy de Berlín."
+   ],
+   [
+    "job (ser)",
+    "Es profesora."
+   ],
+   [
+    "trait (ser)",
+    "La casa es grande."
+   ],
+   [
+    "time (ser)",
+    "Son las tres."
+   ],
+   [
+    "feeling (estar)",
+    "Estoy cansado."
+   ],
+   [
+    "location (estar)",
+    "Estamos en Madrid."
+   ],
+   [
+    "state (estar)",
+    "La sopa está fría."
+   ],
+   [
+    "right now (estar)",
+    "Está comiendo."
+   ]
+  ],
+  "intro_de": [
+   "Zwei Verben für „sein“ – das ist die erste große Hürde im Spanischen. Mit der Faustregel unten und ein paar Durchgängen dieser Übung sitzt der Unterschied schneller, als du denkst."
+  ],
+  "intro_en": [
+   "Two verbs for “to be” – that’s the first big hurdle in Spanish. With the rule of thumb below and a few rounds of this exercise, the difference will click faster than you think."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "ser",
+     "estar"
+    ],
+    "tabelle": [
+     [
+      "Name, Identität: *Soy Ana.*",
+      "Befinden: *Estoy bien.*"
+     ],
+     [
+      "Herkunft: *Es de México.*",
+      "Ort: *El baño está allí.*"
+     ],
+     [
+      "Beruf: *Somos estudiantes.*",
+      "Zustand: *La puerta está abierta.*"
+     ],
+     [
+      "Eigenschaft: *Es simpático.*",
+      "Verlaufsform: *Estoy leyendo.*"
+     ],
+     [
+      "Uhrzeit, Datum: *Es lunes.*",
+      "Ergebnis einer Änderung: *Está casada.*"
+     ]
+    ]
+   },
+   {
+    "kasten": [
+     "Die Falle: Der Ort eines **Ereignisses** steht mit *ser* – *La fiesta es en mi casa.* Der Ort einer Person oder Sache mit *estar* – *Estoy en casa.*"
+    ]
+   }
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "ser",
+     "estar"
+    ],
+    "tabelle": [
+     [
+      "name, identity: *Soy Ana.*",
+      "feelings: *Estoy bien.*"
+     ],
+     [
+      "origin: *Es de México.*",
+      "location: *El baño está allí.*"
+     ],
+     [
+      "job: *Somos estudiantes.*",
+      "state: *La puerta está abierta.*"
+     ],
+     [
+      "characteristic: *Es simpático.*",
+      "-ing form: *Estoy leyendo.*"
+     ],
+     [
+      "time, date: *Es lunes.*",
+      "result of a change: *Está casada.*"
+     ]
+    ]
+   },
+   {
+    "kasten": [
+     "The trap: the location of an **event** takes *ser* – *La fiesta es en mi casa.* The location of a person or thing takes *estar* – *Estoy en casa.*"
+    ]
+   }
+  ],
+  "aufgabe_de": "Wähle die richtige Form von *ser* oder *estar*. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form of *ser* or *estar*, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Yo ___ de Hamburgo.",
+    "loesung": "soy",
+    "optionen": [
+     "soy",
+     "estoy"
+    ],
+    "de": "Ich komme aus Hamburg.",
+    "en": "I’m from Hamburg.",
+    "warum_de": "Herkunft → ser",
+    "warum_en": "origin → ser"
+   },
+   {
+    "satz": "¿Cómo ___ tú? – Bien, gracias.",
+    "loesung": "estás",
+    "optionen": [
+     "eres",
+     "estás"
+    ],
+    "de": "Wie geht es dir? – Gut, danke.",
+    "en": "How are you? – Fine, thanks.",
+    "warum_de": "Befinden → estar",
+    "warum_en": "how you feel → estar"
+   },
+   {
+    "satz": "Mi hermana ___ enfermera.",
+    "loesung": "es",
+    "optionen": [
+     "es",
+     "está"
+    ],
+    "de": "Meine Schwester ist Krankenschwester.",
+    "en": "My sister is a nurse.",
+    "warum_de": "Beruf → ser",
+    "warum_en": "job → ser"
+   },
+   {
+    "satz": "Las llaves ___ en la mesa.",
+    "loesung": "están",
+    "optionen": [
+     "son",
+     "están"
+    ],
+    "de": "Die Schlüssel liegen auf dem Tisch.",
+    "en": "The keys are on the table.",
+    "warum_de": "Ort einer Sache → estar",
+    "warum_en": "location of a thing → estar"
+   },
+   {
+    "satz": "Hoy ___ martes.",
+    "loesung": "es",
+    "optionen": [
+     "es",
+     "está"
+    ],
+    "de": "Heute ist Dienstag.",
+    "en": "Today is Tuesday.",
+    "warum_de": "Datum, Wochentag → ser",
+    "warum_en": "date, day of the week → ser"
+   },
+   {
+    "satz": "El café ___ muy caliente.",
+    "loesung": "está",
+    "optionen": [
+     "es",
+     "está"
+    ],
+    "de": "Der Kaffee ist sehr heiß.",
+    "en": "The coffee is very hot.",
+    "warum_de": "Zustand gerade jetzt → estar",
+    "warum_en": "state right now → estar"
+   },
+   {
+    "satz": "Nosotros ___ alemanes.",
+    "loesung": "somos",
+    "optionen": [
+     "somos",
+     "estamos"
+    ],
+    "de": "Wir sind Deutsche.",
+    "en": "We are German.",
+    "warum_de": "Nationalität → ser",
+    "warum_en": "nationality → ser"
+   },
+   {
+    "satz": "Los niños ___ jugando en el jardín.",
+    "loesung": "están",
+    "optionen": [
+     "son",
+     "están"
+    ],
+    "de": "Die Kinder spielen gerade im Garten.",
+    "en": "The children are playing in the garden.",
+    "warum_de": "Verlaufsform estar + -ando/-iendo",
+    "warum_en": "continuous form: estar + -ando/-iendo"
+   },
+   {
+    "satz": "La boda ___ en una iglesia antigua.",
+    "loesung": "es",
+    "optionen": [
+     "es",
+     "está"
+    ],
+    "de": "Die Hochzeit findet in einer alten Kirche statt.",
+    "en": "The wedding is in an old church.",
+    "warum_de": "Ort eines Ereignisses → ser",
+    "warum_en": "location of an event → ser"
+   },
+   {
+    "satz": "Mi novio ___ muy simpático.",
+    "loesung": "es",
+    "optionen": [
+     "es",
+     "está"
+    ],
+    "de": "Mein Freund ist sehr nett.",
+    "en": "My boyfriend is very nice.",
+    "warum_de": "Charaktereigenschaft → ser",
+    "warum_en": "personality trait → ser"
+   },
+   {
+    "satz": "¿Dónde ___ la estación de tren?",
+    "loesung": "está",
+    "optionen": [
+     "es",
+     "está"
+    ],
+    "de": "Wo ist der Bahnhof?",
+    "en": "Where is the train station?",
+    "warum_de": "Ort eines Gebäudes → estar",
+    "warum_en": "location of a building → estar"
+   },
+   {
+    "satz": "¡Qué guapa ___ hoy!",
+    "loesung": "estás",
+    "optionen": [
+     "eres",
+     "estás"
+    ],
+    "de": "Wie hübsch du heute aussiehst!",
+    "en": "You look lovely today!",
+    "warum_de": "heute, gerade → estar (eres guapa = du bist grundsätzlich hübsch)",
+    "warum_en": "today, right now → estar (eres guapa = you’re beautiful in general)"
+   }
+  ],
+  "faq_de": [
+   [
+    "Gibt es eine einfache Regel für ser und estar?",
+    "*ser* = was etwas ist, *estar* = wie oder wo es gerade ist. Die ausführliche Erklärung mit allen Fällen steht im [Ratgeber zu ser und estar](/blog/ser-und-estar-unterschied/)."
+   ],
+   [
+    "Ist „dauerhaft = ser, vorübergehend = estar“ richtig?",
+    "Als Faustregel meistens, aber nicht immer: *Está muerto* (estar, obwohl dauerhaft) und *Es joven* (ser, obwohl es sich ändert). Besser: Identität und Eigenschaft → ser, Zustand und Ort → estar."
+   ],
+   [
+    "Wie oft sollte ich die Übung machen?",
+    "Zwei- bis dreimal mit ein paar Tagen Abstand. Beim dritten Mal entscheidest du nicht mehr nach Regel, sondern nach Gefühl – genau das ist das Ziel."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Is there a simple rule for ser and estar?",
+    "*ser* = what something is, *estar* = how or where it is right now. Identity and characteristics take ser, states and locations take estar."
+   ],
+   [
+    "Is “permanent = ser, temporary = estar” correct?",
+    "Often, but not always: *Está muerto* (estar, although permanent) and *Es joven* (ser, although it changes). The identity/state distinction works better."
+   ],
+   [
+    "How often should I do this exercise?",
+    "Two or three times, a few days apart. By the third round you’ll choose by feel rather than by rule – and that’s the goal."
+   ]
+  ]
+ },
+ {
+  "id": "gustar-1",
+  "thema": "gustar",
+  "niveau": "A1",
+  "ab_de": "2027-01-08",
+  "ab_en": "2027-01-08",
+  "slug_de": "gustar-uebung",
+  "slug_en": "gustar-exercise",
+  "stichworte_de": [
+   "gustar-Übung",
+   "me gusta"
+  ],
+  "stichworte_en": [
+   "gustar exercise",
+   "me gusta"
+  ],
+  "titel_de": "gustar: Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "Gustar: exercise with 12 sentences and answers",
+  "kurz_titel_de": "gustar",
+  "kurz_titel_en": "gustar",
+  "seitentitel_de": "gustar Übung mit Lösungen: me gusta / me gustan",
+  "seitentitel_en": "Gustar Exercise with Answers: me gusta / me gustan",
+  "beschreibung_de": "me gusta oder me gustan, le oder les? Die gustar-Regel in einer Tabelle und 12 Übungssätze zum Auswählen – mit Erklärung zu jeder Lösung.",
+  "beschreibung_en": "Me gusta or me gustan, le or les? The gustar rule in one table and 12 practice sentences to choose from – with an explanation for every answer.",
+  "kurz_de": "*gustar* funktioniert umgekehrt wie „mögen“: Wörtlich heißt *me gusta el café* „mir gefällt der Kaffee“. Das Verb richtet sich nach dem, was gefällt: **gusta** bei einer Sache oder einem Verb (*me gusta bailar*), **gustan** bei mehreren Sachen (*me gustan los perros*). Wem es gefällt, zeigt das Pronomen: **me, te, le, nos, os, les**.",
+  "kurz_en": "*gustar* works backwards compared to “to like”: *me gusta el café* literally means “coffee pleases me”. The verb agrees with what is liked: **gusta** for one thing or a verb (*me gusta bailar*), **gustan** for several things (*me gustan los perros*). The pronoun shows who likes it: **me, te, le, nos, os, les**.",
+  "bild_titel_de": "me gusta / me gustan",
+  "bild_titel_en": "me gusta / me gustan",
+  "bild_unter_de": "gustar mit Beispielen",
+  "bild_unter_en": "Gustar with examples",
+  "bild_alt_de": "Infografik: Wann man me gusta und wann me gustan sagt, mit Beispielsätzen",
+  "bild_alt_en": "Infographic: when to say me gusta and when me gustan, with example sentences",
+  "tafel_de": [
+   [
+    "ich mag",
+    "me gusta el café"
+   ],
+   [
+    "du magst",
+    "te gusta bailar"
+   ],
+   [
+    "er / sie mag",
+    "le gusta el mar"
+   ],
+   [
+    "wir mögen",
+    "nos gustan los perros"
+   ],
+   [
+    "ihr mögt",
+    "os gusta la música"
+   ],
+   [
+    "sie mögen",
+    "les gustan las películas"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I like",
+    "me gusta el café"
+   ],
+   [
+    "you like",
+    "te gusta bailar"
+   ],
+   [
+    "he / she likes",
+    "le gusta el mar"
+   ],
+   [
+    "we like",
+    "nos gustan los perros"
+   ],
+   [
+    "you all like",
+    "os gusta la música"
+   ],
+   [
+    "they like",
+    "les gustan las películas"
+   ]
+  ],
+  "intro_de": [
+   "*gustar* ist eines der ersten Verben, die du brauchst – und eines, das anders funktioniert, als man denkt. Nach dieser Übung sitzt die Regel."
+  ],
+  "intro_en": [
+   "*gustar* is one of the first verbs you need – and it works differently than you’d expect. After this exercise the rule will stick."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Wem?",
+     "eine Sache / ein Verb",
+     "mehrere Sachen"
+    ],
+    "tabelle": [
+     [
+      "*me* (mir)",
+      "*me gusta el té*",
+      "*me gustan los gatos*"
+     ],
+     [
+      "*te* (dir)",
+      "*te gusta leer*",
+      "*te gustan las fresas*"
+     ],
+     [
+      "*le* (ihm/ihr/Ihnen)",
+      "*le gusta Madrid*",
+      "*le gustan los museos*"
+     ],
+     [
+      "*nos* (uns)",
+      "*nos gusta cocinar*",
+      "*nos gustan las tapas*"
+     ],
+     [
+      "*les* (ihnen)",
+      "*les gusta el fútbol*",
+      "*les gustan los coches*"
+     ]
+    ]
+   },
+   "Mit Namen braucht man zusätzlich *a*: *A Ana le gusta el chocolate.* Das *le* bleibt trotzdem stehen."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Who?",
+     "one thing / a verb",
+     "several things"
+    ],
+    "tabelle": [
+     [
+      "*me* (I)",
+      "*me gusta el té*",
+      "*me gustan los gatos*"
+     ],
+     [
+      "*te* (you)",
+      "*te gusta leer*",
+      "*te gustan las fresas*"
+     ],
+     [
+      "*le* (he/she/you formal)",
+      "*le gusta Madrid*",
+      "*le gustan los museos*"
+     ],
+     [
+      "*nos* (we)",
+      "*nos gusta cocinar*",
+      "*nos gustan las tapas*"
+     ],
+     [
+      "*les* (they)",
+      "*les gusta el fútbol*",
+      "*les gustan los coches*"
+     ]
+    ]
+   },
+   "With a name you add *a*: *A Ana le gusta el chocolate.* The *le* stays anyway."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Me ___ el café con leche.",
+    "loesung": "gusta",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Ich mag Milchkaffee.",
+    "en": "I like coffee with milk.",
+    "warum_de": "*el café* ist eine Sache → *gusta*.",
+    "warum_en": "*el café* is one thing → *gusta*."
+   },
+   {
+    "satz": "Me ___ los perros.",
+    "loesung": "gustan",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Ich mag Hunde.",
+    "en": "I like dogs.",
+    "warum_de": "*los perros* ist Plural → *gustan*.",
+    "warum_en": "*los perros* is plural → *gustan*."
+   },
+   {
+    "satz": "¿Te ___ bailar?",
+    "loesung": "gusta",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Tanzt du gern?",
+    "en": "Do you like dancing?",
+    "warum_de": "Nach einem Verb (*bailar*) immer *gusta*.",
+    "warum_en": "Before a verb (*bailar*) it’s always *gusta*."
+   },
+   {
+    "satz": "A mi madre ___ gustan las flores.",
+    "loesung": "le",
+    "optionen": [
+     "me",
+     "te",
+     "le",
+     "les"
+    ],
+    "de": "Meine Mutter mag Blumen.",
+    "en": "My mother likes flowers.",
+    "warum_de": "Eine Person (meine Mutter) → *le*.",
+    "warum_en": "One person (my mother) → *le*."
+   },
+   {
+    "satz": "___ gusta mucho viajar. (wir)",
+    "loesung": "Nos",
+    "optionen": [
+     "Me",
+     "Nos",
+     "Les",
+     "Os"
+    ],
+    "de": "Wir reisen sehr gern.",
+    "en": "We love travelling.",
+    "warum_de": "„uns“ → *nos*.",
+    "warum_en": "“we” → *nos*."
+   },
+   {
+    "satz": "A mis hijos les ___ los videojuegos.",
+    "loesung": "gustan",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Meine Kinder mögen Videospiele.",
+    "en": "My kids like video games.",
+    "warum_de": "Das Verb richtet sich nach *los videojuegos* (Plural), nicht nach den Kindern.",
+    "warum_en": "The verb agrees with *los videojuegos* (plural), not with the kids."
+   },
+   {
+    "satz": "No me ___ el pescado.",
+    "loesung": "gusta",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Ich mag keinen Fisch.",
+    "en": "I don’t like fish.",
+    "warum_de": "*el pescado* ist Singular → *gusta*. Das *no* steht vor *me*.",
+    "warum_en": "*el pescado* is singular → *gusta*. *No* goes before *me*."
+   },
+   {
+    "satz": "¿A ustedes ___ gusta la música latina?",
+    "loesung": "les",
+    "optionen": [
+     "le",
+     "les",
+     "os",
+     "nos"
+    ],
+    "de": "Mögen Sie (Plural) lateinamerikanische Musik?",
+    "en": "Do you (plural, formal) like Latin music?",
+    "warum_de": "*ustedes* (Sie, Plural) → *les*.",
+    "warum_en": "*ustedes* (you, plural formal) → *les*."
+   },
+   {
+    "satz": "A Pedro le ___ las películas de terror.",
+    "loesung": "gustan",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Pedro mag Horrorfilme.",
+    "en": "Pedro likes horror films.",
+    "warum_de": "*las películas* ist Plural → *gustan*.",
+    "warum_en": "*las películas* is plural → *gustan*."
+   },
+   {
+    "satz": "¿Os ___ esta ciudad?",
+    "loesung": "gusta",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Gefällt euch diese Stadt?",
+    "en": "Do you (all) like this city?",
+    "warum_de": "*esta ciudad* ist eine Sache → *gusta*.",
+    "warum_en": "*esta ciudad* is one thing → *gusta*."
+   },
+   {
+    "satz": "Me ___ leer y escuchar podcasts.",
+    "loesung": "gusta",
+    "optionen": [
+     "gusta",
+     "gustan"
+    ],
+    "de": "Ich lese gern und höre gern Podcasts.",
+    "en": "I like reading and listening to podcasts.",
+    "warum_de": "Auch bei mehreren Verben bleibt es bei *gusta*.",
+    "warum_en": "Even with several verbs it stays *gusta*."
+   },
+   {
+    "satz": "A ti ___ gustan los deportes, ¿verdad?",
+    "loesung": "te",
+    "optionen": [
+     "me",
+     "te",
+     "le",
+     "se"
+    ],
+    "de": "Du magst Sport, oder?",
+    "en": "You like sports, right?",
+    "warum_de": "*a ti* → *te*.",
+    "warum_en": "*a ti* → *te*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann sagt man „me gusta“ und wann „me gustan“?",
+    "*me gusta* bei einer Sache oder einem Verb, *me gustan* bei mehreren Sachen. Entscheidend ist, was gefällt – nicht, wem."
+   ],
+   [
+    "Wie sage ich „Ich mag dich“ auf Spanisch?",
+    "*Me gustas* – wörtlich „du gefällst mir“. Für Freundschaft sagt man eher *Te quiero* (ich hab dich lieb)."
+   ],
+   [
+    "Wozu braucht man „a mí“ oder „a ella“?",
+    "Zur Betonung oder Klarheit: *A ella le gusta, a mí no.* – Ihr gefällt es, mir nicht. *le* kann ihn, sie oder Sie meinen – *a ella* macht klar, wer."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When is it “me gusta” and when “me gustan”?",
+    "*me gusta* for one thing or a verb, *me gustan* for several things. What matters is what is liked – not who likes it."
+   ],
+   [
+    "How do I say “I like you” in Spanish?",
+    "*Me gustas* – literally “you please me”. Between friends, *Te quiero* is more common."
+   ],
+   [
+    "Why add “a mí” or “a ella”?",
+    "For emphasis or clarity: *A ella le gusta, a mí no.* – She likes it, I don’t. *le* can mean him, her or you, so *a ella* makes it clear."
+   ]
+  ]
+ },
+ {
+  "id": "artikel-1",
+  "thema": "artikel",
+  "niveau": "A1",
+  "ab_de": "2027-01-15",
+  "ab_en": "2027-01-15",
+  "slug_de": "spanische-artikel-uebung",
+  "slug_en": "spanish-articles-exercise",
+  "stichworte_de": [
+   "spanischen Artikel",
+   "el oder la"
+  ],
+  "stichworte_en": [
+   "Spanish articles",
+   "el or la"
+  ],
+  "titel_de": "el, la, los, las: Übung zu den spanischen Artikeln",
+  "titel_en": "El, la, los, las: Spanish articles exercise",
+  "kurz_titel_de": "el, la, los, las",
+  "kurz_titel_en": "el, la, los, las",
+  "seitentitel_de": "Spanische Artikel Übung: el, la, los, las (A1)",
+  "seitentitel_en": "Spanish Articles Exercise: el, la, los, las (A1)",
+  "beschreibung_de": "el oder la? Die Regeln für die spanischen Artikel, die wichtigsten Ausnahmen (el día, la mano, el agua) und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "El or la? The rules for Spanish articles, the key exceptions (el día, la mano, el agua) and 12 practice sentences with answers.",
+  "kurz_de": "Spanisch hat zwei Geschlechter: **el** (männlich) und **la** (weiblich), im Plural **los** und **las**. Faustregel: Wörter auf **-o** sind meist männlich (*el libro*), auf **-a** meist weiblich (*la casa*). Auch weiblich: Endungen auf **-ción, -dad, -tad** (*la canción, la ciudad*). Wichtige Ausnahmen: *el día, el problema, la mano*.",
+  "kurz_en": "Spanish has two genders: **el** (masculine) and **la** (feminine), in the plural **los** and **las**. Rule of thumb: nouns ending in **-o** are usually masculine (*el libro*), in **-a** usually feminine (*la casa*). Also feminine: endings **-ción, -dad, -tad** (*la canción, la ciudad*). Key exceptions: *el día, el problema, la mano*.",
+  "bild_titel_de": "el, la, los, las",
+  "bild_titel_en": "el, la, los, las",
+  "bild_unter_de": "Der Artikel verrät das Geschlecht",
+  "bild_unter_en": "The article shows the gender",
+  "bild_alt_de": "Infografik: spanische Artikel el, la, los, las mit Beispielwörtern",
+  "bild_alt_en": "Infographic: Spanish articles el, la, los, las with example words",
+  "tafel_de": [
+   [
+    "männlich: -o",
+    "el libro"
+   ],
+   [
+    "weiblich: -a",
+    "la casa"
+   ],
+   [
+    "weiblich: -ción",
+    "la canción"
+   ],
+   [
+    "weiblich: -dad",
+    "la ciudad"
+   ],
+   [
+    "Ausnahme",
+    "el día"
+   ],
+   [
+    "Ausnahme",
+    "la mano"
+   ],
+   [
+    "Plural",
+    "los libros, las casas"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "masculine: -o",
+    "el libro"
+   ],
+   [
+    "feminine: -a",
+    "la casa"
+   ],
+   [
+    "feminine: -ción",
+    "la canción"
+   ],
+   [
+    "feminine: -dad",
+    "la ciudad"
+   ],
+   [
+    "exception",
+    "el día"
+   ],
+   [
+    "exception",
+    "la mano"
+   ],
+   [
+    "plural",
+    "los libros, las casas"
+   ]
+  ],
+  "intro_de": [
+   "Wer Spanisch lernt, sollte jedes Nomen mit Artikel lernen – also nicht *casa*, sondern *la casa*. Die Endungsregeln helfen dabei enorm. Hier übst du sie."
+  ],
+  "intro_en": [
+   "Learn every Spanish noun with its article – not *casa* but *la casa*. The ending rules help a lot. Practise them here."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "Singular",
+     "Plural"
+    ],
+    "tabelle": [
+     [
+      "männlich",
+      "*el chico*",
+      "*los chicos*"
+     ],
+     [
+      "weiblich",
+      "*la chica*",
+      "*las chicas*"
+     ]
+    ]
+   },
+   {
+    "liste": [
+     "**Meist männlich:** -o, -or, -aje (*el amor, el viaje*)",
+     "**Meist weiblich:** -a, -ción, -sión, -dad, -tad, -tud (*la nación, la verdad*)",
+     "**Griechische Wörter auf -ma sind männlich:** *el problema, el tema, el idioma, el sistema*",
+     "**Vor betontem a- steht el:** *el agua, el águila* – das Wort bleibt weiblich (*el agua fría*)"
+    ]
+   }
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "singular",
+     "plural"
+    ],
+    "tabelle": [
+     [
+      "masculine",
+      "*el chico*",
+      "*los chicos*"
+     ],
+     [
+      "feminine",
+      "*la chica*",
+      "*las chicas*"
+     ]
+    ]
+   },
+   {
+    "liste": [
+     "**Mostly masculine:** -o, -or, -aje (*el amor, el viaje*)",
+     "**Mostly feminine:** -a, -ción, -sión, -dad, -tad, -tud (*la nación, la verdad*)",
+     "**Greek words in -ma are masculine:** *el problema, el tema, el idioma, el sistema*",
+     "**Before a stressed a-, use el:** *el agua, el águila* – the noun stays feminine (*el agua fría*)"
+    ]
+   }
+  ],
+  "aufgabe_de": "Wähle den passenden Artikel. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right article, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ libro está en la mesa.",
+    "loesung": "El",
+    "optionen": [
+     "El",
+     "La",
+     "Los",
+     "Las"
+    ],
+    "de": "Das Buch liegt auf dem Tisch.",
+    "en": "The book is on the table.",
+    "warum_de": "*libro* endet auf -o → *el*.",
+    "warum_en": "*libro* ends in -o → *el*."
+   },
+   {
+    "satz": "___ casa de Ana es muy bonita.",
+    "loesung": "La",
+    "optionen": [
+     "El",
+     "La",
+     "Los",
+     "Las"
+    ],
+    "de": "Anas Haus ist sehr schön.",
+    "en": "Ana’s house is very pretty.",
+    "warum_de": "*casa* endet auf -a → *la*.",
+    "warum_en": "*casa* ends in -a → *la*."
+   },
+   {
+    "satz": "Me encanta ___ canción.",
+    "loesung": "la",
+    "optionen": [
+     "el",
+     "la",
+     "los",
+     "las"
+    ],
+    "de": "Ich liebe das Lied.",
+    "en": "I love the song.",
+    "warum_de": "Wörter auf -ción sind weiblich → *la*.",
+    "warum_en": "Nouns in -ción are feminine → *la*."
+   },
+   {
+    "satz": "___ día está soleado.",
+    "loesung": "El",
+    "optionen": [
+     "El",
+     "La"
+    ],
+    "de": "Der Tag ist sonnig.",
+    "en": "The day is sunny.",
+    "warum_de": "Ausnahme: *día* endet auf -a, ist aber männlich.",
+    "warum_en": "Exception: *día* ends in -a but is masculine."
+   },
+   {
+    "satz": "Es ___ problema grave.",
+    "loesung": "un",
+    "optionen": [
+     "un",
+     "una"
+    ],
+    "de": "Das ist ein ernstes Problem.",
+    "en": "It’s a serious problem.",
+    "warum_de": "*problema* ist männlich (griechisch -ma) → *un*.",
+    "warum_en": "*problema* is masculine (Greek -ma) → *un*."
+   },
+   {
+    "satz": "Dame ___ mano.",
+    "loesung": "la",
+    "optionen": [
+     "el",
+     "la"
+    ],
+    "de": "Gib mir die Hand.",
+    "en": "Give me your hand.",
+    "warum_de": "Ausnahme: *mano* endet auf -o, ist aber weiblich.",
+    "warum_en": "Exception: *mano* ends in -o but is feminine."
+   },
+   {
+    "satz": "___ ciudad es muy grande.",
+    "loesung": "La",
+    "optionen": [
+     "El",
+     "La"
+    ],
+    "de": "Die Stadt ist sehr groß.",
+    "en": "The city is very big.",
+    "warum_de": "Wörter auf -dad sind weiblich.",
+    "warum_en": "Nouns in -dad are feminine."
+   },
+   {
+    "satz": "___ niños juegan en el parque.",
+    "loesung": "Los",
+    "optionen": [
+     "El",
+     "La",
+     "Los",
+     "Las"
+    ],
+    "de": "Die Kinder spielen im Park.",
+    "en": "The children are playing in the park.",
+    "warum_de": "*niños* ist männlich Plural → *los*.",
+    "warum_en": "*niños* is masculine plural → *los*."
+   },
+   {
+    "satz": "¿Dónde están ___ llaves?",
+    "loesung": "las",
+    "optionen": [
+     "el",
+     "la",
+     "los",
+     "las"
+    ],
+    "de": "Wo sind die Schlüssel?",
+    "en": "Where are the keys?",
+    "warum_de": "*llave* ist weiblich, Plural → *las*.",
+    "warum_en": "*llave* is feminine, plural → *las*."
+   },
+   {
+    "satz": "___ agua está fría.",
+    "loesung": "El",
+    "optionen": [
+     "El",
+     "La"
+    ],
+    "de": "Das Wasser ist kalt.",
+    "en": "The water is cold.",
+    "warum_de": "Vor betontem *a-* steht *el* – aber das Adjektiv bleibt weiblich: *fría*.",
+    "warum_en": "Before a stressed *a-* use *el* – but the adjective stays feminine: *fría*."
+   },
+   {
+    "satz": "Hablo ___ idioma de mi abuela.",
+    "loesung": "el",
+    "optionen": [
+     "el",
+     "la"
+    ],
+    "de": "Ich spreche die Sprache meiner Oma.",
+    "en": "I speak my grandmother’s language.",
+    "warum_de": "*idioma* endet auf -ma (griechisch) → männlich.",
+    "warum_en": "*idioma* ends in -ma (Greek) → masculine."
+   },
+   {
+    "satz": "___ verdad es que no lo sé.",
+    "loesung": "La",
+    "optionen": [
+     "El",
+     "La"
+    ],
+    "de": "Die Wahrheit ist, ich weiß es nicht.",
+    "en": "The truth is, I don’t know.",
+    "warum_de": "Wörter auf -dad sind weiblich.",
+    "warum_en": "Nouns in -dad are feminine."
+   }
+  ],
+  "faq_de": [
+   [
+    "Woran erkenne ich, ob ein spanisches Wort männlich oder weiblich ist?",
+    "Meist an der Endung: -o männlich, -a/-ción/-dad weiblich. Bei Endungen wie -e oder Konsonant (*el coche, la noche, el árbol, la flor*) hilft nur Mitlernen."
+   ],
+   [
+    "Warum heißt es „el agua“, obwohl agua weiblich ist?",
+    "Vor einem betonten *a-* klingt *la a* unschön, deshalb steht *el*. Das Wort bleibt weiblich: *el agua fría*, *las aguas*."
+   ],
+   [
+    "Ist „problema“ männlich oder weiblich?",
+    "Männlich: *el problema*. Das gilt für viele Wörter auf -ma aus dem Griechischen: *el tema, el sistema, el programa*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How can I tell if a Spanish noun is masculine or feminine?",
+    "Mostly from the ending: -o masculine, -a/-ción/-dad feminine. With -e or a consonant (*el coche, la noche, el árbol, la flor*) you have to learn the article."
+   ],
+   [
+    "Why “el agua” when agua is feminine?",
+    "*la a* before a stressed *a-* sounds awkward, so Spanish uses *el*. The noun stays feminine: *el agua fría*, *las aguas*."
+   ],
+   [
+    "Is “problema” masculine or feminine?",
+    "Masculine: *el problema*. The same goes for many Greek words in -ma: *el tema, el sistema, el programa*."
+   ]
+  ]
+ },
+ {
+  "id": "tener-1",
+  "thema": "tener",
+  "niveau": "A1",
+  "ab_de": "2027-01-22",
+  "ab_en": "2027-01-22",
+  "slug_de": "tener-konjugation-uebung",
+  "slug_en": "tener-conjugation-exercise",
+  "stichworte_de": [
+   "tener-Konjugation",
+   "tener que"
+  ],
+  "stichworte_en": [
+   "tener conjugation",
+   "tener que"
+  ],
+  "titel_de": "tener konjugieren: Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "Tener conjugation: exercise with 12 sentences and answers",
+  "kurz_titel_de": "tener",
+  "kurz_titel_en": "tener",
+  "seitentitel_de": "tener Konjugation Übung mit Lösungen (A1)",
+  "seitentitel_en": "Tener Conjugation Exercise with Answers (A1)",
+  "beschreibung_de": "tengo, tienes, tiene: tener im Präsens, die festen Ausdrücke mit tener (Hunger, Durst, Jahre) und tener que – mit 12 Übungssätzen.",
+  "beschreibung_en": "Tengo, tienes, tiene: tener in the present tense, fixed expressions with tener (hungry, thirsty, age) and tener que – with 12 practice sentences.",
+  "kurz_de": "*tener* (haben) ist unregelmäßig: **tengo, tienes, tiene, tenemos, tenéis, tienen**. Spanisch nutzt *tener* auch, wo Deutsch „sein“ sagt: **tengo hambre** (ich habe Hunger), **tengo 30 años** (ich bin 30). **tener que** + Infinitiv heißt „müssen“: *Tengo que trabajar.*",
+  "kurz_en": "*tener* (to have) is irregular: **tengo, tienes, tiene, tenemos, tenéis, tienen**. Spanish also uses *tener* where English uses “to be”: **tengo hambre** (I’m hungry), **tengo 30 años** (I’m 30). **tener que** + infinitive means “have to”: *Tengo que trabajar.*",
+  "bild_titel_de": "tener",
+  "bild_titel_en": "tener",
+  "bild_unter_de": "Konjugation im Präsens",
+  "bild_unter_en": "Present tense conjugation",
+  "bild_alt_de": "Infografik: Konjugation von tener im Präsens mit Beispielen",
+  "bild_alt_en": "Infographic: conjugation of tener in the present tense with examples",
+  "tafel_de": [
+   [
+    "ich habe",
+    "yo tengo"
+   ],
+   [
+    "du hast",
+    "tú tienes"
+   ],
+   [
+    "er / sie hat",
+    "él / ella tiene"
+   ],
+   [
+    "wir haben",
+    "nosotros tenemos"
+   ],
+   [
+    "ihr habt",
+    "vosotros tenéis"
+   ],
+   [
+    "sie haben",
+    "ellos tienen"
+   ],
+   [
+    "ich muss",
+    "tengo que …"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I have",
+    "yo tengo"
+   ],
+   [
+    "you have",
+    "tú tienes"
+   ],
+   [
+    "he / she has",
+    "él / ella tiene"
+   ],
+   [
+    "we have",
+    "nosotros tenemos"
+   ],
+   [
+    "you all have",
+    "vosotros tenéis"
+   ],
+   [
+    "they have",
+    "ellos tienen"
+   ],
+   [
+    "I have to",
+    "tengo que …"
+   ]
+  ],
+  "intro_de": [
+   "*tener* gehört zu den zehn häufigsten spanischen Verben. Du brauchst es für Besitz, Alter, Gefühle und für „müssen“ – Grund genug, die Formen sicher zu können."
+  ],
+  "intro_en": [
+   "*tener* is one of the ten most common Spanish verbs. You need it for possessions, age, feelings and “have to” – reason enough to know it by heart."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Person",
+     "tener",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*tengo*",
+      "*Tengo un hermano.*"
+     ],
+     [
+      "tú",
+      "*tienes*",
+      "*¿Tienes tiempo?*"
+     ],
+     [
+      "él / ella / usted",
+      "*tiene*",
+      "*Tiene dos hijos.*"
+     ],
+     [
+      "nosotros",
+      "*tenemos*",
+      "*Tenemos prisa.*"
+     ],
+     [
+      "vosotros",
+      "*tenéis*",
+      "*¿Tenéis hambre?*"
+     ],
+     [
+      "ellos / ustedes",
+      "*tienen*",
+      "*Tienen un perro.*"
+     ]
+    ]
+   },
+   "Mit *tener* statt „sein“: *tener hambre* (Hunger haben), *tener sed* (Durst), *tener frío / calor* (frieren / schwitzen), *tener sueño* (müde sein), *tener … años* (… Jahre alt sein)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Person",
+     "tener",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*tengo*",
+      "*Tengo un hermano.*"
+     ],
+     [
+      "tú",
+      "*tienes*",
+      "*¿Tienes tiempo?*"
+     ],
+     [
+      "él / ella / usted",
+      "*tiene*",
+      "*Tiene dos hijos.*"
+     ],
+     [
+      "nosotros",
+      "*tenemos*",
+      "*Tenemos prisa.*"
+     ],
+     [
+      "vosotros",
+      "*tenéis*",
+      "*¿Tenéis hambre?*"
+     ],
+     [
+      "ellos / ustedes",
+      "*tienen*",
+      "*Tienen un perro.*"
+     ]
+    ]
+   },
+   "*tener* where English uses “to be”: *tener hambre* (be hungry), *tener sed* (be thirsty), *tener frío / calor* (be cold / hot), *tener sueño* (be sleepy), *tener … años* (be … years old)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form von *tener*. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form of *tener*, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Yo ___ dos hermanas.",
+    "loesung": "tengo",
+    "optionen": [
+     "tengo",
+     "tienes",
+     "tiene",
+     "tenemos"
+    ],
+    "de": "Ich habe zwei Schwestern.",
+    "en": "I have two sisters.",
+    "warum_de": "*yo* → *tengo* (mit -g-).",
+    "warum_en": "*yo* → *tengo* (with -g-)."
+   },
+   {
+    "satz": "¿Cuántos años ___ (tú)?",
+    "loesung": "tienes",
+    "optionen": [
+     "tengo",
+     "tienes",
+     "tiene",
+     "tienen"
+    ],
+    "de": "Wie alt bist du?",
+    "en": "How old are you?",
+    "warum_de": "Alter mit *tener*; *tú* → *tienes*.",
+    "warum_en": "Age uses *tener*; *tú* → *tienes*."
+   },
+   {
+    "satz": "Mi padre ___ cincuenta años.",
+    "loesung": "tiene",
+    "optionen": [
+     "tengo",
+     "tienes",
+     "tiene",
+     "tienen"
+    ],
+    "de": "Mein Vater ist fünfzig.",
+    "en": "My father is fifty.",
+    "warum_de": "Eine Person (er) → *tiene*.",
+    "warum_en": "One person (he) → *tiene*."
+   },
+   {
+    "satz": "Nosotros ___ mucha hambre.",
+    "loesung": "tenemos",
+    "optionen": [
+     "tenemos",
+     "tenéis",
+     "tienen",
+     "tiene"
+    ],
+    "de": "Wir haben großen Hunger.",
+    "en": "We’re very hungry.",
+    "warum_de": "*nosotros* → *tenemos* (regelmäßig, ohne -ie-).",
+    "warum_en": "*nosotros* → *tenemos* (regular, no -ie-)."
+   },
+   {
+    "satz": "¿Vosotros ___ frío?",
+    "loesung": "tenéis",
+    "optionen": [
+     "tenemos",
+     "tenéis",
+     "tienen",
+     "tienes"
+    ],
+    "de": "Ist euch kalt?",
+    "en": "Are you (all) cold?",
+    "warum_de": "*vosotros* → *tenéis*.",
+    "warum_en": "*vosotros* → *tenéis*."
+   },
+   {
+    "satz": "Ellos ___ un piso en Valencia.",
+    "loesung": "tienen",
+    "optionen": [
+     "tiene",
+     "tenéis",
+     "tienen",
+     "tenemos"
+    ],
+    "de": "Sie haben eine Wohnung in Valencia.",
+    "en": "They have a flat in Valencia.",
+    "warum_de": "*ellos* → *tienen*.",
+    "warum_en": "*ellos* → *tienen*."
+   },
+   {
+    "satz": "Mañana ___ que trabajar. (yo)",
+    "loesung": "tengo",
+    "optionen": [
+     "tengo",
+     "tiene",
+     "tienes",
+     "tienen"
+    ],
+    "de": "Morgen muss ich arbeiten.",
+    "en": "I have to work tomorrow.",
+    "warum_de": "*tener que* + Infinitiv = müssen; *yo* → *tengo*.",
+    "warum_en": "*tener que* + infinitive = have to; *yo* → *tengo*."
+   },
+   {
+    "satz": "¿Usted ___ reserva?",
+    "loesung": "tiene",
+    "optionen": [
+     "tienes",
+     "tiene",
+     "tienen",
+     "tenéis"
+    ],
+    "de": "Haben Sie eine Reservierung?",
+    "en": "Do you have a reservation?",
+    "warum_de": "*usted* (Sie) hat die Verbform der 3. Person → *tiene*.",
+    "warum_en": "*usted* takes the third-person form → *tiene*."
+   },
+   {
+    "satz": "Los niños ___ sueño.",
+    "loesung": "tienen",
+    "optionen": [
+     "tiene",
+     "tienen"
+    ],
+    "de": "Die Kinder sind müde.",
+    "en": "The children are sleepy.",
+    "warum_de": "*tener sueño* = müde sein; Plural → *tienen*.",
+    "warum_en": "*tener sueño* = be sleepy; plural → *tienen*."
+   },
+   {
+    "satz": "Tú ___ razón.",
+    "loesung": "tienes",
+    "optionen": [
+     "tengo",
+     "tienes",
+     "tiene"
+    ],
+    "de": "Du hast recht.",
+    "en": "You’re right.",
+    "warum_de": "*tener razón* = recht haben; *tú* → *tienes*.",
+    "warum_en": "*tener razón* = be right; *tú* → *tienes*."
+   },
+   {
+    "satz": "Ana y yo ___ que estudiar.",
+    "loesung": "tenemos",
+    "optionen": [
+     "tienen",
+     "tenemos",
+     "tenéis"
+    ],
+    "de": "Ana und ich müssen lernen.",
+    "en": "Ana and I have to study.",
+    "warum_de": "*Ana y yo* = wir → *tenemos*.",
+    "warum_en": "*Ana y yo* = we → *tenemos*."
+   },
+   {
+    "satz": "Mi hermano ___ miedo de los perros.",
+    "loesung": "tiene",
+    "optionen": [
+     "tengo",
+     "tiene",
+     "tienen"
+    ],
+    "de": "Mein Bruder hat Angst vor Hunden.",
+    "en": "My brother is scared of dogs.",
+    "warum_de": "*tener miedo* = Angst haben; er → *tiene*.",
+    "warum_en": "*tener miedo* = be scared; he → *tiene*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum heißt es „tengo“ und nicht „teno“?",
+    "*tener* ist unregelmäßig: In der ich-Form kommt ein -g- dazu (*tengo*), in den Formen für du, er und sie wird das e zu ie (*tienes, tiene, tienen*). *nosotros* und *vosotros* bleiben regelmäßig."
+   ],
+   [
+    "Was ist der Unterschied zwischen „tener que“ und „hay que“?",
+    "*tener que* ist persönlich (*Tengo que irme* – ich muss gehen), *hay que* allgemein (*Hay que reservar* – man muss reservieren)."
+   ],
+   [
+    "Wie sage ich mein Alter auf Spanisch?",
+    "Mit *tener*: *Tengo 25 años.* Nie mit *ser* oder *estar*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why is it “tengo” and not “teno”?",
+    "*tener* is irregular: the I-form adds a -g- (*tengo*), and the e becomes ie in the you, he/she and they forms (*tienes, tiene, tienen*). *nosotros* and *vosotros* stay regular."
+   ],
+   [
+    "What’s the difference between “tener que” and “hay que”?",
+    "*tener que* is personal (*Tengo que irme* – I have to go), *hay que* is general (*Hay que reservar* – you need to book)."
+   ],
+   [
+    "How do I say my age in Spanish?",
+    "With *tener*: *Tengo 25 años.* Never with *ser* or *estar*."
+   ]
+  ]
+ },
+ {
+  "id": "fragewoerter-1",
+  "thema": "fragen",
+  "niveau": "A1",
+  "ab_de": "2027-01-29",
+  "ab_en": "2027-01-29",
+  "slug_de": "spanische-fragewoerter-uebung",
+  "slug_en": "spanish-question-words-exercise",
+  "stichworte_de": [
+   "Fragewörter",
+   "spanischen Fragewörter"
+  ],
+  "stichworte_en": [
+   "question words",
+   "Spanish question words"
+  ],
+  "titel_de": "Spanische Fragewörter: Übung mit 12 Fragen und Lösungen",
+  "titel_en": "Spanish question words: exercise with 12 questions and answers",
+  "kurz_titel_de": "Fragewörter",
+  "kurz_titel_en": "question words",
+  "seitentitel_de": "Spanische Fragewörter Übung mit Lösungen (A1)",
+  "seitentitel_en": "Spanish Question Words Exercise with Answers (A1)",
+  "beschreibung_de": "qué, quién, dónde, cuándo, cómo, cuánto, por qué: alle spanischen Fragewörter mit Akzent und Beispiel – und 12 Übungsfragen zum Auswählen.",
+  "beschreibung_en": "Qué, quién, dónde, cuándo, cómo, cuánto, por qué: all the Spanish question words with accents and examples – plus 12 practice questions.",
+  "kurz_de": "Die spanischen Fragewörter tragen immer einen **Akzent**: *¿qué?* (was), *¿quién?* (wer), *¿dónde?* (wo), *¿adónde?* (wohin), *¿cuándo?* (wann), *¿cómo?* (wie), *¿cuánto?* (wie viel), *¿cuál?* (welcher), *¿por qué?* (warum). Fragen beginnen mit einem umgedrehten **¿**.",
+  "kurz_en": "Spanish question words always carry an **accent**: *¿qué?* (what), *¿quién?* (who), *¿dónde?* (where), *¿adónde?* (where to), *¿cuándo?* (when), *¿cómo?* (how), *¿cuánto?* (how much), *¿cuál?* (which), *¿por qué?* (why). Questions start with an upside-down **¿**.",
+  "bild_titel_de": "Fragewörter",
+  "bild_titel_en": "Question words",
+  "bild_unter_de": "Spanisch – immer mit Akzent",
+  "bild_unter_en": "Spanish – always with an accent",
+  "bild_alt_de": "Infografik: spanische Fragewörter mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish question words with English translation",
+  "tafel_de": [
+   [
+    "was?",
+    "¿qué?"
+   ],
+   [
+    "wer?",
+    "¿quién?"
+   ],
+   [
+    "wo?",
+    "¿dónde?"
+   ],
+   [
+    "wann?",
+    "¿cuándo?"
+   ],
+   [
+    "wie?",
+    "¿cómo?"
+   ],
+   [
+    "wie viel?",
+    "¿cuánto?"
+   ],
+   [
+    "warum?",
+    "¿por qué?"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "what?",
+    "¿qué?"
+   ],
+   [
+    "who?",
+    "¿quién?"
+   ],
+   [
+    "where?",
+    "¿dónde?"
+   ],
+   [
+    "when?",
+    "¿cuándo?"
+   ],
+   [
+    "how?",
+    "¿cómo?"
+   ],
+   [
+    "how much?",
+    "¿cuánto?"
+   ],
+   [
+    "why?",
+    "¿por qué?"
+   ]
+  ],
+  "intro_de": [
+   "Mit den Fragewörtern kannst du jedes Gespräch am Laufen halten – nach dem Weg fragen, nach dem Preis, nach dem Namen. Hier übst du, welches wohin gehört."
+  ],
+  "intro_en": [
+   "Question words keep any conversation going – asking for directions, prices, names. Practise which one goes where."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Fragewort",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*¿qué?*",
+      "was? welche(r)?",
+      "*¿Qué quieres?*"
+     ],
+     [
+      "*¿quién? / ¿quiénes?*",
+      "wer?",
+      "*¿Quién es?*"
+     ],
+     [
+      "*¿dónde?*",
+      "wo?",
+      "*¿Dónde vives?*"
+     ],
+     [
+      "*¿adónde?*",
+      "wohin?",
+      "*¿Adónde vas?*"
+     ],
+     [
+      "*¿de dónde?*",
+      "woher?",
+      "*¿De dónde eres?*"
+     ],
+     [
+      "*¿cuándo?*",
+      "wann?",
+      "*¿Cuándo llegas?*"
+     ],
+     [
+      "*¿cómo?*",
+      "wie?",
+      "*¿Cómo estás?*"
+     ],
+     [
+      "*¿cuánto/a/os/as?*",
+      "wie viel(e)?",
+      "*¿Cuánto cuesta?*"
+     ],
+     [
+      "*¿cuál? / ¿cuáles?*",
+      "welche(r)?",
+      "*¿Cuál prefieres?*"
+     ],
+     [
+      "*¿por qué?*",
+      "warum?",
+      "*¿Por qué no vienes?*"
+     ]
+    ]
+   },
+   "Die Antwort auf *¿por qué?* beginnt mit **porque** – zusammen und ohne Akzent."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Question word",
+     "English",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "*¿qué?*",
+      "what? which?",
+      "*¿Qué quieres?*"
+     ],
+     [
+      "*¿quién? / ¿quiénes?*",
+      "who?",
+      "*¿Quién es?*"
+     ],
+     [
+      "*¿dónde?*",
+      "where?",
+      "*¿Dónde vives?*"
+     ],
+     [
+      "*¿adónde?*",
+      "where to?",
+      "*¿Adónde vas?*"
+     ],
+     [
+      "*¿de dónde?*",
+      "where from?",
+      "*¿De dónde eres?*"
+     ],
+     [
+      "*¿cuándo?*",
+      "when?",
+      "*¿Cuándo llegas?*"
+     ],
+     [
+      "*¿cómo?*",
+      "how?",
+      "*¿Cómo estás?*"
+     ],
+     [
+      "*¿cuánto/a/os/as?*",
+      "how much / many?",
+      "*¿Cuánto cuesta?*"
+     ],
+     [
+      "*¿cuál? / ¿cuáles?*",
+      "which?",
+      "*¿Cuál prefieres?*"
+     ],
+     [
+      "*¿por qué?*",
+      "why?",
+      "*¿Por qué no vienes?*"
+     ]
+    ]
+   },
+   "The answer to *¿por qué?* starts with **porque** – one word, no accent."
+  ],
+  "aufgabe_de": "Wähle das passende Fragewort. Die deutsche Übersetzung hilft. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right question word – the translation helps. Then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "¿___ te llamas?",
+    "loesung": "Cómo",
+    "optionen": [
+     "Qué",
+     "Cómo",
+     "Quién",
+     "Cuál"
+    ],
+    "de": "Wie heißt du?",
+    "en": "What’s your name?",
+    "warum_de": "Nach dem Namen fragt man mit *cómo* – wörtlich „wie nennst du dich?“.",
+    "warum_en": "Spanish asks for names with *cómo* – literally “how do you call yourself?”."
+   },
+   {
+    "satz": "¿De ___ eres?",
+    "loesung": "dónde",
+    "optionen": [
+     "dónde",
+     "cuándo",
+     "qué",
+     "quién"
+    ],
+    "de": "Woher kommst du?",
+    "en": "Where are you from?",
+    "warum_de": "Herkunft: *¿de dónde?* – woher.",
+    "warum_en": "Origin: *¿de dónde?* – where from."
+   },
+   {
+    "satz": "¿___ cuesta este libro?",
+    "loesung": "Cuánto",
+    "optionen": [
+     "Cuánto",
+     "Cómo",
+     "Qué",
+     "Cuál"
+    ],
+    "de": "Wie viel kostet dieses Buch?",
+    "en": "How much is this book?",
+    "warum_de": "Preis → *cuánto*.",
+    "warum_en": "Price → *cuánto*."
+   },
+   {
+    "satz": "¿___ es ese chico?",
+    "loesung": "Quién",
+    "optionen": [
+     "Qué",
+     "Quién",
+     "Cuál",
+     "Dónde"
+    ],
+    "de": "Wer ist dieser Junge?",
+    "en": "Who is that boy?",
+    "warum_de": "Nach einer Person fragt man mit *quién*.",
+    "warum_en": "Ask about a person with *quién*."
+   },
+   {
+    "satz": "¿___ está el baño?",
+    "loesung": "Dónde",
+    "optionen": [
+     "Dónde",
+     "Adónde",
+     "Cuándo",
+     "Cómo"
+    ],
+    "de": "Wo ist die Toilette?",
+    "en": "Where is the toilet?",
+    "warum_de": "Ort ohne Bewegung → *dónde*.",
+    "warum_en": "Location without movement → *dónde*."
+   },
+   {
+    "satz": "¿___ vas este verano?",
+    "loesung": "Adónde",
+    "optionen": [
+     "Dónde",
+     "Adónde"
+    ],
+    "de": "Wohin fährst du diesen Sommer?",
+    "en": "Where are you going this summer?",
+    "warum_de": "Richtung (wohin) → *adónde*.",
+    "warum_en": "Direction (where to) → *adónde*."
+   },
+   {
+    "satz": "¿___ empieza la película?",
+    "loesung": "Cuándo",
+    "optionen": [
+     "Cuándo",
+     "Cuánto",
+     "Cómo"
+    ],
+    "de": "Wann fängt der Film an?",
+    "en": "When does the film start?",
+    "warum_de": "Zeitpunkt → *cuándo*.",
+    "warum_en": "Time → *cuándo*."
+   },
+   {
+    "satz": "¿___ hermanos tienes?",
+    "loesung": "Cuántos",
+    "optionen": [
+     "Cuánto",
+     "Cuántos",
+     "Cuántas"
+    ],
+    "de": "Wie viele Geschwister hast du?",
+    "en": "How many siblings do you have?",
+    "warum_de": "*cuánto* passt sich an: *hermanos* männlich Plural → *cuántos*.",
+    "warum_en": "*cuánto* agrees: *hermanos* is masculine plural → *cuántos*."
+   },
+   {
+    "satz": "¿___ estudias español?",
+    "loesung": "Por qué",
+    "optionen": [
+     "Por qué",
+     "Porque",
+     "Qué"
+    ],
+    "de": "Warum lernst du Spanisch?",
+    "en": "Why are you learning Spanish?",
+    "warum_de": "In der Frage getrennt und mit Akzent: *por qué*.",
+    "warum_en": "In a question: two words with an accent – *por qué*."
+   },
+   {
+    "satz": "¿___ haces el fin de semana?",
+    "loesung": "Qué",
+    "optionen": [
+     "Qué",
+     "Cuál",
+     "Cómo"
+    ],
+    "de": "Was machst du am Wochenende?",
+    "en": "What are you doing at the weekend?",
+    "warum_de": "„Was?“ vor einem Verb → *qué*.",
+    "warum_en": "“What?” before a verb → *qué*."
+   },
+   {
+    "satz": "¿___ es tu número de teléfono?",
+    "loesung": "Cuál",
+    "optionen": [
+     "Qué",
+     "Cuál"
+    ],
+    "de": "Wie ist deine Telefonnummer?",
+    "en": "What’s your phone number?",
+    "warum_de": "Vor *es* fragt man mit *cuál*, wenn es um eine Angabe aus vielen möglichen geht.",
+    "warum_en": "Before *es*, Spanish uses *cuál* when asking for one piece of information out of many."
+   },
+   {
+    "satz": "¿___ estás?",
+    "loesung": "Cómo",
+    "optionen": [
+     "Qué",
+     "Cómo",
+     "Dónde"
+    ],
+    "de": "Wie geht’s dir?",
+    "en": "How are you?",
+    "warum_de": "Befinden → *¿cómo estás?*",
+    "warum_en": "How you feel → *¿cómo estás?*"
+   }
+  ],
+  "faq_de": [
+   [
+    "Warum haben spanische Fragewörter einen Akzent?",
+    "Der Akzent unterscheidet das Fragewort vom normalen Wort: *¿dónde?* (wo?) vs. *donde* (wo, im Nebensatz), *¿qué?* vs. *que* (dass)."
+   ],
+   [
+    "Was ist der Unterschied zwischen „qué“ und „cuál“?",
+    "*qué* vor Nomen (*¿Qué libro?*) und für Definitionen, *cuál* vor *es/son* für eine Auswahl (*¿Cuál es tu dirección?*)."
+   ],
+   [
+    "Muss ich das umgedrehte Fragezeichen schreiben?",
+    "Ja, im korrekten Spanisch immer: *¿…?* In Chats lassen es viele Muttersprachler weg."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Why do Spanish question words have accents?",
+    "The accent distinguishes the question word from the normal word: *¿dónde?* (where?) vs. *donde* (where, in a clause), *¿qué?* vs. *que* (that)."
+   ],
+   [
+    "What’s the difference between “qué” and “cuál”?",
+    "*qué* before nouns (*¿Qué libro?*) and for definitions, *cuál* before *es/son* when choosing from options (*¿Cuál es tu dirección?*)."
+   ],
+   [
+    "Do I have to write the upside-down question mark?",
+    "In correct Spanish, yes: *¿…?* Many native speakers skip it in chats."
+   ]
+  ]
+ }
 ]
