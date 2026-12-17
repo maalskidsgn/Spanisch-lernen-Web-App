@@ -3780,5 +3780,846 @@
     "Spain’s high-speed train (*Alta Velocidad Española*), linking Madrid and Seville in around two and a half hours, for example."
    ]
   ]
+ },
+ {
+  "id": "tiere",
+  "thema": "tiere",
+  "niveau": "A1",
+  "ab_de": "2027-04-07",
+  "ab_en": "2027-04-07",
+  "slug_de": "tiere-auf-spanisch",
+  "slug_en": "animals-in-spanish",
+  "stichworte_de": [
+   "Tiere auf Spanisch"
+  ],
+  "stichworte_en": [
+   "animals in Spanish"
+  ],
+  "titel_de": "Tiere auf Spanisch – Haustiere, Bauernhof und Wildtiere",
+  "titel_en": "Animals in Spanish – pets, farm animals and wildlife",
+  "seitentitel_de": "Tiere auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Animals in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Perro, gato, caballo: die wichtigsten Tiere auf Spanisch mit Artikel und Beispielsätzen – von Haustieren bis zu Tieren, die du in Spanien siehst.",
+  "beschreibung_en": "Perro, gato, caballo: the key animals in Spanish with articles and example sentences – from pets to the animals you’ll see in Spain.",
+  "kurz_de": "Die häufigsten Tiere: *el perro* (Hund), *el gato* (Katze), *el pájaro* (Vogel), *el pez* (Fisch), *el caballo* (Pferd), *la vaca* (Kuh). Viele Tiere haben eine männliche und eine weibliche Form: *el perro / la perra*, *el gato / la gata*. Nach Haustieren fragst du: **¿Tienes mascotas?**",
+  "kurz_en": "The most common animals: *el perro* (dog), *el gato* (cat), *el pájaro* (bird), *el pez* (fish), *el caballo* (horse), *la vaca* (cow). Many animals have a masculine and feminine form: *el perro / la perra*, *el gato / la gata*. Ask about pets with **¿Tienes mascotas?**",
+  "bild_titel_de": "Tiere auf Spanisch",
+  "bild_titel_en": "Animals in Spanish",
+  "bild_unter_de": "Los animales",
+  "bild_unter_en": "Los animales",
+  "bild_alt_de": "Infografik: spanische Tiernamen mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish animal names with English translation",
+  "intro_de": [
+   "Tiere sind ein dankbares Gesprächsthema: Fast jeder hat ein Haustier oder eine Geschichte dazu. Und Kinder lernen Spanisch am liebsten über Tiere."
+  ],
+  "intro_en": [
+   "Animals are an easy conversation topic: almost everyone has a pet or a story about one. And children love learning Spanish through animals."
+  ],
+  "gruppen": [
+   {
+    "de": "Haustiere",
+    "en": "Pets",
+    "woerter": [
+     [
+      "la mascota",
+      "das Haustier",
+      "the pet",
+      "¿Tienes mascotas?",
+      "Hast du Haustiere?",
+      "Do you have any pets?"
+     ],
+     [
+      "el perro / la perra",
+      "der Hund",
+      "the dog",
+      "Mi perro se llama Toby.",
+      "Mein Hund heißt Toby.",
+      "My dog is called Toby."
+     ],
+     [
+      "el gato / la gata",
+      "die Katze",
+      "the cat",
+      "El gato duerme todo el día.",
+      "Die Katze schläft den ganzen Tag.",
+      "The cat sleeps all day."
+     ],
+     [
+      "el pájaro",
+      "der Vogel",
+      "the bird",
+      "Los pájaros cantan por la mañana.",
+      "Die Vögel singen morgens.",
+      "The birds sing in the morning."
+     ],
+     [
+      "el pez",
+      "der Fisch (lebend)",
+      "the fish (alive)",
+      "Tenemos dos peces rojos.",
+      "Wir haben zwei Goldfische.",
+      "We have two goldfish."
+     ],
+     [
+      "el conejo",
+      "das Kaninchen",
+      "the rabbit",
+      "Los niños quieren un conejo.",
+      "Die Kinder wollen ein Kaninchen.",
+      "The kids want a rabbit."
+     ]
+    ]
+   },
+   {
+    "de": "Bauernhof und Natur",
+    "en": "Farm and nature",
+    "woerter": [
+     [
+      "el caballo",
+      "das Pferd",
+      "the horse",
+      "En Andalucía hay caballos preciosos.",
+      "In Andalusien gibt es wunderschöne Pferde.",
+      "Andalusia has beautiful horses."
+     ],
+     [
+      "la vaca",
+      "die Kuh",
+      "the cow",
+      "Las vacas de Asturias dan buena leche.",
+      "Die Kühe Asturiens geben gute Milch.",
+      "Asturian cows give good milk."
+     ],
+     [
+      "el cerdo",
+      "das Schwein",
+      "the pig",
+      "El jamón ibérico viene del cerdo ibérico.",
+      "Der Jamón ibérico stammt vom iberischen Schwein.",
+      "Iberian ham comes from the Iberian pig."
+     ],
+     [
+      "la oveja",
+      "das Schaf",
+      "the sheep",
+      "El queso manchego es de leche de oveja.",
+      "Manchego wird aus Schafsmilch gemacht.",
+      "Manchego is made from sheep’s milk."
+     ],
+     [
+      "la gallina",
+      "das Huhn",
+      "the hen",
+      "Las gallinas ponen huevos.",
+      "Die Hühner legen Eier.",
+      "The hens lay eggs."
+     ],
+     [
+      "el toro",
+      "der Stier",
+      "the bull",
+      "El toro es un símbolo de España.",
+      "Der Stier ist ein Symbol Spaniens.",
+      "The bull is a symbol of Spain."
+     ],
+     [
+      "el burro",
+      "der Esel",
+      "the donkey",
+      "En Mijas hay burros-taxi.",
+      "In Mijas gibt es Esel-Taxis.",
+      "Mijas has donkey taxis."
+     ],
+     [
+      "el pez / el pescado",
+      "Fisch (lebend / als Essen)",
+      "fish (alive / as food)",
+      "El pez nada; el pescado se come.",
+      "Der Fisch schwimmt; Fisch isst man.",
+      "Fish swim; fish is eaten."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Spanisch unterscheidet lebende Fische (*el pez*, Plural *peces*) von Fisch als Lebensmittel (*el pescado*). Im Restaurant bestellst du also *pescado*.",
+   {
+    "kasten": [
+     "Tiergeräusche klingen anders: Ein spanischer Hund macht *guau guau*, eine Katze *miau*, ein Hahn *quiquiriquí*."
+    ]
+   },
+   "Manche Tiere haben nur eine Form, egal ob männlich oder weiblich: *la jirafa*, *el elefante*. Wenn es wichtig ist, sagt man *la jirafa macho* oder *el elefante hembra*."
+  ],
+  "merk_en": [
+   "Spanish separates live fish (*el pez*, plural *peces*) from fish as food (*el pescado*). At a restaurant you order *pescado*.",
+   {
+    "kasten": [
+     "Animal sounds differ: a Spanish dog says *guau guau*, a cat *miau*, a rooster *quiquiriquí*."
+    ]
+   },
+   "Some animals have just one form regardless of sex: *la jirafa*, *el elefante*. If it matters, say *la jirafa macho* or *el elefante hembra*."
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen „pez“ und „pescado“?",
+    "*pez* ist der lebende Fisch, *pescado* der Fisch als Essen. *Me gusta el pescado* – ich esse gern Fisch."
+   ],
+   [
+    "Wie sagt man „Haustier“ auf Spanisch?",
+    "*la mascota*. „Hast du ein Haustier?“ – *¿Tienes mascota?*"
+   ],
+   [
+    "Was ist der Plural von „pez“?",
+    "*peces* – das *z* wird vor *-es* zu *c*, wie bei *lápiz → lápices*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between “pez” and “pescado”?",
+    "*pez* is a live fish, *pescado* is fish as food. *Me gusta el pescado* – I like eating fish."
+   ],
+   [
+    "How do you say “pet” in Spanish?",
+    "*la mascota*. “Do you have a pet?” – *¿Tienes mascota?*"
+   ],
+   [
+    "What’s the plural of “pez”?",
+    "*peces* – the *z* becomes *c* before *-es*, as in *lápiz → lápices*."
+   ]
+  ]
+ },
+ {
+  "id": "obst-gemuese",
+  "thema": "essen",
+  "niveau": "A1",
+  "ab_de": "2027-04-14",
+  "ab_en": "2027-04-14",
+  "slug_de": "obst-und-gemuese-auf-spanisch",
+  "slug_en": "fruit-and-vegetables-in-spanish",
+  "stichworte_de": [
+   "Obst und Gemüse auf Spanisch"
+  ],
+  "stichworte_en": [
+   "fruit in Spanish",
+   "vegetables in Spanish"
+  ],
+  "titel_de": "Obst und Gemüse auf Spanisch – mit Beispielen vom Markt",
+  "titel_en": "Fruit and vegetables in Spanish – with examples from the market",
+  "seitentitel_de": "Obst und Gemüse auf Spanisch: Vokabeln",
+  "seitentitel_en": "Fruit and Vegetables in Spanish: Vocabulary",
+  "beschreibung_de": "Manzana, naranja, tomate: Obst und Gemüse auf Spanisch mit Artikel und Beispielsätzen – und wie du auf dem Markt nach Kilo und Preis fragst.",
+  "beschreibung_en": "Manzana, naranja, tomate: fruit and vegetables in Spanish with articles and example sentences – plus how to ask for kilos and prices at the market.",
+  "kurz_de": "Obst heißt **la fruta**, Gemüse **la verdura**. Häufige Sorten: *la manzana* (Apfel), *la naranja* (Orange), *el plátano* (Banane), *la fresa* (Erdbeere), *el tomate*, *la patata* (Kartoffel), *la cebolla* (Zwiebel), *el pimiento* (Paprika). Auf dem Markt sagst du: **Un kilo de tomates, por favor.**",
+  "kurz_en": "Fruit is **la fruta**, vegetables **la verdura**. Common ones: *la manzana* (apple), *la naranja* (orange), *el plátano* (banana), *la fresa* (strawberry), *el tomate*, *la patata* (potato), *la cebolla* (onion), *el pimiento* (pepper). At the market, say: **Un kilo de tomates, por favor.**",
+  "bild_titel_de": "Obst und Gemüse",
+  "bild_titel_en": "Fruit and vegetables",
+  "bild_unter_de": "Frutas y verduras",
+  "bild_unter_en": "Frutas y verduras",
+  "bild_alt_de": "Infografik: spanische Wörter für Obst und Gemüse mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for fruit and vegetables with English translation",
+  "intro_de": [
+   "Spanische Märkte sind ein Erlebnis: Berge von Orangen aus Valencia, Tomaten, die nach Tomate schmecken, Erdbeeren aus Huelva. Mit diesen Wörtern kaufst du ein wie die Einheimischen."
+  ],
+  "intro_en": [
+   "Spanish markets are an experience: mountains of Valencian oranges, tomatoes that taste of tomato, strawberries from Huelva. These words let you shop like a local."
+  ],
+  "gruppen": [
+   {
+    "de": "Obst",
+    "en": "Fruit",
+    "woerter": [
+     [
+      "la manzana",
+      "der Apfel",
+      "the apple",
+      "Una manzana al día.",
+      "Ein Apfel am Tag.",
+      "An apple a day."
+     ],
+     [
+      "la naranja",
+      "die Orange",
+      "the orange",
+      "Un zumo de naranja natural, por favor.",
+      "Einen frisch gepressten Orangensaft, bitte.",
+      "A fresh orange juice, please."
+     ],
+     [
+      "el plátano",
+      "die Banane",
+      "the banana",
+      "Los plátanos de Canarias son pequeños.",
+      "Die Bananen von den Kanaren sind klein.",
+      "Canary Island bananas are small."
+     ],
+     [
+      "la fresa",
+      "die Erdbeere",
+      "the strawberry",
+      "Las fresas están muy dulces.",
+      "Die Erdbeeren sind sehr süß.",
+      "The strawberries are very sweet."
+     ],
+     [
+      "el limón",
+      "die Zitrone",
+      "the lemon",
+      "Agua con limón, por favor.",
+      "Wasser mit Zitrone, bitte.",
+      "Water with lemon, please."
+     ],
+     [
+      "las uvas",
+      "die Weintrauben",
+      "the grapes",
+      "En Nochevieja comemos doce uvas.",
+      "An Silvester essen wir zwölf Trauben.",
+      "On New Year’s Eve we eat twelve grapes."
+     ],
+     [
+      "el melocotón",
+      "der Pfirsich",
+      "the peach",
+      "Los melocotones son de Aragón.",
+      "Die Pfirsiche sind aus Aragón.",
+      "The peaches are from Aragon."
+     ]
+    ]
+   },
+   {
+    "de": "Gemüse",
+    "en": "Vegetables",
+    "woerter": [
+     [
+      "el tomate",
+      "die Tomate",
+      "the tomato",
+      "Pan con tomate y aceite.",
+      "Brot mit Tomate und Öl.",
+      "Bread with tomato and oil."
+     ],
+     [
+      "la patata",
+      "die Kartoffel",
+      "the potato",
+      "La tortilla lleva patatas y huevos.",
+      "In die Tortilla kommen Kartoffeln und Eier.",
+      "Tortilla is made with potatoes and eggs."
+     ],
+     [
+      "la cebolla",
+      "die Zwiebel",
+      "the onion",
+      "¿Tortilla con o sin cebolla?",
+      "Tortilla mit oder ohne Zwiebeln?",
+      "Tortilla with or without onion?"
+     ],
+     [
+      "el ajo",
+      "der Knoblauch",
+      "the garlic",
+      "Gambas al ajillo – con mucho ajo.",
+      "Garnelen in Knoblauch – mit viel Knoblauch.",
+      "Garlic prawns – with lots of garlic."
+     ],
+     [
+      "el pimiento",
+      "die Paprika",
+      "the pepper",
+      "Pimientos de Padrón: unos pican y otros no.",
+      "Padrón-Paprika: manche sind scharf, manche nicht.",
+      "Padrón peppers: some are hot, some aren’t."
+     ],
+     [
+      "la lechuga",
+      "der Salat (Kopfsalat)",
+      "the lettuce",
+      "Una ensalada de lechuga y tomate.",
+      "Ein Salat aus Kopfsalat und Tomate.",
+      "A lettuce and tomato salad."
+     ],
+     [
+      "la zanahoria",
+      "die Karotte",
+      "the carrot",
+      "Los conejos comen zanahorias.",
+      "Kaninchen fressen Karotten.",
+      "Rabbits eat carrots."
+     ],
+     [
+      "un kilo de …",
+      "ein Kilo …",
+      "a kilo of …",
+      "Medio kilo de fresas, por favor.",
+      "Ein halbes Kilo Erdbeeren, bitte.",
+      "Half a kilo of strawberries, please."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "In Lateinamerika heißen viele Sorten anders: Kartoffel *la papa*, Banane oft *la banana* oder *el banano*, Pfirsich *el durazno*, Erdbeere in Chile und Argentinien *la frutilla*.",
+   {
+    "kasten": [
+     "*Zumo* (Spanien) oder *jugo* (Lateinamerika): beides heißt Saft. *Zumo de naranja natural* ist frisch gepresst – lohnt sich fast immer."
+    ]
+   },
+   "Mengen stehen mit *de* ohne Artikel: *un kilo de manzanas*, *medio kilo de uvas*, *una docena de huevos*."
+  ],
+  "merk_en": [
+   "In Latin America many names differ: potato *la papa*, banana often *la banana* or *el banano*, peach *el durazno*, strawberry in Chile and Argentina *la frutilla*.",
+   {
+    "kasten": [
+     "*Zumo* (Spain) or *jugo* (Latin America): both mean juice. *Zumo de naranja natural* is freshly squeezed – almost always worth it."
+    ]
+   },
+   "Quantities take *de* with no article: *un kilo de manzanas*, *medio kilo de uvas*, *una docena de huevos*."
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen „verdura“ und „vegetal“?",
+    "*verdura* ist Gemüse zum Essen. *vegetal* heißt „pflanzlich“ oder „Pflanze“ im Allgemeinen: *aceite vegetal* – Pflanzenöl."
+   ],
+   [
+    "Wie frage ich auf dem Markt nach dem Preis?",
+    "*¿A cuánto está el kilo?* oder *¿Cuánto cuestan las fresas?*"
+   ],
+   [
+    "Heißt Kartoffel „patata“ oder „papa“?",
+    "In Spanien *patata*, in Lateinamerika und auf den Kanaren *papa*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between “verdura” and “vegetal”?",
+    "*verdura* is vegetables you eat. *vegetal* means “plant-based” or “plant” in general: *aceite vegetal* – vegetable oil."
+   ],
+   [
+    "How do I ask the price at the market?",
+    "*¿A cuánto está el kilo?* or *¿Cuánto cuestan las fresas?*"
+   ],
+   [
+    "Is potato “patata” or “papa”?",
+    "*patata* in Spain, *papa* in Latin America and the Canary Islands."
+   ]
+  ]
+ },
+ {
+  "id": "supermarkt",
+  "thema": "einkaufen",
+  "niveau": "A1",
+  "ab_de": "2027-04-21",
+  "ab_en": "2027-04-21",
+  "slug_de": "einkaufen-auf-spanisch",
+  "slug_en": "shopping-in-spanish",
+  "stichworte_de": [
+   "Einkaufen auf Spanisch",
+   "im Supermarkt"
+  ],
+  "stichworte_en": [
+   "shopping in Spanish",
+   "at the supermarket"
+  ],
+  "titel_de": "Einkaufen auf Spanisch – Supermarkt, Preise und Bezahlen",
+  "titel_en": "Shopping in Spanish – supermarket, prices and paying",
+  "seitentitel_de": "Einkaufen auf Spanisch: Sätze & Vokabeln",
+  "seitentitel_en": "Shopping in Spanish: Phrases and Vocabulary",
+  "beschreibung_de": "¿Cuánto cuesta? Die wichtigsten Wörter und Sätze fürs Einkaufen auf Spanisch – im Supermarkt, an der Kasse und beim Bezahlen mit Karte.",
+  "beschreibung_en": "¿Cuánto cuesta? The key words and phrases for shopping in Spanish – at the supermarket, at the checkout and when paying by card.",
+  "kurz_de": "Nach dem Preis fragst du mit **¿Cuánto cuesta?** (Singular) oder **¿Cuánto cuestan?** (Plural). Im Laden hilft **Busco …** (Ich suche …) und **¿Dónde está …?** An der Kasse (*la caja*) fragt man dich oft **¿Con tarjeta o en efectivo?** – mit Karte oder bar? Eine Tüte heißt **una bolsa**.",
+  "kurz_en": "Ask the price with **¿Cuánto cuesta?** (singular) or **¿Cuánto cuestan?** (plural). In a shop, **Busco …** (I’m looking for …) and **¿Dónde está …?** help. At the checkout (*la caja*) you’ll often hear **¿Con tarjeta o en efectivo?** – card or cash? A bag is **una bolsa**.",
+  "bild_titel_de": "Einkaufen auf Spanisch",
+  "bild_titel_en": "Shopping in Spanish",
+  "bild_unter_de": "¿Cuánto cuesta?",
+  "bild_unter_en": "¿Cuánto cuesta?",
+  "bild_alt_de": "Infografik: spanische Sätze und Wörter fürs Einkaufen",
+  "bild_alt_en": "Infographic: Spanish phrases and words for shopping",
+  "intro_de": [
+   "Supermarkt, Bäckerei, Kiosk: Einkaufen ist die erste Situation, in der du im Urlaub Spanisch sprichst. Mit diesen Sätzen klappt es ohne Zeigen und Raten."
+  ],
+  "intro_en": [
+   "Supermarket, bakery, corner shop: shopping is the first situation where you speak Spanish on holiday. These phrases get you through without pointing and guessing."
+  ],
+  "gruppen": [
+   {
+    "de": "Im Laden",
+    "en": "In the shop",
+    "woerter": [
+     [
+      "¿Cuánto cuesta?",
+      "Wie viel kostet das?",
+      "How much is it?",
+      "¿Cuánto cuesta este queso?",
+      "Wie viel kostet dieser Käse?",
+      "How much is this cheese?"
+     ],
+     [
+      "Busco …",
+      "Ich suche …",
+      "I’m looking for …",
+      "Busco leche sin lactosa.",
+      "Ich suche laktosefreie Milch.",
+      "I’m looking for lactose-free milk."
+     ],
+     [
+      "el supermercado",
+      "der Supermarkt",
+      "the supermarket",
+      "El supermercado cierra a las diez.",
+      "Der Supermarkt schließt um zehn.",
+      "The supermarket closes at ten."
+     ],
+     [
+      "la panadería",
+      "die Bäckerei",
+      "the bakery",
+      "Compro pan en la panadería.",
+      "Ich kaufe Brot in der Bäckerei.",
+      "I buy bread at the bakery."
+     ],
+     [
+      "la oferta",
+      "das Angebot",
+      "the special offer",
+      "Las cervezas están en oferta.",
+      "Das Bier ist im Angebot.",
+      "The beer is on offer."
+     ],
+     [
+      "caro / barato",
+      "teuer / billig",
+      "expensive / cheap",
+      "Aquí todo es más barato.",
+      "Hier ist alles billiger.",
+      "Everything’s cheaper here."
+     ],
+     [
+      "el carro / la cesta",
+      "der Einkaufswagen / -korb",
+      "the trolley / basket",
+      "Cojo una cesta, no un carro.",
+      "Ich nehme einen Korb, keinen Wagen.",
+      "I’ll take a basket, not a trolley."
+     ]
+    ]
+   },
+   {
+    "de": "An der Kasse",
+    "en": "At the checkout",
+    "woerter": [
+     [
+      "la caja",
+      "die Kasse",
+      "the checkout",
+      "¿Hay otra caja abierta?",
+      "Gibt es noch eine offene Kasse?",
+      "Is there another checkout open?"
+     ],
+     [
+      "pagar",
+      "bezahlen",
+      "to pay",
+      "¿Puedo pagar con tarjeta?",
+      "Kann ich mit Karte zahlen?",
+      "Can I pay by card?"
+     ],
+     [
+      "en efectivo",
+      "bar",
+      "in cash",
+      "Pago en efectivo.",
+      "Ich zahle bar.",
+      "I’ll pay cash."
+     ],
+     [
+      "la tarjeta",
+      "die Karte",
+      "the card",
+      "¿Con tarjeta o en efectivo?",
+      "Mit Karte oder bar?",
+      "Card or cash?"
+     ],
+     [
+      "la bolsa",
+      "die Tüte",
+      "the bag",
+      "¿Quiere bolsa? – No, gracias.",
+      "Möchten Sie eine Tüte? – Nein, danke.",
+      "Do you want a bag? – No, thanks."
+     ],
+     [
+      "el tique / el recibo",
+      "der Kassenbon",
+      "the receipt",
+      "¿Me da el tique, por favor?",
+      "Geben Sie mir bitte den Bon?",
+      "Could I have the receipt, please?"
+     ],
+     [
+      "el cambio / la vuelta",
+      "das Wechselgeld",
+      "the change",
+      "Quédese con la vuelta.",
+      "Stimmt so.",
+      "Keep the change."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*¿Cuánto cuesta?* für eine Sache, *¿Cuánto cuestan?* für mehrere: *¿Cuánto cuestan las fresas?* Kurz geht auch: *¿Cuánto es?* – Was macht das?",
+   {
+    "kasten": [
+     "In Spanien kosten Plastiktüten Geld. Wer eine eigene Tasche dabeihat, sagt einfach *No, gracias, tengo bolsa.*"
+    ]
+   },
+   "Viele spanische Supermärkte haben eine eigene Theke für Wurst und Käse (*la charcutería*) – dort nimmst du eine Nummer (*Coge número*)."
+  ],
+  "merk_en": [
+   "*¿Cuánto cuesta?* for one item, *¿Cuánto cuestan?* for several: *¿Cuánto cuestan las fresas?* Short and handy: *¿Cuánto es?* – How much is that?",
+   {
+    "kasten": [
+     "Plastic bags cost money in Spain. If you have your own, just say *No, gracias, tengo bolsa.*"
+    ]
+   },
+   "Many Spanish supermarkets have a deli counter (*la charcutería*) where you take a number (*Coge número*)."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich auf Spanisch nach dem Preis?",
+    "*¿Cuánto cuesta?* (eine Sache), *¿Cuánto cuestan?* (mehrere) oder an der Kasse *¿Cuánto es?*"
+   ],
+   [
+    "Wie sage ich „Ich zahle mit Karte“?",
+    "*Pago con tarjeta.* Bar: *Pago en efectivo.*"
+   ],
+   [
+    "Wann haben Supermärkte in Spanien offen?",
+    "Große Supermärkte meist durchgehend bis 21 oder 22 Uhr, sonntags oft geschlossen. Kleine Läden machen häufig Mittagspause."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask the price in Spanish?",
+    "*¿Cuánto cuesta?* (one item), *¿Cuánto cuestan?* (several) or at the till *¿Cuánto es?*"
+   ],
+   [
+    "How do I say “I’ll pay by card”?",
+    "*Pago con tarjeta.* Cash: *Pago en efectivo.*"
+   ],
+   [
+    "When are supermarkets open in Spain?",
+    "Large supermarkets usually open all day until 9 or 10 pm and are often closed on Sundays. Smaller shops frequently close for lunch."
+   ]
+  ]
+ },
+ {
+  "id": "arzt",
+  "thema": "gesundheit",
+  "niveau": "A2",
+  "ab_de": "2027-04-28",
+  "ab_en": "2027-04-28",
+  "slug_de": "beim-arzt-auf-spanisch",
+  "slug_en": "at-the-doctor-in-spanish",
+  "stichworte_de": [
+   "beim Arzt auf Spanisch",
+   "Apotheke"
+  ],
+  "stichworte_en": [
+   "at the doctor in Spanish",
+   "pharmacy"
+  ],
+  "titel_de": "Beim Arzt auf Spanisch – Symptome, Apotheke, Notfall",
+  "titel_en": "At the doctor in Spanish – symptoms, pharmacy, emergencies",
+  "seitentitel_de": "Beim Arzt auf Spanisch: Sätze & Vokabeln",
+  "seitentitel_en": "At the Doctor in Spanish: Phrases and Vocabulary",
+  "beschreibung_de": "Me duele la cabeza, tengo fiebre: die wichtigsten spanischen Sätze für Arzt, Apotheke und Notfall – mit Beispielsätzen und der Notrufnummer.",
+  "beschreibung_en": "Me duele la cabeza, tengo fiebre: the key Spanish phrases for the doctor, pharmacy and emergencies – with example sentences and the emergency number.",
+  "kurz_de": "Schmerzen beschreibst du mit **Me duele …** (Mir tut … weh): *Me duele la cabeza.* Bei mehreren: **Me duelen los pies.** Weitere Symptome mit **tener**: *Tengo fiebre* (Fieber), *Tengo tos* (Husten). In der Apotheke (*la farmacia*) sagst du: **Necesito algo para …** (Ich brauche etwas gegen …). Notruf in Spanien: **112**.",
+  "kurz_en": "Describe pain with **Me duele …** (My … hurts): *Me duele la cabeza.* For plurals: **Me duelen los pies.** Other symptoms use **tener**: *Tengo fiebre* (fever), *Tengo tos* (cough). At the pharmacy (*la farmacia*) say **Necesito algo para …** (I need something for …). Emergency number in Spain: **112**.",
+  "bild_titel_de": "Beim Arzt auf Spanisch",
+  "bild_titel_en": "At the doctor in Spanish",
+  "bild_unter_de": "¿Qué le pasa?",
+  "bild_unter_en": "¿Qué le pasa?",
+  "bild_alt_de": "Infografik: spanische Sätze für Arzt und Apotheke",
+  "bild_alt_en": "Infographic: Spanish phrases for the doctor and pharmacy",
+  "intro_de": [
+   "Niemand will im Urlaub zum Arzt. Aber wenn es passiert, hilft nichts so sehr wie ein paar sichere Sätze. In Spanien ist die Apotheke oft die erste Anlaufstelle – und die Apotheker beraten ausführlich."
+  ],
+  "intro_en": [
+   "Nobody wants to see a doctor on holiday. But if it happens, nothing helps like a few confident phrases. In Spain the pharmacy is often the first stop – and pharmacists give detailed advice."
+  ],
+  "gruppen": [
+   {
+    "de": "Symptome",
+    "en": "Symptoms",
+    "woerter": [
+     [
+      "Me duele …",
+      "Mir tut … weh",
+      "My … hurts",
+      "Me duele la garganta.",
+      "Ich habe Halsschmerzen.",
+      "I have a sore throat."
+     ],
+     [
+      "Me duelen …",
+      "Mir tun … weh",
+      "My … hurt",
+      "Me duelen los oídos.",
+      "Ich habe Ohrenschmerzen.",
+      "My ears hurt."
+     ],
+     [
+      "tener fiebre",
+      "Fieber haben",
+      "to have a fever",
+      "El niño tiene fiebre.",
+      "Das Kind hat Fieber.",
+      "The child has a fever."
+     ],
+     [
+      "tener tos",
+      "Husten haben",
+      "to have a cough",
+      "Tengo tos desde hace tres días.",
+      "Ich habe seit drei Tagen Husten.",
+      "I’ve had a cough for three days."
+     ],
+     [
+      "estar resfriado / resfriada",
+      "erkältet sein",
+      "to have a cold",
+      "Estoy resfriada.",
+      "Ich bin erkältet.",
+      "I have a cold."
+     ],
+     [
+      "estar mareado / mareada",
+      "schwindlig sein",
+      "to feel dizzy",
+      "Estoy un poco mareado.",
+      "Mir ist etwas schwindlig.",
+      "I feel a bit dizzy."
+     ],
+     [
+      "ser alérgico / alérgica a",
+      "allergisch sein gegen",
+      "to be allergic to",
+      "Soy alérgico a la penicilina.",
+      "Ich bin allergisch gegen Penicillin.",
+      "I’m allergic to penicillin."
+     ]
+    ]
+   },
+   {
+    "de": "Arzt und Apotheke",
+    "en": "Doctor and pharmacy",
+    "woerter": [
+     [
+      "el médico / la médica",
+      "der Arzt / die Ärztin",
+      "the doctor",
+      "Necesito ver a un médico.",
+      "Ich muss zum Arzt.",
+      "I need to see a doctor."
+     ],
+     [
+      "la cita",
+      "der Termin",
+      "the appointment",
+      "Quiero pedir cita.",
+      "Ich möchte einen Termin vereinbaren.",
+      "I’d like to make an appointment."
+     ],
+     [
+      "las urgencias",
+      "die Notaufnahme",
+      "A&E, emergency room",
+      "¿Dónde están las urgencias?",
+      "Wo ist die Notaufnahme?",
+      "Where’s A&E?"
+     ],
+     [
+      "la farmacia",
+      "die Apotheke",
+      "the pharmacy",
+      "¿Hay una farmacia de guardia?",
+      "Gibt es eine Notapotheke?",
+      "Is there an on-duty pharmacy?"
+     ],
+     [
+      "la receta",
+      "das Rezept",
+      "the prescription",
+      "¿Necesito receta?",
+      "Brauche ich ein Rezept?",
+      "Do I need a prescription?"
+     ],
+     [
+      "el medicamento",
+      "das Medikament",
+      "the medicine",
+      "Tome este medicamento tres veces al día.",
+      "Nehmen Sie dieses Medikament dreimal täglich.",
+      "Take this medicine three times a day."
+     ],
+     [
+      "Necesito algo para …",
+      "Ich brauche etwas gegen …",
+      "I need something for …",
+      "Necesito algo para el dolor de cabeza.",
+      "Ich brauche etwas gegen Kopfschmerzen.",
+      "I need something for a headache."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*doler* funktioniert wie *gustar*: Der Körperteil ist das Subjekt. Darum *me duele* (eins) und *me duelen* (mehrere) – und kein *mi*: *Me duele la cabeza*, nicht *mi cabeza*.",
+   {
+    "kasten": [
+     "Notruf in ganz Spanien und der EU: **112**. Die Nummer ist kostenlos und auch ohne SIM-Karte erreichbar."
+    ]
+   },
+   "Die Notapotheke heißt *farmacia de guardia*. Welche gerade Dienst hat, steht an jeder Apothekentür."
+  ],
+  "merk_en": [
+   "*doler* works like *gustar*: the body part is the subject. So *me duele* (one) and *me duelen* (several) – and no *mi*: *Me duele la cabeza*, not *mi cabeza*.",
+   {
+    "kasten": [
+     "Emergency number throughout Spain and the EU: **112**. It’s free and works even without a SIM card."
+    ]
+   },
+   "The on-duty pharmacy is *farmacia de guardia*. Which one is open is posted on every pharmacy door."
+  ],
+  "faq_de": [
+   [
+    "Wie sage ich auf Spanisch „Ich habe Kopfschmerzen“?",
+    "*Me duele la cabeza* oder *Tengo dolor de cabeza.*"
+   ],
+   [
+    "Was ist die Notrufnummer in Spanien?",
+    "*112* – für Polizei, Feuerwehr und Rettungsdienst, kostenlos und rund um die Uhr."
+   ],
+   [
+    "Brauche ich in Spanien für Medikamente ein Rezept?",
+    "Für viele einfache Mittel nicht, für Antibiotika und andere verschreibungspflichtige Medikamente schon. Frag in der Apotheke: *¿Necesito receta?*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I say “I have a headache” in Spanish?",
+    "*Me duele la cabeza* or *Tengo dolor de cabeza.*"
+   ],
+   [
+    "What’s the emergency number in Spain?",
+    "*112* – for police, fire and ambulance, free and around the clock."
+   ],
+   [
+    "Do I need a prescription for medicine in Spain?",
+    "Not for many simple remedies, but yes for antibiotics and other prescription drugs. Ask at the pharmacy: *¿Necesito receta?*"
+   ]
+  ]
  }
 ]

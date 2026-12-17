@@ -733,10 +733,196 @@ RATGEBER_2027 = [
             ("Welche Vergangenheit lerne ich zuerst?", "In Spanien oft das pretérito perfecto, dann indefinido und imperfecto. Für Lateinamerika zuerst das indefinido."),
         ],
     },
-    plan("2027-04-05", "spanisch-15-minuten-am-tag", "motivation", "Dranbleiben", "15 Minuten am Tag", "Spanisch mit 15 Minuten am Tag – was realistisch ist", ["15 Minuten", "wenig Zeit"]),
-    plan("2027-04-12", "spanisch-selbst-lernen", "start", "Einstieg", "Spanisch selbst lernen", "Spanisch selbst lernen – ohne Kurs, mit Plan", ["selbst lernen", "ohne Kurs", "Selbststudium"]),
-    plan("2027-04-19", "spanisch-lernen-mit-podcasts", "hoeren", "Hören & Verstehen", "Spanisch mit Podcasts", "Spanisch lernen mit Podcasts – für jedes Niveau", ["Podcasts"]),
-    plan("2027-04-26", "spanisch-konversation-ueben", "sprechen", "Sprechen", "Konversation üben", "Spanisch Konversation üben – auch ohne Tandempartner", ["Konversation", "Tandem"]),
+    {
+        **plan("2027-04-05", "spanisch-15-minuten-am-tag", "motivation", "Dranbleiben", "15 Minuten am Tag", "Spanisch mit 15 Minuten am Tag – was realistisch ist", ["15 Minuten", "wenig Zeit"]),
+        "lesezeit": 6,
+        "seitentitel": "Spanisch mit 15 Minuten am Tag: Was realistisch ist",
+        "beschreibung": "Reichen 15 Minuten täglich, um Spanisch zu lernen? Was du damit in drei, sechs und zwölf Monaten schaffen kannst – und wie eine optimale Viertelstunde aussieht.",
+        "anreisser": "Die meisten Menschen haben keine Stunde am Tag für Spanisch. Aber fast jeder hat 15 Minuten. Die gute Nachricht: Eine gut genutzte Viertelstunde täglich bringt mehr als zwei Stunden am Wochenende.",
+        "abschnitte": [
+            {"h2": "Warum kurz und täglich besser ist", "inhalt": [
+                "Das Gedächtnis lernt durch Wiederholung über die Zeit, nicht durch Masse auf einmal. Wer jeden Tag kurz übt, holt Wörter immer wieder hervor – genau das verankert sie. Wer einmal pro Woche lange lernt, vergisst zwischendurch das meiste.",
+                {"kasten": ["15 Minuten an 25 Tagen im Monat sind gut sechs Stunden – verteilt auf 25 Wiederholungsgelegenheiten. Das schlägt einen sechsstündigen Kurs-Samstag deutlich."], "titel": "Die Rechnung"},
+            ]},
+            {"h2": "Was in 15 Minuten realistisch ist", "inhalt": [
+                {"kopf": ["Nach", "du kannst …"], "tabelle": [
+                    ["1 Monat", "dich vorstellen, bis 100 zählen, einen Kaffee bestellen"],
+                    ["3 Monate", "über dich, Familie und Arbeit in einfachen Sätzen sprechen"],
+                    ["6 Monate", "kurze Alltagsgespräche führen, über Vergangenes erzählen"],
+                    ["12 Monate", "dich über viele Themen unterhalten, Lernvideos verstehen"],
+                ]},
+            ]},
+            {"h2": "Die perfekte Viertelstunde", "inhalt": [
+                {"nummern": [
+                    "**3 Minuten Wiederholung** – fällige Vokabeln aus dem Trainer.",
+                    "**7 Minuten Neues** – eine kurze Lektion mit Ton.",
+                    "**3 Minuten laut sprechen** – die neuen Sätze nachsagen oder kurz mit einer KI üben.",
+                    "**2 Minuten Hören** – ein kurzer Dialog, ein Lied, ein Clip.",
+                ]},
+                "Was du in den ersten Wochen lernen solltest, steht im [spanischen Grundwortschatz](/blog/spanischer-grundwortschatz/). Für Abwechslung sorgen kurze Übungen, etwa zur [Verlaufsform mit estar + Gerundium](/uebungen/estar-gerundio-uebung/).",
+            ]},
+            {"h2": "So findest du die 15 Minuten", "inhalt": [
+                {"liste": [
+                    "**An eine Gewohnheit koppeln**: nach dem ersten Kaffee, in der Bahn, vor dem Abendessen.",
+                    "**Handy statt Buch**: In der Bahn oder Warteschlange ist die App schneller zur Hand.",
+                    "**Die Zwei-Tage-Regel**: Ein Tag Pause ist okay, zwei hintereinander nicht.",
+                ]},
+            ]},
+            {"h2": "15 Minuten mit Habloo", "inhalt": [
+                "Habloo ist genau dafür gebaut: kurze Lektionen, ein Vokabeltrainer, der dir nur die Wörter zeigt, die gerade fällig sind, Hörszenen für die Ohren und **Habla** für die letzten Minuten Sprechen. Die ersten beiden Module und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
+            ]},
+        ],
+        "faq": [
+            ("Reichen 15 Minuten am Tag, um Spanisch zu lernen?", "Für stetigen Fortschritt ja. Nach etwa drei Monaten sind einfache Gespräche möglich, nach einem Jahr Gespräche über viele Alltagsthemen."),
+            ("Was ist besser: täglich 15 Minuten oder einmal pro Woche zwei Stunden?", "Täglich 15 Minuten. Das Gedächtnis braucht regelmäßige Wiederholung über die Zeit."),
+            ("Was mache ich an Tagen ohne Zeit?", "Zwei Minuten Vokabelwiederholung reichen, um dranzubleiben. Hauptsache, die Kette reißt nicht."),
+        ],
+    },
+    {
+        **plan("2027-04-12", "spanisch-selbst-lernen", "start", "Einstieg", "Spanisch selbst lernen", "Spanisch selbst lernen – ohne Kurs, mit Plan", ["selbst lernen", "ohne Kurs", "Selbststudium"]),
+        "lesezeit": 8,
+        "seitentitel": "Spanisch selbst lernen: Der Plan ohne Kurs",
+        "beschreibung": "Spanisch selbst lernen, ohne Sprachkurs: was du brauchst, wie du deine Woche planst, wie du ohne Lehrer sprechen übst – und die häufigsten Fehler beim Selbststudium.",
+        "anreisser": "Kein fester Kurstermin, kein Lehrer, kein Klassenzimmer: Spanisch im Selbststudium ist flexibel und günstig. Es funktioniert aber nur mit einem Plan, der vier Dinge abdeckt – Wörter, Grammatik, Hören und Sprechen.",
+        "abschnitte": [
+            {"h2": "Geht das überhaupt – Spanisch ohne Kurs?", "inhalt": [
+                "Ja. Spanisch ist für Deutschsprachige gut zugänglich: klare Aussprache, regelmäßige Schreibung, viele bekannte Wörter. Was ein Kurs bietet – Struktur, Rückmeldung, Gesprächspartner – kannst du dir heute selbst zusammenstellen.",
+                {"kasten": ["Das größte Risiko beim Selbstlernen ist nicht fehlendes Talent, sondern fehlende Struktur. Wer jeden Tag neu überlegt, *was* er lernt, hört nach drei Wochen auf."], "titel": "Gut zu wissen"},
+            ]},
+            {"h2": "Die vier Bausteine", "inhalt": [
+                {"kopf": ["Baustein", "womit", "wie oft"], "tabelle": [
+                    ["Wortschatz", "Vokabeltrainer mit Wiederholung in Abständen", "täglich"],
+                    ["Grammatik", "ein Kurs mit fester Reihenfolge, kurze Übungen", "3–4× pro Woche"],
+                    ["Hören", "Dialoge, Videos, Podcasts, Musik", "täglich ein paar Minuten"],
+                    ["Sprechen", "laut nachsprechen, KI-Gespräche, Tandem", "mindestens 3× pro Woche"],
+                ]},
+            ]},
+            {"h2": "Eine Woche im Selbststudium", "inhalt": [
+                {"liste": [
+                    "**Montag bis Freitag**: 15–20 Minuten – Vokabeln wiederholen, eine Lektion, laut sprechen.",
+                    "**Zwei Abende**: zusätzlich 10 Minuten Hören, etwa eine Serienszene oder ein Lied.",
+                    "**Samstag**: eine Grammatik-Übung, z. B. zu [ser oder estar](/uebungen/ser-oder-estar-uebung/) oder [por oder para](/uebungen/por-oder-para-uebung/).",
+                    "**Sonntag**: frei – oder ein kurzes Gespräch über deine Woche, laut oder mit einer KI.",
+                ]},
+            ]},
+            {"h2": "Sprechen ohne Lehrer", "inhalt": [
+                "Der schwierigste Teil im Selbststudium ist das Sprechen. Drei Wege, die funktionieren:",
+                {"nummern": [
+                    "**Selbstgespräche**: Beschreibe laut, was du gerade tust – *Estoy cocinando, ahora corto la cebolla …*",
+                    "**KI-Gesprächspartner**: rund um die Uhr verfügbar, geduldig, ohne Publikum.",
+                    "**Tandem**: Ein Muttersprachler hilft dir, du hilfst bei Deutsch.",
+                ]},
+                "Mehr dazu in [Spanisch sprechen üben mit KI](/blog/spanisch-sprechen-ueben-ki/).",
+            ]},
+            {"h2": "Die häufigsten Fehler", "inhalt": [
+                {"liste": [
+                    "**Nur lesen, nie hören** – dann verstehst du Texte, aber keine Menschen.",
+                    "**Jede Woche eine neue Methode** – Bleib drei Monate bei einem Weg.",
+                    "**Perfektion vor dem Sprechen** – Sprich ab Woche eins, mit Fehlern.",
+                    "**Kein Ziel** – „Spanisch können“ ist zu vage. Besser: „Im Juni im Urlaub alles selbst bestellen.“",
+                ]},
+            ]},
+            {"h2": "Selbst lernen mit Habloo", "inhalt": [
+                "Habloo nimmt dir die Planung ab: 150 Lektionen in sieben Modulen in fester Reihenfolge, ein Vokabeltrainer mit Wiederholung in Abständen, eine Mediathek mit echten Videos und antippbaren Untertiteln und **Habla** als KI-Gesprächspartner. Die ersten beiden Module, die Mediathek und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
+            ]},
+        ],
+        "faq": [
+            ("Kann man Spanisch ohne Kurs lernen?", "Ja – mit einem strukturierten Plan aus Wortschatz, Grammatik, Hören und Sprechen und täglicher Routine."),
+            ("Wie lange dauert es, Spanisch selbst zu lernen?", "Mit 20–30 Minuten am Tag ist A2 (einfache Alltagsgespräche) nach etwa sechs bis neun Monaten realistisch."),
+            ("Wie übe ich Sprechen ohne Lehrer?", "Mit Selbstgesprächen, einem KI-Gesprächspartner oder einem Tandem. Wichtig ist, dass du laut sprichst – nicht nur im Kopf."),
+        ],
+    },
+    {
+        **plan("2027-04-19", "spanisch-lernen-mit-podcasts", "hoeren", "Hören & Verstehen", "Spanisch mit Podcasts", "Spanisch lernen mit Podcasts – für jedes Niveau", ["Podcasts"]),
+        "lesezeit": 7,
+        "seitentitel": "Spanisch lernen mit Podcasts: Tipps für jedes Niveau",
+        "beschreibung": "Mit Podcasts Spanisch lernen: welche Arten von Podcasts für Anfänger, Mittelstufe und Fortgeschrittene passen, wie du aktiv statt nebenbei hörst – und wie viel es wirklich bringt.",
+        "anreisser": "Beim Pendeln, beim Spülen, beim Joggen: Podcasts machen tote Zeit zu Hörtraining. Damit daraus echter Fortschritt wird, kommt es auf zwei Dinge an – das richtige Niveau und die richtige Art zu hören.",
+        "abschnitte": [
+            {"h2": "Warum Podcasts so gut funktionieren", "inhalt": [
+                "Podcasts liefern viel gesprochenes Spanisch, ohne dass du auf einen Bildschirm schauen musst. Du hörst echte Stimmen, verschiedene Akzente und Themen, die dich interessieren. Und weil du sie überall hören kannst, kommen schnell viele Stunden zusammen.",
+                {"kasten": ["Verstehst du weniger als die Hälfte, ist der Podcast zu schwer. Ideal sind 70–80 %: genug, um zu folgen, und genug Neues, um zu lernen."], "titel": "Die 70-Prozent-Regel"},
+            ]},
+            {"h2": "Was für welches Niveau passt", "inhalt": [
+                {"kopf": ["Niveau", "Art von Podcast", "Woran du ihn erkennst"], "tabelle": [
+                    ["Anfänger (A1–A2)", "Lernpodcasts mit langsamem Spanisch und Erklärungen", "kurze Folgen, Transkript, teils Deutsch oder Englisch"],
+                    ["Mittelstufe (B1)", "Podcasts in „einfachem Spanisch“ für Lernende", "ganz auf Spanisch, langsam und deutlich"],
+                    ["Obere Mittelstufe (B2)", "Geschichten-, Wissens- und Interviewpodcasts", "natürliches Tempo, klare Sprecher"],
+                    ["Fortgeschritten (C1)", "Talk-, Comedy- und Nachrichtenpodcasts", "schnell, Umgangssprache, mehrere Stimmen"],
+                ]},
+                "Suche in deiner Podcast-App nach Begriffen wie *español fácil*, *spanish slow* oder *learn spanish* – und achte darauf, ob es ein Transkript gibt.",
+            ]},
+            {"h2": "Aktiv hören statt nebenbei", "inhalt": [
+                {"nummern": [
+                    "**Erst ohne Text hören.** Worum geht es? Welche Wörter erkennst du?",
+                    "**Dann mit Transkript.** Lies mit und markiere fünf neue Ausdrücke.",
+                    "**Ein drittes Mal ohne Text.** Jetzt verstehst du deutlich mehr.",
+                    "**Shadowing**: Einen Abschnitt halblaut mitsprechen – trainiert Aussprache und Tempo.",
+                ]},
+                "Nebenbei hören ist nicht wertlos: Es gewöhnt dein Ohr an Rhythmus und Melodie. Aber Fortschritt beim Verstehen kommt vor allem aus aktivem Hören. Mehr Methoden stehen in [Spanisch Hörverstehen verbessern](/blog/spanisch-hoerverstehen-verbessern/).",
+            ]},
+            {"h2": "Podcasts und Wortschatz verbinden", "inhalt": [
+                "Lernpodcasts drehen sich oft um Alltagsthemen: Einkaufen, Reisen, Arbeit, Gesundheit. Wenn du die passenden Wörter vorher kennst – etwa aus [Verkehrsmittel auf Spanisch](/vokabeln/verkehrsmittel-auf-spanisch/) –, verstehst du die Folge sofort besser.",
+            ]},
+            {"h2": "Hörtraining mit Habloo", "inhalt": [
+                "Habloo bereitet dich auf Podcasts vor: jede Lektion mit Ton, **Hörszenen** mit verschiedenen Stimmen und eine **Mediathek mit echten Videos und antippbaren Untertiteln** – Wort antippen, Übersetzung sehen, in den Vokabeltrainer übernehmen. Die Mediathek ist ohne Zeitlimit kostenlos.",
+            ]},
+        ],
+        "faq": [
+            ("Kann man mit Podcasts Spanisch lernen?", "Als Hörtraining sehr gut. Wortschatz und Grammatik solltest du zusätzlich strukturiert lernen."),
+            ("Welche Podcasts sind gut für Anfänger?", "Lernpodcasts mit langsamem Spanisch, kurzen Folgen und Transkript. Suche nach *español fácil* oder *spanish slow*."),
+            ("Bringt Nebenbeihören etwas?", "Ein wenig – für Rhythmus und Melodie. Echte Fortschritte beim Verstehen kommen vom aktiven Hören mit Transkript und Wiederholung."),
+        ],
+    },
+    {
+        **plan("2027-04-26", "spanisch-konversation-ueben", "sprechen", "Sprechen", "Konversation üben", "Spanisch Konversation üben – auch ohne Tandempartner", ["Konversation", "Tandem"]),
+        "lesezeit": 7,
+        "seitentitel": "Spanisch Konversation üben: 6 Wege, auch allein",
+        "beschreibung": "Spanisch sprechen üben, auch ohne Tandempartner: sechs Methoden vom Selbstgespräch bis zum KI-Gespräch, Sätze, die jedes Gespräch retten, und wie du die Angst vor Fehlern verlierst.",
+        "anreisser": "Viele verstehen nach einem Jahr Spanisch schon eine Menge – und bekommen trotzdem kaum einen Satz heraus. Sprechen ist eine eigene Fertigkeit. Und die trainiert man nur, indem man spricht.",
+        "abschnitte": [
+            {"h2": "Warum Verstehen und Sprechen auseinanderfallen", "inhalt": [
+                "Beim Hören erkennst du Wörter wieder. Beim Sprechen musst du sie selbst finden, in die richtige Form bringen und in Echtzeit aussprechen. Das sind zwei verschiedene Wege im Kopf – und der zweite wird nur durch Benutzen breiter.",
+                {"kasten": ["Ein Satz, den du schon zehnmal laut gesagt hast, kommt im echten Gespräch wie von selbst. Ein Satz, den du nur gelesen hast, nicht."], "titel": "Die Grundregel"},
+            ]},
+            {"h2": "Sechs Wege, Sprechen zu üben", "inhalt": [
+                {"nummern": [
+                    "**Laut nachsprechen**: jeden Lektionssatz, jeden Dialog. Die einfachste und unterschätzteste Übung.",
+                    "**Selbstgespräche**: Kommentiere deinen Alltag – *Ahora voy a preparar un café …* Dafür ist [ir a + Infinitiv](/uebungen/ir-a-infinitiv-uebung/) perfekt.",
+                    "**Sprachnachrichten an dich selbst**: Eine Minute über deinen Tag, später anhören. Du hörst deine Fortschritte.",
+                    "**KI-Gespräche**: rund um die Uhr, ohne Publikum, mit Korrekturen.",
+                    "**Tandem**: Ein Muttersprachler übt Deutsch mit dir, du Spanisch mit ihm – online oder vor Ort.",
+                    "**Kurze echte Gespräche**: im Urlaub, im spanischen Restaurant in deiner Stadt, mit Nachbarn.",
+                ]},
+            ]},
+            {"h2": "Sätze, die jedes Gespräch retten", "inhalt": [
+                {"kopf": ["Spanisch", "Deutsch"], "tabelle": [
+                    ["*¿Puedes repetir, por favor?*", "Kannst du das bitte wiederholen?"],
+                    ["*Más despacio, por favor.*", "Langsamer, bitte."],
+                    ["*¿Cómo se dice … en español?*", "Wie sagt man … auf Spanisch?"],
+                    ["*No sé cómo se dice.*", "Ich weiß nicht, wie man das sagt."],
+                    ["*Es decir …*", "Das heißt …"],
+                    ["*Bueno, pues …*", "Also, na ja … (Zeit gewinnen)"],
+                ]},
+            ]},
+            {"h2": "Die Angst vor Fehlern verlieren", "inhalt": [
+                {"liste": [
+                    "**Fehler sind Information**, kein Versagen. Jeder korrigierte Fehler ist ein gelernter Satz.",
+                    "**Spanischsprachige sind nachsichtig** – sie freuen sich, dass du es versuchst.",
+                    "**Klein anfangen**: Ein KI-Gespräch ohne Publikum ist ein sicherer erster Schritt.",
+                ]},
+                "Mehr zu Gesprächen mit KI in [Spanisch sprechen üben mit KI](/blog/spanisch-sprechen-ueben-ki/).",
+            ]},
+            {"h2": "Sprechen mit Habla", "inhalt": [
+                "In Habloo übst du mit **Habla**, dem KI-Gesprächspartner: frei über Alltagsthemen, im eigenen Tempo und ohne Publikum. 10 Minuten im Monat sind kostenlos, dazu laut nachsprechbare Sätze in jeder Lektion.",
+            ]},
+        ],
+        "faq": [
+            ("Wie kann ich Spanisch sprechen üben, wenn ich niemanden kenne?", "Mit lautem Nachsprechen, Selbstgesprächen, Sprachnachrichten an dich selbst und einem KI-Gesprächspartner. Später kommt ein Online-Tandem dazu."),
+            ("Ab wann sollte ich anfangen zu sprechen?", "Ab der ersten Woche. Schon *Hola, me llamo …* laut zu sagen trainiert Aussprache und Selbstvertrauen."),
+            ("Was mache ich, wenn mir ein Wort fehlt?", "Umschreiben oder fragen: *¿Cómo se dice … en español?* Das ist völlig normal und hält das Gespräch am Laufen."),
+        ],
+    },
     plan("2027-05-03", "spanisch-spanien-lateinamerika", "reise", "Reise & Alltag", "Spanien vs. Lateinamerika", "Spanisch in Spanien und Lateinamerika – die Unterschiede", ["Lateinamerika", "Mexiko", "Argentinien"]),
     plan("2027-05-10", "subjuntivo-einfach-erklaert", "grammatik", "Grammatik", "Subjuntivo", "Der Subjuntivo einfach erklärt – wann und wie", ["Subjuntivo"]),
     plan("2027-05-17", "spanisch-niveaus-a1-bis-c2", "start", "Einstieg", "Niveaus A1 bis C2", "Spanisch-Niveaus A1 bis C2 – was du auf welcher Stufe kannst", ["Sprachniveau", "Niveaustufen", "Referenzrahmen"]),

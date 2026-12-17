@@ -5053,5 +5053,1764 @@
     "Put *no* before *ir*: *No voy a trabajar mañana.* – I’m not going to work tomorrow."
    ]
   ]
+ },
+ {
+  "id": "gerundio-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-04-02",
+  "ab_en": "2027-04-02",
+  "slug_de": "estar-gerundio-uebung",
+  "slug_en": "estar-gerund-exercise",
+  "stichworte_de": [
+   "estar + Gerundium",
+   "Verlaufsform"
+  ],
+  "stichworte_en": [
+   "estar + gerund",
+   "present progressive"
+  ],
+  "titel_de": "estar + Gerundium (Verlaufsform) – Übung mit Lösungen",
+  "titel_en": "Spanish present progressive (estar + gerund) – exercise with answers",
+  "kurz_titel_de": "estar + Gerundium",
+  "kurz_titel_en": "estar + gerund",
+  "seitentitel_de": "estar + Gerundium Übung mit Lösungen (A1)",
+  "seitentitel_en": "Estar + Gerund Exercise with Answers (A1)",
+  "beschreibung_de": "Estoy comiendo, está lloviendo: wie du die spanische Verlaufsform bildest und wann du sie benutzt – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Estoy comiendo, está lloviendo: how to form the Spanish present progressive and when to use it – with 12 practice sentences and answers.",
+  "kurz_de": "Was gerade jetzt passiert, sagst du mit **estar** + **Gerundium**: *Estoy comiendo.* – Ich esse gerade. Das Gerundium bildest du so: **-ar → -ando** (*hablando*), **-er/-ir → -iendo** (*comiendo, viviendo*). Unregelmäßig sind u. a. *leyendo, durmiendo, diciendo*.",
+  "kurz_en": "To say what’s happening right now, use **estar** + **gerund**: *Estoy comiendo.* – I’m eating. Form the gerund like this: **-ar → -ando** (*hablando*), **-er/-ir → -iendo** (*comiendo, viviendo*). Irregular ones include *leyendo, durmiendo, diciendo*.",
+  "bild_titel_de": "estar + Gerundium",
+  "bild_titel_en": "estar + gerund",
+  "bild_unter_de": "Was passiert gerade?",
+  "bild_unter_en": "What’s happening now?",
+  "bild_alt_de": "Infografik: spanische Verlaufsform mit estar und Gerundium",
+  "bild_alt_en": "Infographic: Spanish present progressive with estar and gerund",
+  "tafel_de": [
+   [
+    "ich spreche gerade",
+    "estoy hablando"
+   ],
+   [
+    "du isst gerade",
+    "estás comiendo"
+   ],
+   [
+    "es regnet gerade",
+    "está lloviendo"
+   ],
+   [
+    "wir arbeiten gerade",
+    "estamos trabajando"
+   ],
+   [
+    "ihr lest gerade",
+    "estáis leyendo"
+   ],
+   [
+    "sie schlafen gerade",
+    "están durmiendo"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I’m speaking",
+    "estoy hablando"
+   ],
+   [
+    "you’re eating",
+    "estás comiendo"
+   ],
+   [
+    "it’s raining",
+    "está lloviendo"
+   ],
+   [
+    "we’re working",
+    "estamos trabajando"
+   ],
+   [
+    "you (pl.) are reading",
+    "estáis leyendo"
+   ],
+   [
+    "they’re sleeping",
+    "están durmiendo"
+   ]
+  ],
+  "intro_de": [
+   "„Was machst du gerade?“ – *¿Qué estás haciendo?* Diese Frage hörst du am Telefon und in Nachrichten ständig. Mit *estar* und dem Gerundium kannst du sie beantworten."
+  ],
+  "intro_en": [
+   "“What are you doing?” – *¿Qué estás haciendo?* You’ll hear this question constantly on the phone and in messages. With *estar* and the gerund you can answer it."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Verb",
+     "Gerundium",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "-ar: *hablar*",
+      "*hablando*",
+      "*Estoy hablando por teléfono.*"
+     ],
+     [
+      "-er: *comer*",
+      "*comiendo*",
+      "*Estamos comiendo.*"
+     ],
+     [
+      "-ir: *escribir*",
+      "*escribiendo*",
+      "*Está escribiendo un mensaje.*"
+     ],
+     [
+      "*leer*",
+      "*leyendo*",
+      "*Estoy leyendo un libro.*"
+     ],
+     [
+      "*dormir*",
+      "*durmiendo*",
+      "*El bebé está durmiendo.*"
+     ],
+     [
+      "*decir*",
+      "*diciendo*",
+      "*¿Qué estás diciendo?*"
+     ]
+    ]
+   },
+   "Das Gerundium ändert sich nie – nur *estar* wird konjugiert: *estoy, estás, está, estamos, estáis, están*. Im Deutschen sagt man oft einfach „Ich esse gerade“ oder „Ich bin am Essen“."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Verb",
+     "Gerund",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "-ar: *hablar*",
+      "*hablando*",
+      "*Estoy hablando por teléfono.*"
+     ],
+     [
+      "-er: *comer*",
+      "*comiendo*",
+      "*Estamos comiendo.*"
+     ],
+     [
+      "-ir: *escribir*",
+      "*escribiendo*",
+      "*Está escribiendo un mensaje.*"
+     ],
+     [
+      "*leer*",
+      "*leyendo*",
+      "*Estoy leyendo un libro.*"
+     ],
+     [
+      "*dormir*",
+      "*durmiendo*",
+      "*El bebé está durmiendo.*"
+     ],
+     [
+      "*decir*",
+      "*diciendo*",
+      "*¿Qué estás diciendo?*"
+     ]
+    ]
+   },
+   "The gerund never changes – only *estar* is conjugated: *estoy, estás, está, estamos, estáis, están*. Unlike English, Spanish doesn’t use this form for future plans: “I’m flying tomorrow” is *Mañana vuelo* or *Mañana voy a volar*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Ahora ___ comiendo. (yo)",
+    "loesung": "estoy",
+    "optionen": [
+     "estoy",
+     "está",
+     "soy"
+    ],
+    "de": "Ich esse gerade.",
+    "en": "I’m eating right now.",
+    "warum_de": "*yo* → *estoy*. Mit *ser* geht die Verlaufsform nie.",
+    "warum_en": "*yo* → *estoy*. The progressive never uses *ser*."
+   },
+   {
+    "satz": "¿Qué estás ___? (hacer)",
+    "loesung": "haciendo",
+    "optionen": [
+     "haciendo",
+     "hacendo",
+     "hacido"
+    ],
+    "de": "Was machst du gerade?",
+    "en": "What are you doing?",
+    "warum_de": "*hacer* ist ein -er-Verb → *-iendo*: *haciendo*.",
+    "warum_en": "*hacer* is an -er verb → *-iendo*: *haciendo*."
+   },
+   {
+    "satz": "Mira, está ___. (llover)",
+    "loesung": "lloviendo",
+    "optionen": [
+     "lloviendo",
+     "llovando",
+     "llueve"
+    ],
+    "de": "Schau, es regnet.",
+    "en": "Look, it’s raining.",
+    "warum_de": "*llover* → *lloviendo*.",
+    "warum_en": "*llover* → *lloviendo*."
+   },
+   {
+    "satz": "Mis padres ___ viendo la tele.",
+    "loesung": "están",
+    "optionen": [
+     "están",
+     "estáis",
+     "son"
+    ],
+    "de": "Meine Eltern sehen gerade fern.",
+    "en": "My parents are watching TV.",
+    "warum_de": "*mis padres* = *ellos* → *están*.",
+    "warum_en": "*mis padres* = *ellos* → *están*."
+   },
+   {
+    "satz": "Estamos ___ la cena. (preparar)",
+    "loesung": "preparando",
+    "optionen": [
+     "preparando",
+     "preparendo",
+     "preparado"
+    ],
+    "de": "Wir machen gerade das Abendessen.",
+    "en": "We’re making dinner.",
+    "warum_de": "-ar-Verb → *-ando*.",
+    "warum_en": "-ar verb → *-ando*."
+   },
+   {
+    "satz": "El bebé está ___. (dormir)",
+    "loesung": "durmiendo",
+    "optionen": [
+     "durmiendo",
+     "dormiendo",
+     "duermiendo"
+    ],
+    "de": "Das Baby schläft gerade.",
+    "en": "The baby is sleeping.",
+    "warum_de": "*dormir* ändert *o → u*: *durmiendo*.",
+    "warum_en": "*dormir* changes *o → u*: *durmiendo*."
+   },
+   {
+    "satz": "Estoy ___ un libro muy bueno. (leer)",
+    "loesung": "leyendo",
+    "optionen": [
+     "leyendo",
+     "leiendo",
+     "leendo"
+    ],
+    "de": "Ich lese gerade ein sehr gutes Buch.",
+    "en": "I’m reading a really good book.",
+    "warum_de": "Zwischen zwei Vokalen wird *i* zu *y*: *leyendo*.",
+    "warum_en": "Between two vowels *i* becomes *y*: *leyendo*."
+   },
+   {
+    "satz": "¿___ trabajando ahora? (tú)",
+    "loesung": "Estás",
+    "optionen": [
+     "Estás",
+     "Eres",
+     "Está"
+    ],
+    "de": "Arbeitest du gerade?",
+    "en": "Are you working at the moment?",
+    "warum_de": "*tú* → *estás*.",
+    "warum_en": "*tú* → *estás*."
+   },
+   {
+    "satz": "Ana está ___ un correo. (escribir)",
+    "loesung": "escribiendo",
+    "optionen": [
+     "escribiendo",
+     "escribando",
+     "escrito"
+    ],
+    "de": "Ana schreibt gerade eine Mail.",
+    "en": "Ana is writing an email.",
+    "warum_de": "-ir-Verb → *-iendo*.",
+    "warum_en": "-ir verb → *-iendo*."
+   },
+   {
+    "satz": "¿Qué me estás ___? No te entiendo. (decir)",
+    "loesung": "diciendo",
+    "optionen": [
+     "diciendo",
+     "deciendo",
+     "dicendo"
+    ],
+    "de": "Was sagst du mir da? Ich verstehe dich nicht.",
+    "en": "What are you saying? I don’t understand.",
+    "warum_de": "*decir* ändert *e → i*: *diciendo*.",
+    "warum_en": "*decir* changes *e → i*: *diciendo*."
+   },
+   {
+    "satz": "Los niños ___ jugando en el parque.",
+    "loesung": "están",
+    "optionen": [
+     "están",
+     "estamos",
+     "es"
+    ],
+    "de": "Die Kinder spielen gerade im Park.",
+    "en": "The kids are playing in the park.",
+    "warum_de": "*los niños* = *ellos* → *están*.",
+    "warum_en": "*los niños* = *ellos* → *están*."
+   },
+   {
+    "satz": "Perdona, ___ hablando por teléfono. (yo)",
+    "loesung": "estoy",
+    "optionen": [
+     "estoy",
+     "estás",
+     "estamos"
+    ],
+    "de": "Entschuldige, ich telefoniere gerade.",
+    "en": "Sorry, I’m on the phone.",
+    "warum_de": "*yo* → *estoy*.",
+    "warum_en": "*yo* → *estoy*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann benutze ich estar + Gerundium?",
+    "Für Handlungen, die genau jetzt passieren oder gerade im Gange sind: *Estoy cocinando.* – Ich koche gerade. Für Gewohnheiten nimmst du das normale Präsens: *Cocino todos los días.*"
+   ],
+   [
+    "Wie bilde ich das Gerundium?",
+    "*-ar → -ando*, *-er/-ir → -iendo*. Ausnahmen: *leer → leyendo*, *dormir → durmiendo*, *decir → diciendo*, *pedir → pidiendo*."
+   ],
+   [
+    "Kann ich die Verlaufsform für die Zukunft benutzen?",
+    "Nein. Anders als im Englischen nicht: „Morgen fliege ich“ heißt *Mañana vuelo* oder *Mañana voy a volar*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I use estar + gerund?",
+    "For things happening right now or in progress: *Estoy cocinando.* – I’m cooking. For habits use the simple present: *Cocino todos los días.*"
+   ],
+   [
+    "How do I form the gerund?",
+    "*-ar → -ando*, *-er/-ir → -iendo*. Exceptions: *leer → leyendo*, *dormir → durmiendo*, *decir → diciendo*, *pedir → pidiendo*."
+   ],
+   [
+    "Can I use the progressive for the future, like in English?",
+    "No. “I’m flying tomorrow” is *Mañana vuelo* or *Mañana voy a volar* – never *Estoy volando mañana*."
+   ]
+  ]
+ },
+ {
+  "id": "por-para-1",
+  "thema": "praepositionen",
+  "niveau": "A2",
+  "ab_de": "2027-04-09",
+  "ab_en": "2027-04-09",
+  "slug_de": "por-oder-para-uebung",
+  "slug_en": "por-vs-para-exercise",
+  "stichworte_de": [
+   "por oder para",
+   "por und para"
+  ],
+  "stichworte_en": [
+   "por vs para",
+   "por and para"
+  ],
+  "titel_de": "por oder para? – Übung mit Lösungen",
+  "titel_en": "Por vs para – Spanish exercise with answers",
+  "kurz_titel_de": "por oder para?",
+  "kurz_titel_en": "por or para?",
+  "seitentitel_de": "por oder para Übung mit Lösungen (A2)",
+  "seitentitel_en": "Por vs Para Exercise with Answers (A2)",
+  "beschreibung_de": "Gracias por, para ti, por la mañana: wann du por und wann para benutzt – mit Faustregeln, Beispielen, 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Gracias por, para ti, por la mañana: when to use por and when to use para – with rules of thumb, examples, 12 practice sentences and answers.",
+  "kurz_de": "**para** zeigt nach vorn – auf ein **Ziel, einen Zweck, einen Empfänger oder eine Frist**: *Es para ti.* – Das ist für dich. **por** zeigt den **Grund, den Weg, den Tausch oder die Dauer**: *Gracias por todo.* – Danke für alles. Faustregel: *para* = wofür / wohin, *por* = warum / wodurch.",
+  "kurz_en": "**para** points forward – to a **goal, purpose, recipient or deadline**: *Es para ti.* – It’s for you. **por** points to a **cause, route, exchange or duration**: *Gracias por todo.* – Thanks for everything. Rule of thumb: *para* = what for / where to, *por* = why / through.",
+  "bild_titel_de": "por oder para?",
+  "bild_titel_en": "por or para?",
+  "bild_unter_de": "Wofür? Warum?",
+  "bild_unter_en": "What for? Why?",
+  "bild_alt_de": "Infografik: Unterschied zwischen por und para im Spanischen",
+  "bild_alt_en": "Infographic: the difference between por and para in Spanish",
+  "tafel_de": [
+   [
+    "für dich",
+    "para ti"
+   ],
+   [
+    "danke für",
+    "gracias por"
+   ],
+   [
+    "morgens",
+    "por la mañana"
+   ],
+   [
+    "um zu lernen",
+    "para aprender"
+   ],
+   [
+    "durch den Park",
+    "por el parque"
+   ],
+   [
+    "bis Montag",
+    "para el lunes"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "for you",
+    "para ti"
+   ],
+   [
+    "thanks for",
+    "gracias por"
+   ],
+   [
+    "in the morning",
+    "por la mañana"
+   ],
+   [
+    "in order to learn",
+    "para aprender"
+   ],
+   [
+    "through the park",
+    "por el parque"
+   ],
+   [
+    "by Monday",
+    "para el lunes"
+   ]
+  ],
+  "intro_de": [
+   "Beide heißen oft „für“ – und genau das macht sie schwer. Die gute Nachricht: Ein paar feste Ausdrücke und zwei Faustregeln decken fast alle Alltagssätze ab."
+  ],
+  "intro_en": [
+   "Both often translate as “for” – which is exactly what makes them tricky. The good news: a few fixed phrases and two rules of thumb cover almost every everyday sentence."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "para",
+     "por"
+    ],
+    "tabelle": [
+     [
+      "Zweck: *para aprender* – um zu lernen",
+      "Grund: *por el tráfico* – wegen des Verkehrs"
+     ],
+     [
+      "Empfänger: *un regalo para ti*",
+      "Dank: *gracias por la ayuda*"
+     ],
+     [
+      "Ziel: *el tren para Madrid*",
+      "Weg: *paseamos por el centro*"
+     ],
+     [
+      "Frist: *para el lunes*",
+      "Tageszeit: *por la tarde*"
+     ],
+     [
+      "Meinung: *para mí, …* – für mich …",
+      "Tausch, Preis: *por diez euros*"
+     ],
+     [
+      "",
+      "Mittel: *por teléfono, por correo*"
+     ]
+    ]
+   },
+   "Feste Ausdrücke mit *por*: *por favor, por eso, por fin, por ejemplo, por supuesto*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "para",
+     "por"
+    ],
+    "tabelle": [
+     [
+      "Purpose: *para aprender* – (in order) to learn",
+      "Cause: *por el tráfico* – because of the traffic"
+     ],
+     [
+      "Recipient: *un regalo para ti*",
+      "Thanks: *gracias por la ayuda*"
+     ],
+     [
+      "Destination: *el tren para Madrid*",
+      "Route: *paseamos por el centro*"
+     ],
+     [
+      "Deadline: *para el lunes*",
+      "Time of day: *por la tarde*"
+     ],
+     [
+      "Opinion: *para mí, …* – for me, …",
+      "Exchange, price: *por diez euros*"
+     ],
+     [
+      "",
+      "Means: *por teléfono, por correo*"
+     ]
+    ]
+   },
+   "Fixed phrases with *por*: *por favor, por eso, por fin, por ejemplo, por supuesto*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Muchas gracias ___ la ayuda.",
+    "loesung": "por",
+    "optionen": [
+     "por",
+     "para"
+    ],
+    "de": "Vielen Dank für die Hilfe.",
+    "en": "Thanks a lot for the help.",
+    "warum_de": "Dank → *por*.",
+    "warum_en": "Thanks → *por*."
+   },
+   {
+    "satz": "Este regalo es ___ ti.",
+    "loesung": "para",
+    "optionen": [
+     "para",
+     "por"
+    ],
+    "de": "Dieses Geschenk ist für dich.",
+    "en": "This present is for you.",
+    "warum_de": "Empfänger → *para*.",
+    "warum_en": "Recipient → *para*."
+   },
+   {
+    "satz": "Estudio español ___ viajar a México.",
+    "loesung": "para",
+    "optionen": [
+     "para",
+     "por"
+    ],
+    "de": "Ich lerne Spanisch, um nach Mexiko zu reisen.",
+    "en": "I’m learning Spanish to travel to Mexico.",
+    "warum_de": "Zweck („um zu“) → *para*.",
+    "warum_en": "Purpose (“in order to”) → *para*."
+   },
+   {
+    "satz": "Siempre corro ___ la mañana.",
+    "loesung": "por",
+    "optionen": [
+     "por",
+     "para"
+    ],
+    "de": "Ich laufe immer morgens.",
+    "en": "I always run in the morning.",
+    "warum_de": "Tageszeit → *por la mañana*.",
+    "warum_en": "Time of day → *por la mañana*."
+   },
+   {
+    "satz": "Llegamos tarde ___ el tráfico.",
+    "loesung": "por",
+    "optionen": [
+     "por",
+     "para"
+    ],
+    "de": "Wir kamen wegen des Verkehrs zu spät.",
+    "en": "We were late because of the traffic.",
+    "warum_de": "Grund („wegen“) → *por*.",
+    "warum_en": "Cause (“because of”) → *por*."
+   },
+   {
+    "satz": "Necesito el informe ___ el lunes.",
+    "loesung": "para",
+    "optionen": [
+     "para",
+     "por"
+    ],
+    "de": "Ich brauche den Bericht bis Montag.",
+    "en": "I need the report by Monday.",
+    "warum_de": "Frist → *para*.",
+    "warum_en": "Deadline → *para*."
+   },
+   {
+    "satz": "Damos un paseo ___ el parque.",
+    "loesung": "por",
+    "optionen": [
+     "por",
+     "para"
+    ],
+    "de": "Wir machen einen Spaziergang durch den Park.",
+    "en": "We’re taking a walk through the park.",
+    "warum_de": "Weg („durch“) → *por*.",
+    "warum_en": "Route (“through”) → *por*."
+   },
+   {
+    "satz": "Compré la bici ___ cien euros.",
+    "loesung": "por",
+    "optionen": [
+     "por",
+     "para"
+    ],
+    "de": "Ich habe das Fahrrad für hundert Euro gekauft.",
+    "en": "I bought the bike for a hundred euros.",
+    "warum_de": "Preis, Tausch → *por*.",
+    "warum_en": "Price, exchange → *por*."
+   },
+   {
+    "satz": "¿Este es el tren ___ Sevilla?",
+    "loesung": "para",
+    "optionen": [
+     "para",
+     "por"
+    ],
+    "de": "Ist das der Zug nach Sevilla?",
+    "en": "Is this the train to Seville?",
+    "warum_de": "Ziel → *para*.",
+    "warum_en": "Destination → *para*."
+   },
+   {
+    "satz": "___ mí, el español es más fácil que el inglés.",
+    "loesung": "Para",
+    "optionen": [
+     "Para",
+     "Por"
+    ],
+    "de": "Für mich ist Spanisch leichter als Englisch.",
+    "en": "For me, Spanish is easier than English.",
+    "warum_de": "Meinung → *para mí*.",
+    "warum_en": "Opinion → *para mí*."
+   },
+   {
+    "satz": "Hablamos ___ teléfono ayer.",
+    "loesung": "por",
+    "optionen": [
+     "por",
+     "para"
+    ],
+    "de": "Wir haben gestern telefoniert.",
+    "en": "We spoke on the phone yesterday.",
+    "warum_de": "Mittel → *por teléfono*.",
+    "warum_en": "Means → *por teléfono*."
+   },
+   {
+    "satz": "¡___ fin es viernes!",
+    "loesung": "Por",
+    "optionen": [
+     "Por",
+     "Para"
+    ],
+    "de": "Endlich ist Freitag!",
+    "en": "Finally, it’s Friday!",
+    "warum_de": "Fester Ausdruck: *por fin* – endlich.",
+    "warum_en": "Fixed phrase: *por fin* – finally."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist die einfachste Faustregel für por und para?",
+    "*para* = wofür, wohin, für wen, bis wann. *por* = warum, wodurch, wie lange, wie viel."
+   ],
+   [
+    "Heißt „danke für“ gracias por oder gracias para?",
+    "Immer *gracias por*: *Gracias por todo.*"
+   ],
+   [
+    "Welche festen Ausdrücke mit por sollte ich kennen?",
+    "*por favor* (bitte), *por eso* (deshalb), *por fin* (endlich), *por ejemplo* (zum Beispiel), *por supuesto* (natürlich)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the simplest rule of thumb for por and para?",
+    "*para* = what for, where to, for whom, by when. *por* = why, through, how long, how much."
+   ],
+   [
+    "Is it gracias por or gracias para?",
+    "Always *gracias por*: *Gracias por todo.*"
+   ],
+   [
+    "Which fixed phrases with por should I know?",
+    "*por favor* (please), *por eso* (that’s why), *por fin* (finally), *por ejemplo* (for example), *por supuesto* (of course)."
+   ]
+  ]
+ },
+ {
+  "id": "objektpronomen-1",
+  "thema": "pronomen",
+  "niveau": "A2",
+  "ab_de": "2027-04-16",
+  "ab_en": "2027-04-16",
+  "slug_de": "lo-la-los-las-uebung",
+  "slug_en": "lo-la-los-las-exercise",
+  "stichworte_de": [
+   "lo la los las",
+   "direkte Objektpronomen"
+  ],
+  "stichworte_en": [
+   "lo la los las",
+   "direct object pronouns"
+  ],
+  "titel_de": "Direkte Objektpronomen lo, la, los, las – Übung mit Lösungen",
+  "titel_en": "Spanish direct object pronouns lo, la, los, las – exercise with answers",
+  "kurz_titel_de": "lo, la, los, las",
+  "kurz_titel_en": "lo, la, los, las",
+  "seitentitel_de": "lo, la, los, las Übung mit Lösungen (A2)",
+  "seitentitel_en": "Lo, La, Los, Las Exercise with Answers (A2)",
+  "beschreibung_de": "Lo compro, la veo: wie du im Spanischen „ihn, sie, es“ ersetzt und wo das Pronomen steht – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Lo compro, la veo: how to say “it, him, her, them” in Spanish and where the pronoun goes – with 12 practice sentences and answers.",
+  "kurz_de": "Statt ein Nomen zu wiederholen, ersetzt du es: **lo** (männlich), **la** (weiblich), **los / las** (Plural). Das Pronomen steht **vor dem konjugierten Verb**: *¿El libro? Lo compro.* Beim Infinitiv darf es auch **angehängt** werden: *Voy a comprarlo.*",
+  "kurz_en": "Instead of repeating a noun, replace it: **lo** (masculine), **la** (feminine), **los / las** (plural). The pronoun goes **before the conjugated verb**: *¿El libro? Lo compro.* With an infinitive it can also be **attached**: *Voy a comprarlo.*",
+  "bild_titel_de": "lo, la, los, las",
+  "bild_titel_en": "lo, la, los, las",
+  "bild_unter_de": "ihn, sie, es",
+  "bild_unter_en": "it, him, her, them",
+  "bild_alt_de": "Infografik: spanische direkte Objektpronomen lo, la, los, las",
+  "bild_alt_en": "Infographic: Spanish direct object pronouns lo, la, los, las",
+  "tafel_de": [
+   [
+    "ich kaufe ihn (den Kaffee)",
+    "lo compro"
+   ],
+   [
+    "ich sehe sie (Ana)",
+    "la veo"
+   ],
+   [
+    "ich kenne sie (die Jungs)",
+    "los conozco"
+   ],
+   [
+    "ich habe sie (die Schlüssel)",
+    "las tengo"
+   ],
+   [
+    "ich will es kaufen",
+    "quiero comprarlo"
+   ],
+   [
+    "ich verstehe es nicht",
+    "no lo entiendo"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I’ll buy it (the coffee)",
+    "lo compro"
+   ],
+   [
+    "I see her (Ana)",
+    "la veo"
+   ],
+   [
+    "I know them (the guys)",
+    "los conozco"
+   ],
+   [
+    "I have them (the keys)",
+    "las tengo"
+   ],
+   [
+    "I want to buy it",
+    "quiero comprarlo"
+   ],
+   [
+    "I don’t understand it",
+    "no lo entiendo"
+   ]
+  ],
+  "intro_de": [
+   "„Hast du die Schlüssel?“ – „Ja, ich habe sie.“ Wer jedes Mal *las llaves* wiederholt, klingt hölzern. Mit *lo, la, los, las* werden deine Sätze kürzer und natürlicher."
+  ],
+  "intro_en": [
+   "“Have you got the keys?” – “Yes, I’ve got them.” Repeating *las llaves* every time sounds wooden. With *lo, la, los, las* your sentences get shorter and more natural."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "ersetzt",
+     "Pronomen",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "*el café, Pedro*",
+      "*lo*",
+      "*¿El café? Lo pago yo.*"
+     ],
+     [
+      "*la cuenta, Ana*",
+      "*la*",
+      "*¿La cuenta? La pido ahora.*"
+     ],
+     [
+      "*los libros, mis padres*",
+      "*los*",
+      "*¿Los libros? Los tengo en casa.*"
+     ],
+     [
+      "*las llaves, las chicas*",
+      "*las*",
+      "*¿Las llaves? No las encuentro.*"
+     ]
+    ]
+   },
+   "Stellung: vor dem konjugierten Verb (*Lo veo*), mit *no* davor (*No lo veo*). Bei Infinitiv und Gerundium wahlweise angehängt: *Voy a verlo* = *Lo voy a ver*. Für ganze Sätze oder Ideen steht *lo*: *No lo sé.* – Ich weiß es nicht."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "replaces",
+     "pronoun",
+     "example"
+    ],
+    "tabelle": [
+     [
+      "*el café, Pedro*",
+      "*lo*",
+      "*¿El café? Lo pago yo.*"
+     ],
+     [
+      "*la cuenta, Ana*",
+      "*la*",
+      "*¿La cuenta? La pido ahora.*"
+     ],
+     [
+      "*los libros, mis padres*",
+      "*los*",
+      "*¿Los libros? Los tengo en casa.*"
+     ],
+     [
+      "*las llaves, las chicas*",
+      "*las*",
+      "*¿Las llaves? No las encuentro.*"
+     ]
+    ]
+   },
+   "Position: before the conjugated verb (*Lo veo*), with *no* in front (*No lo veo*). With infinitives and gerunds it can be attached: *Voy a verlo* = *Lo voy a ver*. For whole ideas use *lo*: *No lo sé.* – I don’t know (it)."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "¿El café? ___ pago yo.",
+    "loesung": "Lo",
+    "optionen": [
+     "Lo",
+     "La",
+     "Los"
+    ],
+    "de": "Den Kaffee? Den zahle ich.",
+    "en": "The coffee? I’ll pay for it.",
+    "warum_de": "*el café* ist männlich, Singular → *lo*.",
+    "warum_en": "*el café* is masculine singular → *lo*."
+   },
+   {
+    "satz": "¿La cuenta? ___ pido ahora.",
+    "loesung": "La",
+    "optionen": [
+     "La",
+     "Lo",
+     "Las"
+    ],
+    "de": "Die Rechnung? Die bestelle ich jetzt.",
+    "en": "The bill? I’ll ask for it now.",
+    "warum_de": "*la cuenta* → *la*.",
+    "warum_en": "*la cuenta* → *la*."
+   },
+   {
+    "satz": "¿Tienes las llaves? – No, no ___ tengo.",
+    "loesung": "las",
+    "optionen": [
+     "las",
+     "los",
+     "la"
+    ],
+    "de": "Hast du die Schlüssel? – Nein, ich habe sie nicht.",
+    "en": "Have you got the keys? – No, I haven’t got them.",
+    "warum_de": "*las llaves*: weiblich, Plural → *las*.",
+    "warum_en": "*las llaves*: feminine plural → *las*."
+   },
+   {
+    "satz": "¿Conoces a mis hermanos? – Sí, ___ conozco.",
+    "loesung": "los",
+    "optionen": [
+     "los",
+     "las",
+     "lo"
+    ],
+    "de": "Kennst du meine Geschwister? – Ja, ich kenne sie.",
+    "en": "Do you know my brothers and sisters? – Yes, I know them.",
+    "warum_de": "Gemischte Gruppe → männlicher Plural *los*.",
+    "warum_en": "Mixed group → masculine plural *los*."
+   },
+   {
+    "satz": "¿Ves a Ana? – Sí, ___ veo.",
+    "loesung": "la",
+    "optionen": [
+     "la",
+     "le",
+     "lo"
+    ],
+    "de": "Siehst du Ana? – Ja, ich sehe sie.",
+    "en": "Can you see Ana? – Yes, I can see her.",
+    "warum_de": "Ana, weiblich → *la*.",
+    "warum_en": "Ana, feminine → *la*."
+   },
+   {
+    "satz": "No ___ sé.",
+    "loesung": "lo",
+    "optionen": [
+     "lo",
+     "la",
+     "le"
+    ],
+    "de": "Ich weiß es nicht.",
+    "en": "I don’t know.",
+    "warum_de": "Für eine ganze Idee steht *lo*.",
+    "warum_en": "*lo* stands for a whole idea."
+   },
+   {
+    "satz": "¿El vino? Voy a comprar___ mañana.",
+    "loesung": "lo",
+    "optionen": [
+     "lo",
+     "la",
+     "los"
+    ],
+    "de": "Den Wein? Den kaufe ich morgen.",
+    "en": "The wine? I’m going to buy it tomorrow.",
+    "warum_de": "An den Infinitiv angehängt: *comprarlo*.",
+    "warum_en": "Attached to the infinitive: *comprarlo*."
+   },
+   {
+    "satz": "¿Las fotos? ___ quiero ver.",
+    "loesung": "Las",
+    "optionen": [
+     "Las",
+     "La",
+     "Los"
+    ],
+    "de": "Die Fotos? Die will ich sehen.",
+    "en": "The photos? I want to see them.",
+    "warum_de": "*las fotos* → *las* (vor dem konjugierten Verb).",
+    "warum_en": "*las fotos* → *las* (before the conjugated verb)."
+   },
+   {
+    "satz": "¿Dónde está mi móvil? No ___ encuentro.",
+    "loesung": "lo",
+    "optionen": [
+     "lo",
+     "la",
+     "le"
+    ],
+    "de": "Wo ist mein Handy? Ich finde es nicht.",
+    "en": "Where’s my phone? I can’t find it.",
+    "warum_de": "*el móvil* → *lo*.",
+    "warum_en": "*el móvil* → *lo*."
+   },
+   {
+    "satz": "¿Los deberes? Ya ___ he hecho.",
+    "loesung": "los",
+    "optionen": [
+     "los",
+     "lo",
+     "las"
+    ],
+    "de": "Die Hausaufgaben? Die habe ich schon gemacht.",
+    "en": "The homework? I’ve already done it.",
+    "warum_de": "*los deberes*: männlich, Plural → *los*.",
+    "warum_en": "*los deberes*: masculine plural → *los*."
+   },
+   {
+    "satz": "¿La película? ___ vimos ayer.",
+    "loesung": "La",
+    "optionen": [
+     "La",
+     "Lo",
+     "Las"
+    ],
+    "de": "Den Film? Den haben wir gestern gesehen.",
+    "en": "The film? We saw it yesterday.",
+    "warum_de": "*la película* ist weiblich → *la* (im Deutschen „den Film“).",
+    "warum_en": "*la película* is feminine → *la*."
+   },
+   {
+    "satz": "¿Me llamas mañana? – Sí, te ___ prometo.",
+    "loesung": "lo",
+    "optionen": [
+     "lo",
+     "la",
+     "los"
+    ],
+    "de": "Rufst du mich morgen an? – Ja, versprochen.",
+    "en": "Will you call me tomorrow? – Yes, I promise.",
+    "warum_de": "Das Versprechen als Idee → *lo*.",
+    "warum_en": "The promise as an idea → *lo*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wo steht lo, la, los, las?",
+    "Vor dem konjugierten Verb: *Lo compro.* Bei Infinitiv, Gerundium und bejahtem Imperativ wird es angehängt: *comprarlo, comprándolo, ¡cómpralo!*"
+   ],
+   [
+    "Was ist der Unterschied zwischen lo und le?",
+    "*lo / la* ersetzen das direkte Objekt (wen? was?), *le* das indirekte (wem?): *Lo veo* – ich sehe ihn; *Le doy el libro* – ich gebe ihm das Buch."
+   ],
+   [
+    "Was bedeutet „no lo sé“?",
+    "„Ich weiß es nicht.“ *lo* steht hier für eine ganze Information."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Where do lo, la, los, las go?",
+    "Before the conjugated verb: *Lo compro.* With infinitives, gerunds and positive commands they’re attached: *comprarlo, comprándolo, ¡cómpralo!*"
+   ],
+   [
+    "What’s the difference between lo and le?",
+    "*lo / la* replace the direct object (whom? what?), *le* the indirect object (to whom?): *Lo veo* – I see him; *Le doy el libro* – I give him the book."
+   ],
+   [
+    "What does “no lo sé” mean?",
+    "“I don’t know.” Here *lo* stands for a whole piece of information."
+   ]
+  ]
+ },
+ {
+  "id": "muy-mucho-1",
+  "thema": "adjektive",
+  "niveau": "A1",
+  "ab_de": "2027-04-23",
+  "ab_en": "2027-04-23",
+  "slug_de": "muy-oder-mucho-uebung",
+  "slug_en": "muy-vs-mucho-exercise",
+  "stichworte_de": [
+   "muy oder mucho",
+   "muy und mucho"
+  ],
+  "stichworte_en": [
+   "muy vs mucho",
+   "muy and mucho"
+  ],
+  "titel_de": "muy oder mucho? – Übung mit Lösungen",
+  "titel_en": "Muy vs mucho – Spanish exercise with answers",
+  "kurz_titel_de": "muy oder mucho?",
+  "kurz_titel_en": "muy or mucho?",
+  "seitentitel_de": "muy oder mucho Übung mit Lösungen (A1)",
+  "seitentitel_en": "Muy vs Mucho Exercise with Answers (A1)",
+  "beschreibung_de": "Muy bien, mucho calor, me gusta mucho: wann du muy und wann mucho benutzt – mit einer einfachen Regel, 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Muy bien, mucho calor, me gusta mucho: when to use muy and when to use mucho – with one simple rule, 12 practice sentences and answers.",
+  "kurz_de": "**muy** steht vor **Adjektiven und Adverbien**: *muy bonito, muy bien*. **mucho** steht bei **Nomen** und passt sich an (*mucho calor, muchas gracias*) oder nach **Verben** und bleibt dann unverändert: *Me gusta mucho.* Allein am Satzende steht immer *mucho*: *¿Te gusta? – Sí, mucho.*",
+  "kurz_en": "**muy** goes before **adjectives and adverbs**: *muy bonito, muy bien*. **mucho** goes with **nouns** and agrees (*mucho calor, muchas gracias*) or after **verbs**, where it doesn’t change: *Me gusta mucho.* On its own at the end, it’s always *mucho*: *¿Te gusta? – Sí, mucho.*",
+  "bild_titel_de": "muy oder mucho?",
+  "bild_titel_en": "muy or mucho?",
+  "bild_unter_de": "sehr, viel",
+  "bild_unter_en": "very, a lot",
+  "bild_alt_de": "Infografik: Unterschied zwischen muy und mucho im Spanischen",
+  "bild_alt_en": "Infographic: the difference between muy and mucho in Spanish",
+  "tafel_de": [
+   [
+    "sehr gut",
+    "muy bien"
+   ],
+   [
+    "sehr schön",
+    "muy bonito"
+   ],
+   [
+    "vielen Dank",
+    "muchas gracias"
+   ],
+   [
+    "sehr heiß (Wetter)",
+    "mucho calor"
+   ],
+   [
+    "es gefällt mir sehr",
+    "me gusta mucho"
+   ],
+   [
+    "viele Leute",
+    "mucha gente"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "very good",
+    "muy bien"
+   ],
+   [
+    "very pretty",
+    "muy bonito"
+   ],
+   [
+    "thank you very much",
+    "muchas gracias"
+   ],
+   [
+    "very hot (weather)",
+    "mucho calor"
+   ],
+   [
+    "I like it a lot",
+    "me gusta mucho"
+   ],
+   [
+    "lots of people",
+    "mucha gente"
+   ]
+  ],
+  "intro_de": [
+   "Im Deutschen heißt beides oft „sehr“ oder „viel“. Im Spanischen entscheidet das Wort danach: Adjektiv oder Nomen? Mit dieser einen Frage liegst du fast immer richtig."
+  ],
+  "intro_en": [
+   "In English, “very” and “a lot” already hint at the split. In Spanish the next word decides: adjective or noun? Ask that one question and you’ll almost always be right."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Was folgt?",
+     "Wort",
+     "Beispiel"
+    ],
+    "tabelle": [
+     [
+      "Adjektiv",
+      "*muy*",
+      "*Es muy caro.*"
+     ],
+     [
+      "Adverb",
+      "*muy*",
+      "*Hablas muy bien.*"
+     ],
+     [
+      "Nomen",
+      "*mucho/-a/-os/-as*",
+      "*Tengo mucha hambre.*"
+     ],
+     [
+      "Verb (davor)",
+      "*mucho*",
+      "*Trabajas mucho.*"
+     ],
+     [
+      "nichts",
+      "*mucho*",
+      "*¿Te gusta? – Sí, mucho.*"
+     ]
+    ]
+   },
+   "Achtung bei *tener*-Ausdrücken: *hambre, sed, calor, frío, sueño* sind Nomen. Darum *tengo mucha hambre*, *hace mucho calor* – nie *muy hambre*. Ausnahme: *muy* steht nie allein, und *mucho* nie vor einem Adjektiv. Nur *mucho mejor / peor / más / menos* ist richtig."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "What follows?",
+     "Word",
+     "Example"
+    ],
+    "tabelle": [
+     [
+      "adjective",
+      "*muy*",
+      "*Es muy caro.*"
+     ],
+     [
+      "adverb",
+      "*muy*",
+      "*Hablas muy bien.*"
+     ],
+     [
+      "noun",
+      "*mucho/-a/-os/-as*",
+      "*Tengo mucha hambre.*"
+     ],
+     [
+      "verb (before it)",
+      "*mucho*",
+      "*Trabajas mucho.*"
+     ],
+     [
+      "nothing",
+      "*mucho*",
+      "*¿Te gusta? – Sí, mucho.*"
+     ]
+    ]
+   },
+   "Watch out for *tener* phrases: *hambre, sed, calor, frío, sueño* are nouns. So *tengo mucha hambre* (I’m very hungry), *hace mucho calor* – never *muy hambre*. *muy* never stands alone, and *mucho* never goes before an adjective – except *mucho mejor / peor / más / menos*."
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "La paella está ___ buena.",
+    "loesung": "muy",
+    "optionen": [
+     "muy",
+     "mucho",
+     "mucha"
+    ],
+    "de": "Die Paella ist sehr gut.",
+    "en": "The paella is very good.",
+    "warum_de": "*buena* ist ein Adjektiv → *muy*.",
+    "warum_en": "*buena* is an adjective → *muy*."
+   },
+   {
+    "satz": "___ gracias por todo.",
+    "loesung": "Muchas",
+    "optionen": [
+     "Muchas",
+     "Muy",
+     "Mucho"
+    ],
+    "de": "Vielen Dank für alles.",
+    "en": "Thank you very much for everything.",
+    "warum_de": "*gracias* ist ein weibliches Nomen im Plural → *muchas*.",
+    "warum_en": "*gracias* is a feminine plural noun → *muchas*."
+   },
+   {
+    "satz": "Hoy hace ___ calor.",
+    "loesung": "mucho",
+    "optionen": [
+     "mucho",
+     "muy",
+     "mucha"
+    ],
+    "de": "Heute ist es sehr heiß.",
+    "en": "It’s very hot today.",
+    "warum_de": "*el calor* ist ein Nomen → *mucho*.",
+    "warum_en": "*el calor* is a noun → *mucho*."
+   },
+   {
+    "satz": "Me gusta ___ esta ciudad.",
+    "loesung": "mucho",
+    "optionen": [
+     "mucho",
+     "muy",
+     "mucha"
+    ],
+    "de": "Diese Stadt gefällt mir sehr.",
+    "en": "I like this city a lot.",
+    "warum_de": "Nach dem Verb → *mucho*, unverändert.",
+    "warum_en": "After the verb → *mucho*, unchanged."
+   },
+   {
+    "satz": "Hablas español ___ bien.",
+    "loesung": "muy",
+    "optionen": [
+     "muy",
+     "mucho",
+     "mucha"
+    ],
+    "de": "Du sprichst sehr gut Spanisch.",
+    "en": "You speak Spanish very well.",
+    "warum_de": "*bien* ist ein Adverb → *muy*.",
+    "warum_en": "*bien* is an adverb → *muy*."
+   },
+   {
+    "satz": "Tengo ___ hambre.",
+    "loesung": "mucha",
+    "optionen": [
+     "mucha",
+     "mucho",
+     "muy"
+    ],
+    "de": "Ich habe großen Hunger.",
+    "en": "I’m very hungry.",
+    "warum_de": "*el hambre* ist grammatisch weiblich (*mucha hambre*), obwohl es *el* hat.",
+    "warum_en": "*hambre* is grammatically feminine (*mucha hambre*) despite taking *el*."
+   },
+   {
+    "satz": "En la playa hay ___ gente.",
+    "loesung": "mucha",
+    "optionen": [
+     "mucha",
+     "mucho",
+     "muy"
+    ],
+    "de": "Am Strand sind viele Leute.",
+    "en": "There are lots of people on the beach.",
+    "warum_de": "*la gente* → *mucha*.",
+    "warum_en": "*la gente* → *mucha*."
+   },
+   {
+    "satz": "Este hotel es ___ caro.",
+    "loesung": "muy",
+    "optionen": [
+     "muy",
+     "mucho",
+     "muchos"
+    ],
+    "de": "Dieses Hotel ist sehr teuer.",
+    "en": "This hotel is very expensive.",
+    "warum_de": "Adjektiv → *muy*.",
+    "warum_en": "Adjective → *muy*."
+   },
+   {
+    "satz": "¿Te gusta el flamenco? – Sí, ___.",
+    "loesung": "mucho",
+    "optionen": [
+     "mucho",
+     "muy",
+     "muchos"
+    ],
+    "de": "Gefällt dir Flamenco? – Ja, sehr.",
+    "en": "Do you like flamenco? – Yes, a lot.",
+    "warum_de": "Allein am Satzende → *mucho*.",
+    "warum_en": "On its own at the end → *mucho*."
+   },
+   {
+    "satz": "Mi hermano trabaja ___.",
+    "loesung": "mucho",
+    "optionen": [
+     "mucho",
+     "muy",
+     "mucha"
+    ],
+    "de": "Mein Bruder arbeitet viel.",
+    "en": "My brother works a lot.",
+    "warum_de": "Nach dem Verb → *mucho*.",
+    "warum_en": "After the verb → *mucho*."
+   },
+   {
+    "satz": "Tenemos ___ amigos en Madrid.",
+    "loesung": "muchos",
+    "optionen": [
+     "muchos",
+     "muy",
+     "mucho"
+    ],
+    "de": "Wir haben viele Freunde in Madrid.",
+    "en": "We have lots of friends in Madrid.",
+    "warum_de": "*amigos*: männlich, Plural → *muchos*.",
+    "warum_en": "*amigos*: masculine plural → *muchos*."
+   },
+   {
+    "satz": "Ahora me siento ___ mejor.",
+    "loesung": "mucho",
+    "optionen": [
+     "mucho",
+     "muy",
+     "mucha"
+    ],
+    "de": "Jetzt geht es mir viel besser.",
+    "en": "I feel much better now.",
+    "warum_de": "Vor *mejor* steht immer *mucho*, nie *muy*.",
+    "warum_en": "Before *mejor* it’s always *mucho*, never *muy*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Wann sage ich muy und wann mucho?",
+    "*muy* vor Adjektiven und Adverbien (*muy bien*), *mucho* bei Nomen (*mucho tiempo*) und nach Verben (*me gusta mucho*)."
+   ],
+   [
+    "Heißt es „muy hambre“ oder „mucha hambre“?",
+    "*mucha hambre* – *hambre* ist ein Nomen. Genauso *mucho calor, mucho frío, mucha sed*."
+   ],
+   [
+    "Kann muy allein stehen?",
+    "Nein. Auf „Gefällt es dir?“ antwortest du *Sí, mucho* – nie *Sí, muy*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "When do I say muy and when mucho?",
+    "*muy* before adjectives and adverbs (*muy bien*), *mucho* with nouns (*mucho tiempo*) and after verbs (*me gusta mucho*)."
+   ],
+   [
+    "Is it “muy hambre” or “mucha hambre”?",
+    "*mucha hambre* – *hambre* is a noun. Likewise *mucho calor, mucho frío, mucha sed*."
+   ],
+   [
+    "Can muy stand alone?",
+    "No. To “Do you like it?” answer *Sí, mucho* – never *Sí, muy*."
+   ]
+  ]
+ },
+ {
+  "id": "saber-conocer-1",
+  "thema": "verben",
+  "niveau": "A2",
+  "ab_de": "2027-04-30",
+  "ab_en": "2027-04-30",
+  "slug_de": "saber-oder-conocer-uebung",
+  "slug_en": "saber-vs-conocer-exercise",
+  "stichworte_de": [
+   "saber oder conocer",
+   "saber und conocer"
+  ],
+  "stichworte_en": [
+   "saber vs conocer",
+   "saber and conocer"
+  ],
+  "titel_de": "saber oder conocer? – Übung mit Lösungen",
+  "titel_en": "Saber vs conocer – Spanish exercise with answers",
+  "kurz_titel_de": "saber oder conocer?",
+  "kurz_titel_en": "saber or conocer?",
+  "seitentitel_de": "saber oder conocer Übung mit Lösungen (A2)",
+  "seitentitel_en": "Saber vs Conocer Exercise with Answers (A2)",
+  "beschreibung_de": "Sé nadar, conozco Madrid: der Unterschied zwischen saber und conocer, beide Formen im Präsens – mit 12 Übungssätzen und Lösungen.",
+  "beschreibung_en": "Sé nadar, conozco Madrid: the difference between saber and conocer, both verbs in the present – with 12 practice sentences and answers.",
+  "kurz_de": "**saber** = etwas **wissen** oder **können** (gelernt): *No sé.* – Ich weiß nicht. *Sé nadar.* – Ich kann schwimmen. **conocer** = jemanden oder etwas **kennen**: *Conozco a Ana.* *Conozco Barcelona.* Unregelmäßig in der ich-Form: **sé** und **conozco**.",
+  "kurz_en": "**saber** = to **know** a fact or **know how to**: *No sé.* – I don’t know. *Sé nadar.* – I can swim. **conocer** = to **know** a person or place, to be familiar with: *Conozco a Ana.* *Conozco Barcelona.* Both are irregular in the I-form: **sé** and **conozco**.",
+  "bild_titel_de": "saber oder conocer?",
+  "bild_titel_en": "saber or conocer?",
+  "bild_unter_de": "wissen oder kennen?",
+  "bild_unter_en": "know a fact or know someone?",
+  "bild_alt_de": "Infografik: Unterschied zwischen saber und conocer im Spanischen",
+  "bild_alt_en": "Infographic: the difference between saber and conocer in Spanish",
+  "tafel_de": [
+   [
+    "ich weiß nicht",
+    "no sé"
+   ],
+   [
+    "ich kann schwimmen",
+    "sé nadar"
+   ],
+   [
+    "weißt du, wo …?",
+    "¿sabes dónde …?"
+   ],
+   [
+    "ich kenne Ana",
+    "conozco a Ana"
+   ],
+   [
+    "kennst du Madrid?",
+    "¿conoces Madrid?"
+   ],
+   [
+    "freut mich",
+    "encantado de conocerte"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "I don’t know",
+    "no sé"
+   ],
+   [
+    "I can swim",
+    "sé nadar"
+   ],
+   [
+    "do you know where …?",
+    "¿sabes dónde …?"
+   ],
+   [
+    "I know Ana",
+    "conozco a Ana"
+   ],
+   [
+    "have you been to Madrid?",
+    "¿conoces Madrid?"
+   ],
+   [
+    "nice to meet you",
+    "encantado de conocerte"
+   ]
+  ],
+  "intro_de": [
+   "Im Deutschen unterscheidest du schon zwischen „wissen“ und „kennen“ – das hilft. Neu ist nur, dass *saber* auch „können“ im Sinne von „gelernt haben“ bedeutet."
+  ],
+  "intro_en": [
+   "English uses “know” for everything; Spanish splits it in two. *saber* is for facts and skills, *conocer* for people, places and things you’re familiar with."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "saber",
+     "conocer"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*sé*",
+      "*conozco*"
+     ],
+     [
+      "tú",
+      "*sabes*",
+      "*conoces*"
+     ],
+     [
+      "él / ella / usted",
+      "*sabe*",
+      "*conoce*"
+     ],
+     [
+      "nosotros",
+      "*sabemos*",
+      "*conocemos*"
+     ],
+     [
+      "vosotros",
+      "*sabéis*",
+      "*conocéis*"
+     ],
+     [
+      "ellos / ustedes",
+      "*saben*",
+      "*conocen*"
+     ]
+    ]
+   },
+   "*saber* + Fakt, Fragewort oder Infinitiv: *Sé que …, ¿Sabes dónde …?, Sé cocinar.* *conocer* + Person (mit *a*), Ort, Buch, Restaurant: *Conozco a tu hermano. ¿Conoces este bar?* Im Indefinido heißt *conocer* „kennenlernen“: *Nos conocimos en Valencia.*"
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "saber",
+     "conocer"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*sé*",
+      "*conozco*"
+     ],
+     [
+      "tú",
+      "*sabes*",
+      "*conoces*"
+     ],
+     [
+      "él / ella / usted",
+      "*sabe*",
+      "*conoce*"
+     ],
+     [
+      "nosotros",
+      "*sabemos*",
+      "*conocemos*"
+     ],
+     [
+      "vosotros",
+      "*sabéis*",
+      "*conocéis*"
+     ],
+     [
+      "ellos / ustedes",
+      "*saben*",
+      "*conocen*"
+     ]
+    ]
+   },
+   "*saber* + fact, question word or infinitive: *Sé que …, ¿Sabes dónde …?, Sé cocinar.* *conocer* + person (with *a*), place, book, restaurant: *Conozco a tu hermano. ¿Conoces este bar?* In the preterite *conocer* means “to meet”: *Nos conocimos en Valencia.*"
+  ],
+  "aufgabe_de": "Wähle die richtige Form. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "No ___ dónde está la estación.",
+    "loesung": "sé",
+    "optionen": [
+     "sé",
+     "conozco",
+     "sabo"
+    ],
+    "de": "Ich weiß nicht, wo der Bahnhof ist.",
+    "en": "I don’t know where the station is.",
+    "warum_de": "Fakt / Fragewort → *saber*, ich-Form *sé*.",
+    "warum_en": "Fact / question word → *saber*, I-form *sé*."
+   },
+   {
+    "satz": "¿___ a mi hermana?",
+    "loesung": "Conoces",
+    "optionen": [
+     "Conoces",
+     "Sabes",
+     "Conozco"
+    ],
+    "de": "Kennst du meine Schwester?",
+    "en": "Do you know my sister?",
+    "warum_de": "Person → *conocer* (+ *a*).",
+    "warum_en": "Person → *conocer* (+ *a*)."
+   },
+   {
+    "satz": "Mi hijo ya ___ nadar.",
+    "loesung": "sabe",
+    "optionen": [
+     "sabe",
+     "conoce",
+     "sé"
+    ],
+    "de": "Mein Sohn kann schon schwimmen.",
+    "en": "My son can already swim.",
+    "warum_de": "Gelernte Fähigkeit + Infinitiv → *saber*.",
+    "warum_en": "Learned skill + infinitive → *saber*."
+   },
+   {
+    "satz": "¿___ Barcelona? – Sí, es preciosa.",
+    "loesung": "Conoces",
+    "optionen": [
+     "Conoces",
+     "Sabes",
+     "Conoce"
+    ],
+    "de": "Kennst du Barcelona? – Ja, es ist wunderschön.",
+    "en": "Have you been to Barcelona? – Yes, it’s beautiful.",
+    "warum_de": "Ort → *conocer*.",
+    "warum_en": "Place → *conocer*."
+   },
+   {
+    "satz": "Yo no ___ a nadie aquí.",
+    "loesung": "conozco",
+    "optionen": [
+     "conozco",
+     "conoco",
+     "sé"
+    ],
+    "de": "Ich kenne hier niemanden.",
+    "en": "I don’t know anyone here.",
+    "warum_de": "Personen → *conocer*, ich-Form *conozco*.",
+    "warum_en": "People → *conocer*, I-form *conozco*."
+   },
+   {
+    "satz": "¿___ qué hora es? (usted)",
+    "loesung": "Sabe",
+    "optionen": [
+     "Sabe",
+     "Conoce",
+     "Sabes"
+    ],
+    "de": "Wissen Sie, wie spät es ist?",
+    "en": "Do you know what time it is?",
+    "warum_de": "Information → *saber*; *usted* → *sabe*.",
+    "warum_en": "Information → *saber*; *usted* → *sabe*."
+   },
+   {
+    "satz": "Nosotros ___ un restaurante muy bueno cerca de aquí.",
+    "loesung": "conocemos",
+    "optionen": [
+     "conocemos",
+     "sabemos",
+     "conocimos"
+    ],
+    "de": "Wir kennen ein sehr gutes Restaurant hier in der Nähe.",
+    "en": "We know a very good restaurant near here.",
+    "warum_de": "Ort / Lokal → *conocer*.",
+    "warum_en": "Place / venue → *conocer*."
+   },
+   {
+    "satz": "Ellos no ___ hablar inglés.",
+    "loesung": "saben",
+    "optionen": [
+     "saben",
+     "conocen",
+     "sabe"
+    ],
+    "de": "Sie können kein Englisch.",
+    "en": "They can’t speak English.",
+    "warum_de": "Fähigkeit + Infinitiv → *saber*.",
+    "warum_en": "Skill + infinitive → *saber*."
+   },
+   {
+    "satz": "___ que mañana es fiesta. (yo)",
+    "loesung": "Sé",
+    "optionen": [
+     "Sé",
+     "Conozco",
+     "Sabo"
+    ],
+    "de": "Ich weiß, dass morgen Feiertag ist.",
+    "en": "I know (that) tomorrow is a holiday.",
+    "warum_de": "*saber que* … = wissen, dass …",
+    "warum_en": "*saber que* … = know that …"
+   },
+   {
+    "satz": "Encantada de ___.",
+    "loesung": "conocerte",
+    "optionen": [
+     "conocerte",
+     "saberte",
+     "conocer"
+    ],
+    "de": "Freut mich, dich kennenzulernen.",
+    "en": "Nice to meet you.",
+    "warum_de": "Fester Ausdruck mit *conocer*.",
+    "warum_en": "Fixed phrase with *conocer*."
+   },
+   {
+    "satz": "¿Vosotros ___ cocinar paella?",
+    "loesung": "sabéis",
+    "optionen": [
+     "sabéis",
+     "conocéis",
+     "sabes"
+    ],
+    "de": "Könnt ihr Paella kochen?",
+    "en": "Can you (all) cook paella?",
+    "warum_de": "Fähigkeit → *saber*; *vosotros* → *sabéis*.",
+    "warum_en": "Skill → *saber*; *vosotros* → *sabéis*."
+   },
+   {
+    "satz": "Mis padres se ___ en Sevilla en 1985.",
+    "loesung": "conocieron",
+    "optionen": [
+     "conocieron",
+     "supieron",
+     "conocen"
+    ],
+    "de": "Meine Eltern haben sich 1985 in Sevilla kennengelernt.",
+    "en": "My parents met in Seville in 1985.",
+    "warum_de": "*conocer* im Indefinido = kennenlernen.",
+    "warum_en": "*conocer* in the preterite = to meet."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen saber und conocer?",
+    "*saber* = wissen (Fakten) und können (Fähigkeiten). *conocer* = kennen (Personen, Orte, Dinge)."
+   ],
+   [
+    "Heißt „Ich kann schwimmen“ puedo nadar oder sé nadar?",
+    "*Sé nadar* – du hast es gelernt. *Puedo nadar* heißt, dass du gerade schwimmen darfst oder kannst (z. B. weil das Wasser warm ist)."
+   ],
+   [
+    "Warum heißt es „conozco a Ana“ mit a?",
+    "Vor Personen als direktem Objekt steht im Spanischen das sogenannte persönliche *a*: *Conozco a Ana*, aber *Conozco Madrid*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between saber and conocer?",
+    "*saber* = know facts and know how to do things. *conocer* = know people, places and things – be familiar with them."
+   ],
+   [
+    "Is “I can swim” puedo nadar or sé nadar?",
+    "*Sé nadar* – you’ve learned how. *Puedo nadar* means you’re able or allowed to right now (e.g. the water is warm enough)."
+   ],
+   [
+    "Why is it “conozco a Ana” with a?",
+    "Spanish puts the “personal *a*” before people as direct objects: *Conozco a Ana*, but *Conozco Madrid*."
+   ]
+  ]
  }
 ]
