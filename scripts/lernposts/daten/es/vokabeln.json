@@ -1840,5 +1840,879 @@
     "*el cuello* is the neck from the outside, *la garganta* is the throat inside – for a sore throat say *me duele la garganta*."
    ]
   ]
+ },
+ {
+  "id": "farben",
+  "thema": "farben",
+  "niveau": "A1",
+  "ab_de": "2027-02-03",
+  "ab_en": "2027-02-03",
+  "slug_de": "farben-auf-spanisch",
+  "slug_en": "colours-in-spanish",
+  "stichworte_de": [
+   "Farben auf Spanisch"
+  ],
+  "stichworte_en": [
+   "colours in Spanish",
+   "colors in Spanish"
+  ],
+  "titel_de": "Farben auf Spanisch – mit männlicher und weiblicher Form",
+  "titel_en": "Colours in Spanish – with masculine and feminine forms",
+  "seitentitel_de": "Farben auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Colours in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "rojo, azul, verde: die spanischen Farben mit Beispielsätzen, welche sich an das Nomen anpassen (rojo/roja) und welche nicht (azul, naranja).",
+  "beschreibung_en": "Rojo, azul, verde: the Spanish colours with example sentences, which ones change with the noun (rojo/roja) and which don’t (azul, naranja).",
+  "kurz_de": "Die wichtigsten Farben: *rojo* (rot), *azul* (blau), *verde* (grün), *amarillo* (gelb), *negro* (schwarz), *blanco* (weiß), *gris* (grau), *marrón* (braun), *rosa* (rosa), *naranja* (orange). Farben stehen **hinter** dem Nomen und passen sich an: **un coche rojo**, **una casa roja**, **los ojos negros**.",
+  "kurz_en": "Key colours: *rojo* (red), *azul* (blue), *verde* (green), *amarillo* (yellow), *negro* (black), *blanco* (white), *gris* (grey), *marrón* (brown), *rosa* (pink), *naranja* (orange). Colours go **after** the noun and agree with it: **un coche rojo**, **una casa roja**, **los ojos negros**.",
+  "bild_titel_de": "Farben auf Spanisch",
+  "bild_titel_en": "Colours in Spanish",
+  "bild_unter_de": "Los colores",
+  "bild_unter_en": "Los colores",
+  "bild_alt_de": "Infografik: spanische Farbwörter mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish colour words with English translation",
+  "intro_de": [
+   "Farben sind die einfachsten Adjektive – und die perfekte Übung für die wichtigste Adjektiv-Regel im Spanischen: Sie stehen hinten und passen sich an."
+  ],
+  "intro_en": [
+   "Colours are the easiest adjectives – and perfect practice for the key Spanish adjective rule: they come after the noun and agree with it."
+  ],
+  "gruppen": [
+   {
+    "de": "Farben mit -o / -a",
+    "en": "Colours with -o / -a",
+    "woerter": [
+     [
+      "rojo / roja",
+      "rot",
+      "red",
+      "Me encanta tu vestido rojo.",
+      "Ich liebe dein rotes Kleid.",
+      "I love your red dress."
+     ],
+     [
+      "amarillo / amarilla",
+      "gelb",
+      "yellow",
+      "El taxi amarillo está esperando.",
+      "Das gelbe Taxi wartet.",
+      "The yellow taxi is waiting."
+     ],
+     [
+      "negro / negra",
+      "schwarz",
+      "black",
+      "Un café negro, por favor.",
+      "Einen schwarzen Kaffee, bitte.",
+      "A black coffee, please."
+     ],
+     [
+      "blanco / blanca",
+      "weiß",
+      "white",
+      "Las casas blancas de Andalucía.",
+      "Die weißen Häuser Andalusiens.",
+      "The white houses of Andalusia."
+     ],
+     [
+      "morado / morada",
+      "lila",
+      "purple",
+      "Tiene una bufanda morada.",
+      "Sie hat einen lila Schal.",
+      "She has a purple scarf."
+     ],
+     [
+      "claro / oscuro",
+      "hell / dunkel",
+      "light / dark",
+      "Prefiero el azul oscuro.",
+      "Ich mag lieber Dunkelblau.",
+      "I prefer dark blue."
+     ]
+    ]
+   },
+   {
+    "de": "Farben mit einer Form",
+    "en": "Colours with one form",
+    "woerter": [
+     [
+      "azul",
+      "blau",
+      "blue",
+      "El mar está muy azul hoy.",
+      "Das Meer ist heute sehr blau.",
+      "The sea is very blue today."
+     ],
+     [
+      "verde",
+      "grün",
+      "green",
+      "Tiene los ojos verdes.",
+      "Sie hat grüne Augen.",
+      "She has green eyes."
+     ],
+     [
+      "gris",
+      "grau",
+      "grey",
+      "Hoy el cielo está gris.",
+      "Heute ist der Himmel grau.",
+      "The sky is grey today."
+     ],
+     [
+      "marrón",
+      "braun",
+      "brown",
+      "Busco unos zapatos marrones.",
+      "Ich suche braune Schuhe.",
+      "I’m looking for brown shoes."
+     ],
+     [
+      "rosa",
+      "rosa",
+      "pink",
+      "Las flores rosa son para mi madre.",
+      "Die rosa Blumen sind für meine Mutter.",
+      "The pink flowers are for my mum."
+     ],
+     [
+      "naranja",
+      "orange",
+      "orange",
+      "Una camiseta naranja.",
+      "Ein orangefarbenes T-Shirt.",
+      "An orange T-shirt."
+     ],
+     [
+      "el color",
+      "die Farbe",
+      "the colour",
+      "¿Cuál es tu color favorito?",
+      "Was ist deine Lieblingsfarbe?",
+      "What’s your favourite colour?"
+     ],
+     [
+      "¿De qué color es?",
+      "Welche Farbe hat es?",
+      "What colour is it?",
+      "¿De qué color es tu coche? – Es azul.",
+      "Welche Farbe hat dein Auto? – Es ist blau.",
+      "What colour is your car? – It’s blue."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "Farben auf **-o** haben vier Formen: *rojo, roja, rojos, rojas*. Farben auf **-e** oder Konsonant nur zwei: *verde, verdes* – *azul, azules*.",
+   {
+    "kasten": [
+     "*rosa* und *naranja* sind eigentlich Nomen (die Rose, die Orange). Deshalb bleiben sie oft unverändert: *los vestidos rosa*. Im Alltag hört man aber auch *rosas* und *naranjas*."
+    ]
+   },
+   "Mit *claro* und *oscuro* bleibt die Farbe unverändert: *una camisa azul claro* – ein hellblaues Hemd."
+  ],
+  "merk_en": [
+   "Colours ending in **-o** have four forms: *rojo, roja, rojos, rojas*. Colours ending in **-e** or a consonant have only two: *verde, verdes* – *azul, azules*.",
+   {
+    "kasten": [
+     "*rosa* and *naranja* are really nouns (the rose, the orange), so they often stay unchanged: *los vestidos rosa*. In everyday speech you’ll also hear *rosas* and *naranjas*."
+    ]
+   },
+   "With *claro* and *oscuro* the colour stays unchanged: *una camisa azul claro* – a light blue shirt."
+  ],
+  "faq_de": [
+   [
+    "Steht die Farbe im Spanischen vor oder hinter dem Nomen?",
+    "Dahinter: *un coche rojo* (ein rotes Auto), nicht *un rojo coche*."
+   ],
+   [
+    "Wie frage ich nach der Farbe?",
+    "*¿De qué color es?* – Welche Farbe hat es? Antwort: *Es verde.*"
+   ],
+   [
+    "Heißt es „marrón“ oder „café“?",
+    "In Spanien *marrón*, in Mexiko und Teilen Lateinamerikas oft *café* – zum Beispiel *ojos cafés* (braune Augen)."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Does the colour go before or after the noun in Spanish?",
+    "After: *un coche rojo* (a red car), not *un rojo coche*."
+   ],
+   [
+    "How do I ask what colour something is?",
+    "*¿De qué color es?* – What colour is it? Answer: *Es verde.*"
+   ],
+   [
+    "Is it “marrón” or “café”?",
+    "*marrón* in Spain; in Mexico and parts of Latin America often *café* – for example *ojos cafés* (brown eyes)."
+   ]
+  ]
+ },
+ {
+  "id": "kleidung",
+  "thema": "kleidung",
+  "niveau": "A1",
+  "ab_de": "2027-02-10",
+  "ab_en": "2027-02-10",
+  "slug_de": "kleidung-auf-spanisch",
+  "slug_en": "clothes-in-spanish",
+  "stichworte_de": [
+   "Kleidung auf Spanisch"
+  ],
+  "stichworte_en": [
+   "clothes in Spanish",
+   "clothing in Spanish"
+  ],
+  "titel_de": "Kleidung auf Spanisch – Wörter und Sätze zum Einkaufen",
+  "titel_en": "Clothes in Spanish – words and phrases for shopping",
+  "seitentitel_de": "Kleidung auf Spanisch: Vokabeln & Sätze",
+  "seitentitel_en": "Clothes in Spanish: Vocabulary and Phrases",
+  "beschreibung_de": "Hose, Jacke, Schuhe: die wichtigsten spanischen Wörter für Kleidung mit Beispielsätzen – und wie du im Laden nach Größe, Farbe und Umkleide fragst.",
+  "beschreibung_en": "Trousers, jacket, shoes: the key Spanish words for clothes with example sentences – plus how to ask about sizes, colours and fitting rooms.",
+  "kurz_de": "Die wichtigsten Kleidungsstücke: *la camiseta* (T-Shirt), *la camisa* (Hemd), *los pantalones* (Hose), *la chaqueta* (Jacke), *el vestido* (Kleid), *los zapatos* (Schuhe). Im Laden fragst du: **¿Tiene esto en otra talla?** (Haben Sie das in einer anderen Größe?) und **¿Dónde están los probadores?** (Wo sind die Umkleiden?).",
+  "kurz_en": "Key clothes: *la camiseta* (T-shirt), *la camisa* (shirt), *los pantalones* (trousers), *la chaqueta* (jacket), *el vestido* (dress), *los zapatos* (shoes). In a shop, ask **¿Tiene esto en otra talla?** (Do you have this in another size?) and **¿Dónde están los probadores?** (Where are the fitting rooms?).",
+  "bild_titel_de": "Kleidung auf Spanisch",
+  "bild_titel_en": "Clothes in Spanish",
+  "bild_unter_de": "La ropa",
+  "bild_unter_en": "La ropa",
+  "bild_alt_de": "Infografik: spanische Wörter für Kleidung mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for clothes with English translation",
+  "intro_de": [
+   "Spanien ist ein Paradies zum Einkaufen – spätestens im Schlussverkauf (*las rebajas*). Mit diesen Wörtern findest du die richtige Größe und kommst mit der Verkäuferin ins Gespräch."
+  ],
+  "intro_en": [
+   "Spain is a shopper’s paradise – especially during the sales (*las rebajas*). With these words you’ll find the right size and chat with the shop assistant."
+  ],
+  "gruppen": [
+   {
+    "de": "Kleidungsstücke",
+    "en": "Clothes",
+    "woerter": [
+     [
+      "la ropa",
+      "die Kleidung",
+      "clothes",
+      "Necesito ropa de verano.",
+      "Ich brauche Sommerkleidung.",
+      "I need summer clothes."
+     ],
+     [
+      "la camiseta",
+      "das T-Shirt",
+      "the T-shirt",
+      "Me llevo esta camiseta blanca.",
+      "Ich nehme dieses weiße T-Shirt.",
+      "I’ll take this white T-shirt."
+     ],
+     [
+      "la camisa",
+      "das Hemd, die Bluse",
+      "the shirt",
+      "Esta camisa es demasiado grande.",
+      "Dieses Hemd ist zu groß.",
+      "This shirt is too big."
+     ],
+     [
+      "los pantalones",
+      "die Hose",
+      "the trousers",
+      "Busco unos pantalones negros.",
+      "Ich suche eine schwarze Hose.",
+      "I’m looking for black trousers."
+     ],
+     [
+      "los vaqueros",
+      "die Jeans",
+      "the jeans",
+      "Siempre llevo vaqueros.",
+      "Ich trage immer Jeans.",
+      "I always wear jeans."
+     ],
+     [
+      "el vestido",
+      "das Kleid",
+      "the dress",
+      "¡Qué vestido tan bonito!",
+      "Was für ein schönes Kleid!",
+      "What a lovely dress!"
+     ],
+     [
+      "la falda",
+      "der Rock",
+      "the skirt",
+      "La falda es demasiado corta.",
+      "Der Rock ist zu kurz.",
+      "The skirt is too short."
+     ],
+     [
+      "la chaqueta",
+      "die Jacke",
+      "the jacket",
+      "Llévate una chaqueta, hace frío.",
+      "Nimm eine Jacke mit, es ist kalt.",
+      "Take a jacket, it’s cold."
+     ],
+     [
+      "el jersey",
+      "der Pullover",
+      "the jumper",
+      "Este jersey es de lana.",
+      "Dieser Pullover ist aus Wolle.",
+      "This jumper is made of wool."
+     ],
+     [
+      "los zapatos",
+      "die Schuhe",
+      "the shoes",
+      "Me duelen los zapatos nuevos.",
+      "Die neuen Schuhe drücken.",
+      "My new shoes hurt."
+     ]
+    ]
+   },
+   {
+    "de": "Im Laden",
+    "en": "In the shop",
+    "woerter": [
+     [
+      "la talla",
+      "die Größe (Kleidung)",
+      "the size",
+      "¿Qué talla tiene? – La M.",
+      "Welche Größe haben Sie? – M.",
+      "What size are you? – Medium."
+     ],
+     [
+      "el número",
+      "die Schuhgröße",
+      "the shoe size",
+      "Calzo el número 39.",
+      "Ich habe Schuhgröße 39.",
+      "I take a size 39."
+     ],
+     [
+      "el probador",
+      "die Umkleidekabine",
+      "the fitting room",
+      "¿Dónde están los probadores?",
+      "Wo sind die Umkleiden?",
+      "Where are the fitting rooms?"
+     ],
+     [
+      "probarse",
+      "anprobieren",
+      "to try on",
+      "¿Me lo puedo probar?",
+      "Kann ich das anprobieren?",
+      "Can I try it on?"
+     ],
+     [
+      "me queda bien / grande",
+      "es passt mir gut / ist zu groß",
+      "it fits / it’s too big",
+      "Me queda un poco grande.",
+      "Es ist mir etwas zu groß.",
+      "It’s a bit big on me."
+     ],
+     [
+      "las rebajas",
+      "der Schlussverkauf",
+      "the sales",
+      "En enero empiezan las rebajas.",
+      "Im Januar beginnt der Schlussverkauf.",
+      "The sales start in January."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "„Tragen“ heißt *llevar*: *Llevo una chaqueta azul.* – Ich trage eine blaue Jacke. Dasselbe Verb heißt auch „mitnehmen“: *Me lo llevo* – Ich nehme es.",
+   {
+    "kasten": [
+     "Hosen, Jeans und Shorts stehen im Spanischen meist im Plural: *los pantalones, los vaqueros*. „Eine Hose“ heißt deshalb oft *unos pantalones*."
+    ]
+   },
+   "Für Kleidung heißt die Größe *la talla*, für Schuhe *el número*. Spanische Schuhgrößen entsprechen den deutschen."
+  ],
+  "merk_en": [
+   "“To wear” is *llevar*: *Llevo una chaqueta azul.* – I’m wearing a blue jacket. The same verb also means “to take”: *Me lo llevo* – I’ll take it.",
+   {
+    "kasten": [
+     "Trousers, jeans and shorts are usually plural in Spanish too: *los pantalones, los vaqueros*. “A pair of trousers” is often *unos pantalones*."
+    ]
+   },
+   "Clothing size is *la talla*, shoe size is *el número*. Spanish shoe sizes follow the European system."
+  ],
+  "faq_de": [
+   [
+    "Wie frage ich nach einer anderen Größe?",
+    "*¿Tiene esto en otra talla?* oder konkreter: *¿Tiene una talla más grande / pequeña?*"
+   ],
+   [
+    "Wann ist in Spanien Schlussverkauf?",
+    "Die großen *rebajas* beginnen traditionell am 7. Januar und Anfang Juli."
+   ],
+   [
+    "Heißt Jacke „chaqueta“ oder „chamarra“?",
+    "In Spanien *chaqueta*, in Mexiko sagt man oft *chamarra*. Beides wird überall verstanden."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do I ask for a different size?",
+    "*¿Tiene esto en otra talla?* or more specifically *¿Tiene una talla más grande / pequeña?*"
+   ],
+   [
+    "When are the sales in Spain?",
+    "The big *rebajas* traditionally start on 7 January and at the beginning of July."
+   ],
+   [
+    "Is a jacket “chaqueta” or “chamarra”?",
+    "*chaqueta* in Spain; in Mexico people often say *chamarra*. Both are understood everywhere."
+   ]
+  ]
+ },
+ {
+  "id": "wetter",
+  "thema": "wetter",
+  "niveau": "A1",
+  "ab_de": "2027-02-17",
+  "ab_en": "2027-02-17",
+  "slug_de": "wetter-auf-spanisch",
+  "slug_en": "weather-in-spanish",
+  "stichworte_de": [
+   "Wetter auf Spanisch",
+   "hace calor"
+  ],
+  "stichworte_en": [
+   "weather in Spanish",
+   "hace calor"
+  ],
+  "titel_de": "Wetter auf Spanisch: hace calor, llueve, está nublado",
+  "titel_en": "Weather in Spanish: hace calor, llueve, está nublado",
+  "seitentitel_de": "Wetter auf Spanisch: Vokabeln mit Beispielen",
+  "seitentitel_en": "Weather in Spanish: Vocabulary with Examples",
+  "beschreibung_de": "Hace sol, llueve, está nublado: so sprichst du auf Spanisch übers Wetter – mit den drei Satzmustern, Jahreszeiten und Beispielsätzen.",
+  "beschreibung_en": "Hace sol, llueve, está nublado: how to talk about the weather in Spanish – with the three sentence patterns, seasons and example sentences.",
+  "kurz_de": "Nach dem Wetter fragst du mit **¿Qué tiempo hace?**. Die Antworten folgen drei Mustern: **hace** + Nomen (*hace sol, hace calor, hace frío*), Verben wie **llueve** (es regnet) und **nieva** (es schneit), und **está** + Adjektiv (*está nublado* – es ist bewölkt).",
+  "kurz_en": "Ask about the weather with **¿Qué tiempo hace?**. Answers follow three patterns: **hace** + noun (*hace sol, hace calor, hace frío*), verbs like **llueve** (it’s raining) and **nieva** (it’s snowing), and **está** + adjective (*está nublado* – it’s cloudy).",
+  "bild_titel_de": "Wetter auf Spanisch",
+  "bild_titel_en": "Weather in Spanish",
+  "bild_unter_de": "¿Qué tiempo hace?",
+  "bild_unter_en": "¿Qué tiempo hace?",
+  "bild_alt_de": "Infografik: spanische Wetter-Ausdrücke mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish weather expressions with English translation",
+  "intro_de": [
+   "Übers Wetter redet man überall – auch in Spanien, wo es im Sommer erstaunlich viel Gesprächsstoff gibt. Das Besondere: Spanisch sagt nicht „es ist warm“, sondern „es macht Wärme“."
+  ],
+  "intro_en": [
+   "Everyone talks about the weather – Spaniards included. The twist: Spanish doesn’t say “it is hot” but “it makes heat”."
+  ],
+  "gruppen": [
+   {
+    "de": "hace …",
+    "en": "hace …",
+    "woerter": [
+     [
+      "¿Qué tiempo hace?",
+      "Wie ist das Wetter?",
+      "What’s the weather like?",
+      "¿Qué tiempo hace en Madrid?",
+      "Wie ist das Wetter in Madrid?",
+      "What’s the weather like in Madrid?"
+     ],
+     [
+      "hace sol",
+      "die Sonne scheint",
+      "it’s sunny",
+      "Hoy hace sol.",
+      "Heute scheint die Sonne.",
+      "It’s sunny today."
+     ],
+     [
+      "hace calor",
+      "es ist heiß",
+      "it’s hot",
+      "En agosto hace mucho calor.",
+      "Im August ist es sehr heiß.",
+      "It’s very hot in August."
+     ],
+     [
+      "hace frío",
+      "es ist kalt",
+      "it’s cold",
+      "Hace frío, ponte el abrigo.",
+      "Es ist kalt, zieh den Mantel an.",
+      "It’s cold, put your coat on."
+     ],
+     [
+      "hace viento",
+      "es ist windig",
+      "it’s windy",
+      "En la playa hace viento.",
+      "Am Strand ist es windig.",
+      "It’s windy on the beach."
+     ],
+     [
+      "hace buen tiempo",
+      "das Wetter ist schön",
+      "the weather is nice",
+      "Mañana hace buen tiempo.",
+      "Morgen ist schönes Wetter.",
+      "The weather will be nice tomorrow."
+     ],
+     [
+      "hace mal tiempo",
+      "das Wetter ist schlecht",
+      "the weather is bad",
+      "Hace mal tiempo, nos quedamos en casa.",
+      "Das Wetter ist schlecht, wir bleiben zu Hause.",
+      "The weather’s bad, we’re staying in."
+     ]
+    ]
+   },
+   {
+    "de": "Regen, Schnee und Wolken",
+    "en": "Rain, snow and clouds",
+    "woerter": [
+     [
+      "llueve",
+      "es regnet",
+      "it’s raining",
+      "Llueve mucho en Galicia.",
+      "In Galicien regnet es viel.",
+      "It rains a lot in Galicia."
+     ],
+     [
+      "la lluvia",
+      "der Regen",
+      "the rain",
+      "Me gusta el ruido de la lluvia.",
+      "Ich mag das Geräusch des Regens.",
+      "I like the sound of the rain."
+     ],
+     [
+      "nieva",
+      "es schneit",
+      "it’s snowing",
+      "En Sierra Nevada nieva en invierno.",
+      "In der Sierra Nevada schneit es im Winter.",
+      "It snows in the Sierra Nevada in winter."
+     ],
+     [
+      "está nublado",
+      "es ist bewölkt",
+      "it’s cloudy",
+      "Está nublado pero no llueve.",
+      "Es ist bewölkt, aber es regnet nicht.",
+      "It’s cloudy but not raining."
+     ],
+     [
+      "la tormenta",
+      "das Gewitter",
+      "the storm",
+      "Esta noche hay tormenta.",
+      "Heute Nacht gibt es ein Gewitter.",
+      "There’s a storm tonight."
+     ],
+     [
+      "los grados",
+      "die Grad",
+      "degrees",
+      "Estamos a treinta grados.",
+      "Es hat dreißig Grad.",
+      "It’s thirty degrees."
+     ],
+     [
+      "la primavera / el verano",
+      "der Frühling / der Sommer",
+      "spring / summer",
+      "En primavera hace buen tiempo.",
+      "Im Frühling ist das Wetter schön.",
+      "The weather is nice in spring."
+     ],
+     [
+      "el otoño / el invierno",
+      "der Herbst / der Winter",
+      "autumn / winter",
+      "En invierno hace frío en Burgos.",
+      "Im Winter ist es in Burgos kalt.",
+      "It’s cold in Burgos in winter."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*hace* + Nomen ist das häufigste Muster. Weil *calor* und *frío* Nomen sind, steigert man mit *mucho*: *hace mucho calor* – nicht *muy calor*.",
+   {
+    "kasten": [
+     "Vorsicht mit Menschen: *Tengo calor* heißt „mir ist heiß“. *Estoy caliente* bedeutet etwas ganz anderes – das sagst du besser nicht."
+    ]
+   },
+   "Temperaturen: *Estamos a 25 grados* oder *Hace 25 grados*. Minusgrade: *Estamos a dos bajo cero*."
+  ],
+  "merk_en": [
+   "*hace* + noun is the most common pattern. Because *calor* and *frío* are nouns, you intensify with *mucho*: *hace mucho calor* – not *muy calor*.",
+   {
+    "kasten": [
+     "Careful with people: *Tengo calor* means “I’m hot”. *Estoy caliente* means something rather different – best avoided."
+    ]
+   },
+   "Temperatures: *Estamos a 25 grados* or *Hace 25 grados*. Below zero: *Estamos a dos bajo cero*."
+  ],
+  "faq_de": [
+   [
+    "Wie sagt man „Es ist heiß“ auf Spanisch?",
+    "*Hace calor* (das Wetter) oder *Tengo calor* (mir ist heiß)."
+   ],
+   [
+    "Warum heißt es „hace frío“ und nicht „es frío“?",
+    "Spanisch beschreibt Wetter mit *hacer* (machen): wörtlich „es macht Kälte“. *Es frío* sagt man über Dinge oder Menschen (*Él es frío* – er ist kühl, distanziert)."
+   ],
+   [
+    "Was ist der Unterschied zwischen „llueve“ und „está lloviendo“?",
+    "*llueve* kann allgemein (es regnet oft) oder jetzt gemeint sein, *está lloviendo* betont: es regnet gerade."
+   ]
+  ],
+  "faq_en": [
+   [
+    "How do you say “It’s hot” in Spanish?",
+    "*Hace calor* (the weather) or *Tengo calor* (I feel hot)."
+   ],
+   [
+    "Why “hace frío” and not “es frío”?",
+    "Spanish describes weather with *hacer* (to make): literally “it makes cold”. *Es frío* describes things or people (*Él es frío* – he’s cold, distant)."
+   ],
+   [
+    "What’s the difference between “llueve” and “está lloviendo”?",
+    "*llueve* can be general (it rains a lot) or now; *está lloviendo* stresses that it’s raining right now."
+   ]
+  ]
+ },
+ {
+  "id": "wohnung",
+  "thema": "wohnen",
+  "niveau": "A1",
+  "ab_de": "2027-02-24",
+  "ab_en": "2027-02-24",
+  "slug_de": "wohnung-und-moebel-auf-spanisch",
+  "slug_en": "house-and-furniture-in-spanish",
+  "stichworte_de": [
+   "Wohnung auf Spanisch",
+   "Möbel auf Spanisch"
+  ],
+  "stichworte_en": [
+   "house in Spanish",
+   "furniture in Spanish"
+  ],
+  "titel_de": "Wohnung und Möbel auf Spanisch – Zimmer, Möbel, Beispielsätze",
+  "titel_en": "House and furniture in Spanish – rooms, furniture, example sentences",
+  "seitentitel_de": "Wohnung & Möbel auf Spanisch: Vokabeln",
+  "seitentitel_en": "House and Furniture in Spanish: Vocabulary",
+  "beschreibung_de": "Küche, Bad, Schlafzimmer, Sofa: die spanischen Wörter für Zimmer und Möbel mit Artikel und Beispielsätzen – praktisch für Ferienwohnung und Umzug.",
+  "beschreibung_en": "Kitchen, bathroom, bedroom, sofa: the Spanish words for rooms and furniture with articles and example sentences – handy for holiday rentals and moving.",
+  "kurz_de": "Die Zimmer: *la cocina* (Küche), *el baño* (Bad), *el salón* (Wohnzimmer), *el dormitorio* (Schlafzimmer). Die Möbel: *la cama* (Bett), *la mesa* (Tisch), *la silla* (Stuhl), *el sofá* (Sofa), *el armario* (Schrank). Eine Wohnung heißt in Spanien **el piso**, in Lateinamerika meist **el departamento** oder **el apartamento**.",
+  "kurz_en": "Rooms: *la cocina* (kitchen), *el baño* (bathroom), *el salón* (living room), *el dormitorio* (bedroom). Furniture: *la cama* (bed), *la mesa* (table), *la silla* (chair), *el sofá* (sofa), *el armario* (wardrobe). A flat is **el piso** in Spain and usually **el departamento** or **el apartamento** in Latin America.",
+  "bild_titel_de": "Wohnung auf Spanisch",
+  "bild_titel_en": "Home in Spanish",
+  "bild_unter_de": "Zimmer und Möbel",
+  "bild_unter_en": "Rooms and furniture",
+  "bild_alt_de": "Infografik: spanische Wörter für Zimmer und Möbel mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish words for rooms and furniture with English translation",
+  "intro_de": [
+   "Ob Ferienwohnung, WG-Suche oder Umzug nach Spanien: Diese Wörter brauchst du, sobald du über dein Zuhause sprichst – oder dem Vermieter erklärst, dass die Dusche kaputt ist."
+  ],
+  "intro_en": [
+   "Holiday rental, flat-hunting or moving to Spain: you need these words as soon as you talk about your home – or tell the landlord the shower is broken."
+  ],
+  "gruppen": [
+   {
+    "de": "Die Zimmer",
+    "en": "Rooms",
+    "woerter": [
+     [
+      "el piso",
+      "die Wohnung",
+      "the flat",
+      "Vivimos en un piso pequeño.",
+      "Wir wohnen in einer kleinen Wohnung.",
+      "We live in a small flat."
+     ],
+     [
+      "la casa",
+      "das Haus, das Zuhause",
+      "the house, home",
+      "Estoy en casa.",
+      "Ich bin zu Hause.",
+      "I’m at home."
+     ],
+     [
+      "la cocina",
+      "die Küche",
+      "the kitchen",
+      "La cocina es muy luminosa.",
+      "Die Küche ist sehr hell.",
+      "The kitchen is very bright."
+     ],
+     [
+      "el salón",
+      "das Wohnzimmer",
+      "the living room",
+      "Vemos la tele en el salón.",
+      "Wir sehen im Wohnzimmer fern.",
+      "We watch TV in the living room."
+     ],
+     [
+      "el dormitorio",
+      "das Schlafzimmer",
+      "the bedroom",
+      "El piso tiene dos dormitorios.",
+      "Die Wohnung hat zwei Schlafzimmer.",
+      "The flat has two bedrooms."
+     ],
+     [
+      "el baño",
+      "das Bad",
+      "the bathroom",
+      "¿Dónde está el baño?",
+      "Wo ist das Bad?",
+      "Where’s the bathroom?"
+     ],
+     [
+      "el balcón",
+      "der Balkon",
+      "the balcony",
+      "Desayunamos en el balcón.",
+      "Wir frühstücken auf dem Balkon.",
+      "We have breakfast on the balcony."
+     ],
+     [
+      "la terraza",
+      "die Terrasse, Dachterrasse",
+      "the terrace",
+      "La terraza tiene vistas al mar.",
+      "Die Terrasse hat Meerblick.",
+      "The terrace has a sea view."
+     ]
+    ]
+   },
+   {
+    "de": "Die Möbel",
+    "en": "Furniture",
+    "woerter": [
+     [
+      "los muebles",
+      "die Möbel",
+      "the furniture",
+      "El piso se alquila con muebles.",
+      "Die Wohnung wird möbliert vermietet.",
+      "The flat is rented furnished."
+     ],
+     [
+      "la cama",
+      "das Bett",
+      "the bed",
+      "La cama es muy cómoda.",
+      "Das Bett ist sehr bequem.",
+      "The bed is very comfortable."
+     ],
+     [
+      "la mesa",
+      "der Tisch",
+      "the table",
+      "Pon los platos en la mesa.",
+      "Stell die Teller auf den Tisch.",
+      "Put the plates on the table."
+     ],
+     [
+      "la silla",
+      "der Stuhl",
+      "the chair",
+      "Faltan dos sillas.",
+      "Es fehlen zwei Stühle.",
+      "We’re two chairs short."
+     ],
+     [
+      "el sofá",
+      "das Sofa",
+      "the sofa",
+      "El gato duerme en el sofá.",
+      "Die Katze schläft auf dem Sofa.",
+      "The cat is asleep on the sofa."
+     ],
+     [
+      "el armario",
+      "der Schrank",
+      "the wardrobe",
+      "La ropa está en el armario.",
+      "Die Kleidung ist im Schrank.",
+      "The clothes are in the wardrobe."
+     ],
+     [
+      "la nevera",
+      "der Kühlschrank",
+      "the fridge",
+      "La nevera está vacía.",
+      "Der Kühlschrank ist leer.",
+      "The fridge is empty."
+     ],
+     [
+      "la ducha",
+      "die Dusche",
+      "the shower",
+      "La ducha no funciona.",
+      "Die Dusche funktioniert nicht.",
+      "The shower isn’t working."
+     ]
+    ]
+   }
+  ],
+  "merk_de": [
+   "*en casa* (ohne Artikel) heißt „zu Hause“, *a casa* „nach Hause“: *Me voy a casa.* – Ich gehe nach Hause.",
+   {
+    "kasten": [
+     "Wenn etwas kaputt ist: *no funciona* (funktioniert nicht) oder *está roto / rota* (ist kaputt). Damit kommst du bei jedem Vermieter weiter."
+    ]
+   },
+   "Ferienwohnung heißt *el apartamento turístico*, Mieten *alquilar*: *Alquilamos un apartamento en Málaga.*"
+  ],
+  "merk_en": [
+   "*en casa* (no article) means “at home”, *a casa* “home” as a direction: *Me voy a casa.* – I’m going home.",
+   {
+    "kasten": [
+     "When something is broken: *no funciona* (doesn’t work) or *está roto / rota* (is broken). That gets you through any conversation with a landlord."
+    ]
+   },
+   "A holiday flat is *el apartamento turístico*, to rent is *alquilar*: *Alquilamos un apartamento en Málaga.*"
+  ],
+  "faq_de": [
+   [
+    "Heißt Wohnung „piso“ oder „apartamento“?",
+    "In Spanien meist *piso*, *apartamento* eher für kleine oder Ferienwohnungen. In Lateinamerika *departamento* oder *apartamento*."
+   ],
+   [
+    "Wie sage ich „zu Hause“?",
+    "*en casa*: *Estoy en casa.* Ohne Artikel und ohne *mi*."
+   ],
+   [
+    "Heißt Kühlschrank „nevera“ oder „refrigerador“?",
+    "In Spanien *la nevera*, in vielen Ländern Lateinamerikas *el refrigerador* oder *el refri*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Is a flat “piso” or “apartamento”?",
+    "In Spain usually *piso*; *apartamento* is more for small or holiday flats. In Latin America *departamento* or *apartamento*."
+   ],
+   [
+    "How do I say “at home”?",
+    "*en casa*: *Estoy en casa.* No article and no *mi*."
+   ],
+   [
+    "Is a fridge “nevera” or “refrigerador”?",
+    "*la nevera* in Spain; *el refrigerador* or *el refri* in many Latin American countries."
+   ]
+  ]
  }
 ]

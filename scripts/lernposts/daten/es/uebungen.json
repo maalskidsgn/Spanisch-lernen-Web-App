@@ -2148,5 +2148,1436 @@
     "In correct Spanish, yes: *¿…?* Many native speakers skip it in chats."
    ]
   ]
+ },
+ {
+  "id": "unregelmaessig-1",
+  "thema": "verben",
+  "niveau": "A1",
+  "ab_de": "2027-02-05",
+  "ab_en": "2027-02-05",
+  "slug_de": "unregelmaessige-verben-spanisch-uebung",
+  "slug_en": "spanish-irregular-verbs-exercise",
+  "stichworte_de": [
+   "unregelmäßige Verben",
+   "unregelmäßigen Verben"
+  ],
+  "stichworte_en": [
+   "irregular verbs",
+   "Spanish irregular verbs"
+  ],
+  "titel_de": "Unregelmäßige Verben im Präsens: Übung mit 12 Sätzen",
+  "titel_en": "Spanish irregular verbs in the present: exercise with 12 sentences",
+  "kurz_titel_de": "unregelmäßige Verben",
+  "kurz_titel_en": "irregular verbs",
+  "seitentitel_de": "Unregelmäßige Verben Spanisch Präsens – Übung",
+  "seitentitel_en": "Spanish Irregular Verbs Present Tense Exercise",
+  "beschreibung_de": "ir, hacer, poder, querer, salir: die wichtigsten unregelmäßigen spanischen Verben im Präsens, ihre drei Muster und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "Ir, hacer, poder, querer, salir: the key irregular Spanish verbs in the present tense, their three patterns and 12 practice sentences with answers.",
+  "kurz_de": "Die meisten unregelmäßigen Verben folgen drei Mustern: **e → ie** (*querer → quiero*), **o → ue** (*poder → puedo*) und **-go in der ich-Form** (*hacer → hago, salir → salgo, poner → pongo*). Ganz unregelmäßig sind **ir** (*voy, vas, va*), **ser** und **estar**. *nosotros* und *vosotros* bleiben fast immer regelmäßig.",
+  "kurz_en": "Most irregular verbs follow three patterns: **e → ie** (*querer → quiero*), **o → ue** (*poder → puedo*) and **-go in the yo-form** (*hacer → hago, salir → salgo, poner → pongo*). Fully irregular are **ir** (*voy, vas, va*), **ser** and **estar**. *nosotros* and *vosotros* almost always stay regular.",
+  "bild_titel_de": "Unregelmäßige Verben",
+  "bild_titel_en": "Irregular verbs",
+  "bild_unter_de": "Die drei Muster im Präsens",
+  "bild_unter_en": "The three patterns in the present",
+  "bild_alt_de": "Infografik: unregelmäßige spanische Verben im Präsens mit ihren Mustern",
+  "bild_alt_en": "Infographic: Spanish irregular verbs in the present tense and their patterns",
+  "tafel_de": [
+   [
+    "e → ie",
+    "quiero, quieres"
+   ],
+   [
+    "o → ue",
+    "puedo, puedes"
+   ],
+   [
+    "e → i",
+    "pido, pides"
+   ],
+   [
+    "ich-Form -go",
+    "hago, salgo, pongo"
+   ],
+   [
+    "gehen",
+    "voy, vas, va"
+   ],
+   [
+    "sagen",
+    "digo, dices"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "e → ie",
+    "quiero, quieres"
+   ],
+   [
+    "o → ue",
+    "puedo, puedes"
+   ],
+   [
+    "e → i",
+    "pido, pides"
+   ],
+   [
+    "yo-form -go",
+    "hago, salgo, pongo"
+   ],
+   [
+    "to go",
+    "voy, vas, va"
+   ],
+   [
+    "to say",
+    "digo, dices"
+   ]
+  ],
+  "intro_de": [
+   "Die häufigsten Verben sind fast alle unregelmäßig – ausgerechnet. Aber sie sind es nicht zufällig: Wer die drei Muster kennt, kann die meisten Formen ableiten."
+  ],
+  "intro_en": [
+   "The most common verbs are nearly all irregular – of course. But not randomly: know the three patterns and you can work out most forms."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "querer (e→ie)",
+     "poder (o→ue)",
+     "hacer (-go)",
+     "ir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*quiero*",
+      "*puedo*",
+      "*hago*",
+      "*voy*"
+     ],
+     [
+      "tú",
+      "*quieres*",
+      "*puedes*",
+      "*haces*",
+      "*vas*"
+     ],
+     [
+      "él / ella",
+      "*quiere*",
+      "*puede*",
+      "*hace*",
+      "*va*"
+     ],
+     [
+      "nosotros",
+      "*queremos*",
+      "*podemos*",
+      "*hacemos*",
+      "*vamos*"
+     ],
+     [
+      "vosotros",
+      "*queréis*",
+      "*podéis*",
+      "*hacéis*",
+      "*vais*"
+     ],
+     [
+      "ellos",
+      "*quieren*",
+      "*pueden*",
+      "*hacen*",
+      "*van*"
+     ]
+    ]
+   },
+   "Der Vokalwechsel passiert nur in der betonten Silbe – deshalb bleiben *nosotros* und *vosotros* regelmäßig (*queremos, podemos*)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "querer (e→ie)",
+     "poder (o→ue)",
+     "hacer (-go)",
+     "ir"
+    ],
+    "tabelle": [
+     [
+      "yo",
+      "*quiero*",
+      "*puedo*",
+      "*hago*",
+      "*voy*"
+     ],
+     [
+      "tú",
+      "*quieres*",
+      "*puedes*",
+      "*haces*",
+      "*vas*"
+     ],
+     [
+      "él / ella",
+      "*quiere*",
+      "*puede*",
+      "*hace*",
+      "*va*"
+     ],
+     [
+      "nosotros",
+      "*queremos*",
+      "*podemos*",
+      "*hacemos*",
+      "*vamos*"
+     ],
+     [
+      "vosotros",
+      "*queréis*",
+      "*podéis*",
+      "*hacéis*",
+      "*vais*"
+     ],
+     [
+      "ellos",
+      "*quieren*",
+      "*pueden*",
+      "*hacen*",
+      "*van*"
+     ]
+    ]
+   },
+   "The vowel change only happens in the stressed syllable – that’s why *nosotros* and *vosotros* stay regular (*queremos, podemos*)."
+  ],
+  "aufgabe_de": "Wähle die richtige Verbform. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the correct verb form, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Yo ___ un café. (querer)",
+    "loesung": "quiero",
+    "optionen": [
+     "quero",
+     "quiero",
+     "queremos"
+    ],
+    "de": "Ich möchte einen Kaffee.",
+    "en": "I’d like a coffee.",
+    "warum_de": "e → ie in der betonten Silbe: *quiero*.",
+    "warum_en": "e → ie in the stressed syllable: *quiero*."
+   },
+   {
+    "satz": "¿___ ayudarme? (poder, tú)",
+    "loesung": "Puedes",
+    "optionen": [
+     "Podes",
+     "Puedes",
+     "Puede"
+    ],
+    "de": "Kannst du mir helfen?",
+    "en": "Can you help me?",
+    "warum_de": "o → ue: *puedes*.",
+    "warum_en": "o → ue: *puedes*."
+   },
+   {
+    "satz": "Los sábados ___ deporte. (hacer, yo)",
+    "loesung": "hago",
+    "optionen": [
+     "hago",
+     "haco",
+     "hace"
+    ],
+    "de": "Samstags mache ich Sport.",
+    "en": "I do sport on Saturdays.",
+    "warum_de": "*hacer* hat in der ich-Form *-go*: *hago*.",
+    "warum_en": "*hacer* has *-go* in the yo-form: *hago*."
+   },
+   {
+    "satz": "Mañana ___ a Sevilla. (ir, nosotros)",
+    "loesung": "vamos",
+    "optionen": [
+     "imos",
+     "vamos",
+     "van"
+    ],
+    "de": "Morgen fahren wir nach Sevilla.",
+    "en": "We’re going to Seville tomorrow.",
+    "warum_de": "*ir* ist ganz unregelmäßig: *voy, vas, va, vamos, vais, van*.",
+    "warum_en": "*ir* is fully irregular: *voy, vas, va, vamos, vais, van*."
+   },
+   {
+    "satz": "¿A qué hora ___ de casa? (salir, tú)",
+    "loesung": "sales",
+    "optionen": [
+     "salgas",
+     "sales",
+     "salgo"
+    ],
+    "de": "Um wie viel Uhr gehst du aus dem Haus?",
+    "en": "What time do you leave home?",
+    "warum_de": "Nur die ich-Form ist unregelmäßig (*salgo*), sonst regelmäßig: *sales*.",
+    "warum_en": "Only the yo-form is irregular (*salgo*); otherwise regular: *sales*."
+   },
+   {
+    "satz": "Mi hermano ___ ocho horas. (dormir)",
+    "loesung": "duerme",
+    "optionen": [
+     "dorme",
+     "duerme",
+     "dormimos"
+    ],
+    "de": "Mein Bruder schläft acht Stunden.",
+    "en": "My brother sleeps eight hours.",
+    "warum_de": "o → ue: *duerme*.",
+    "warum_en": "o → ue: *duerme*."
+   },
+   {
+    "satz": "Nosotros ___ ir al cine. (querer)",
+    "loesung": "queremos",
+    "optionen": [
+     "queremos",
+     "quieremos",
+     "quieren"
+    ],
+    "de": "Wir wollen ins Kino gehen.",
+    "en": "We want to go to the cinema.",
+    "warum_de": "Bei *nosotros* kein Vokalwechsel: *queremos*.",
+    "warum_en": "No vowel change with *nosotros*: *queremos*."
+   },
+   {
+    "satz": "Yo siempre ___ la verdad. (decir)",
+    "loesung": "digo",
+    "optionen": [
+     "deco",
+     "digo",
+     "dice"
+    ],
+    "de": "Ich sage immer die Wahrheit.",
+    "en": "I always tell the truth.",
+    "warum_de": "*decir*: *-go* und e → i: *digo, dices, dice*.",
+    "warum_en": "*decir*: *-go* plus e → i: *digo, dices, dice*."
+   },
+   {
+    "satz": "La clase ___ a las nueve. (empezar)",
+    "loesung": "empieza",
+    "optionen": [
+     "empeza",
+     "empieza",
+     "empiezan"
+    ],
+    "de": "Der Unterricht beginnt um neun.",
+    "en": "The class starts at nine.",
+    "warum_de": "e → ie: *empieza*.",
+    "warum_en": "e → ie: *empieza*."
+   },
+   {
+    "satz": "¿Dónde ___ las llaves? (poner, yo)",
+    "loesung": "pongo",
+    "optionen": [
+     "pono",
+     "pongo",
+     "pone"
+    ],
+    "de": "Wo lege ich die Schlüssel hin?",
+    "en": "Where do I put the keys?",
+    "warum_de": "*poner* hat in der ich-Form *-go*: *pongo*.",
+    "warum_en": "*poner* has *-go* in the yo-form: *pongo*."
+   },
+   {
+    "satz": "Ellos ___ paella en el restaurante. (pedir)",
+    "loesung": "piden",
+    "optionen": [
+     "peden",
+     "piden",
+     "pidemos"
+    ],
+    "de": "Sie bestellen im Restaurant Paella.",
+    "en": "They order paella at the restaurant.",
+    "warum_de": "e → i: *piden*.",
+    "warum_en": "e → i: *piden*."
+   },
+   {
+    "satz": "Mis amigos ___ a la fiesta. (venir)",
+    "loesung": "vienen",
+    "optionen": [
+     "venen",
+     "vienen",
+     "vengo"
+    ],
+    "de": "Meine Freunde kommen zur Party.",
+    "en": "My friends are coming to the party.",
+    "warum_de": "*venir*: *vengo* (ich), sonst e → ie: *vienen*.",
+    "warum_en": "*venir*: *vengo* (I), otherwise e → ie: *vienen*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Welche spanischen Verben sind unregelmäßig?",
+    "Vor allem die häufigsten: *ser, estar, ir, tener, hacer, poder, querer, decir, venir, salir, poner*. Viele folgen aber festen Mustern."
+   ],
+   [
+    "Warum ist „nosotros“ bei unregelmäßigen Verben oft regelmäßig?",
+    "Der Vokalwechsel (e → ie, o → ue) passiert nur in der betonten Silbe. Bei *queremos* liegt die Betonung auf der Endung – also kein Wechsel."
+   ],
+   [
+    "Wie lerne ich unregelmäßige Verben am besten?",
+    "In Sätzen und nach Mustern, nicht als Einzelformen. Wer *quiero* sicher kann, leitet *pienso, empiezo, prefiero* fast von selbst ab."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Which Spanish verbs are irregular?",
+    "Mostly the most common ones: *ser, estar, ir, tener, hacer, poder, querer, decir, venir, salir, poner*. Many follow fixed patterns, though."
+   ],
+   [
+    "Why is “nosotros” often regular in irregular verbs?",
+    "The vowel change (e → ie, o → ue) only happens in the stressed syllable. In *queremos* the stress falls on the ending – so no change."
+   ],
+   [
+    "What’s the best way to learn irregular verbs?",
+    "In sentences and by pattern, not as isolated forms. Once *quiero* is automatic, *pienso, empiezo, prefiero* follow almost by themselves."
+   ]
+  ]
+ },
+ {
+  "id": "adjektive-1",
+  "thema": "adjektive",
+  "niveau": "A1",
+  "ab_de": "2027-02-12",
+  "ab_en": "2027-02-12",
+  "slug_de": "spanische-adjektive-uebung",
+  "slug_en": "spanish-adjective-agreement-exercise",
+  "stichworte_de": [
+   "Adjektive",
+   "spanischen Adjektive"
+  ],
+  "stichworte_en": [
+   "adjective agreement",
+   "Spanish adjectives"
+  ],
+  "titel_de": "Spanische Adjektive angleichen: Übung mit 12 Sätzen",
+  "titel_en": "Spanish adjective agreement: exercise with 12 sentences",
+  "kurz_titel_de": "Adjektive",
+  "kurz_titel_en": "adjectives",
+  "seitentitel_de": "Spanische Adjektive Übung: bonito, bonita, bonitos",
+  "seitentitel_en": "Spanish Adjective Agreement Exercise with Answers",
+  "beschreibung_de": "bonito, bonita, bonitos, bonitas: wie sich spanische Adjektive an Geschlecht und Zahl anpassen, wo sie stehen – und 12 Übungssätze mit Lösungen.",
+  "beschreibung_en": "Bonito, bonita, bonitos, bonitas: how Spanish adjectives agree in gender and number, where they go – and 12 practice sentences with answers.",
+  "kurz_de": "Spanische Adjektive passen sich an das Nomen an: **-o** wird bei weiblichen Wörtern zu **-a** (*un chico alto, una chica alta*), im Plural kommt **-s** dazu (*altos, altas*). Adjektive auf **-e** oder Konsonant haben keine weibliche Form (*grande, fácil*), im Plural **-es** nach Konsonant (*fáciles*). Meist steht das Adjektiv **hinter** dem Nomen.",
+  "kurz_en": "Spanish adjectives agree with the noun: **-o** becomes **-a** for feminine nouns (*un chico alto, una chica alta*), and the plural adds **-s** (*altos, altas*). Adjectives ending in **-e** or a consonant have no feminine form (*grande, fácil*); after a consonant the plural is **-es** (*fáciles*). The adjective usually goes **after** the noun.",
+  "bild_titel_de": "Adjektive angleichen",
+  "bild_titel_en": "Adjective agreement",
+  "bild_unter_de": "Geschlecht und Zahl",
+  "bild_unter_en": "Gender and number",
+  "bild_alt_de": "Infografik: spanische Adjektive in männlicher, weiblicher und Pluralform",
+  "bild_alt_en": "Infographic: Spanish adjectives in masculine, feminine and plural forms",
+  "tafel_de": [
+   [
+    "männlich",
+    "un piso bonito"
+   ],
+   [
+    "weiblich",
+    "una casa bonita"
+   ],
+   [
+    "männlich Plural",
+    "unos pisos bonitos"
+   ],
+   [
+    "weiblich Plural",
+    "unas casas bonitas"
+   ],
+   [
+    "auf -e",
+    "un coche grande"
+   ],
+   [
+    "auf Konsonant",
+    "unos ejercicios fáciles"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "masculine",
+    "un piso bonito"
+   ],
+   [
+    "feminine",
+    "una casa bonita"
+   ],
+   [
+    "masculine plural",
+    "unos pisos bonitos"
+   ],
+   [
+    "feminine plural",
+    "unas casas bonitas"
+   ],
+   [
+    "ending in -e",
+    "un coche grande"
+   ],
+   [
+    "ending in a consonant",
+    "unos ejercicios fáciles"
+   ]
+  ],
+  "intro_de": [
+   "Im Deutschen ändert sich die Adjektivendung nach Fall und Artikel. Im Spanischen nur nach zwei Dingen: Ist das Nomen männlich oder weiblich – und Singular oder Plural?"
+  ],
+  "intro_en": [
+   "In Spanish, an adjective only changes for two things: is the noun masculine or feminine – and singular or plural?"
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "Endung",
+     "männlich",
+     "weiblich",
+     "Plural"
+    ],
+    "tabelle": [
+     [
+      "-o",
+      "*alto*",
+      "*alta*",
+      "*altos / altas*"
+     ],
+     [
+      "-e",
+      "*grande*",
+      "*grande*",
+      "*grandes*"
+     ],
+     [
+      "Konsonant",
+      "*fácil*",
+      "*fácil*",
+      "*fáciles*"
+     ],
+     [
+      "-or / Nationalität",
+      "*trabajador, español*",
+      "*trabajadora, española*",
+      "*trabajadores, españolas*"
+     ]
+    ]
+   },
+   "Ausnahme: Nationalitäten und Adjektive auf *-or* bekommen ein *-a*, obwohl sie auf Konsonant enden: *una mujer española*, *una chica trabajadora*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "Ending",
+     "masculine",
+     "feminine",
+     "plural"
+    ],
+    "tabelle": [
+     [
+      "-o",
+      "*alto*",
+      "*alta*",
+      "*altos / altas*"
+     ],
+     [
+      "-e",
+      "*grande*",
+      "*grande*",
+      "*grandes*"
+     ],
+     [
+      "consonant",
+      "*fácil*",
+      "*fácil*",
+      "*fáciles*"
+     ],
+     [
+      "-or / nationality",
+      "*trabajador, español*",
+      "*trabajadora, española*",
+      "*trabajadores, españolas*"
+     ]
+    ]
+   },
+   "Exception: nationalities and adjectives in *-or* add *-a* even though they end in a consonant: *una mujer española*, *una chica trabajadora*."
+  ],
+  "aufgabe_de": "Wähle die passende Form des Adjektivs. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right form of the adjective, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "Vivo en una casa ___.",
+    "loesung": "pequeña",
+    "optionen": [
+     "pequeño",
+     "pequeña",
+     "pequeños"
+    ],
+    "de": "Ich wohne in einem kleinen Haus.",
+    "en": "I live in a small house.",
+    "warum_de": "*casa* ist weiblich Singular → *pequeña*.",
+    "warum_en": "*casa* is feminine singular → *pequeña*."
+   },
+   {
+    "satz": "Tengo dos hermanos ___.",
+    "loesung": "altos",
+    "optionen": [
+     "alto",
+     "altos",
+     "altas"
+    ],
+    "de": "Ich habe zwei große Brüder.",
+    "en": "I have two tall brothers.",
+    "warum_de": "*hermanos* ist männlich Plural → *altos*.",
+    "warum_en": "*hermanos* is masculine plural → *altos*."
+   },
+   {
+    "satz": "Es una ciudad muy ___.",
+    "loesung": "grande",
+    "optionen": [
+     "grando",
+     "granda",
+     "grande"
+    ],
+    "de": "Es ist eine sehr große Stadt.",
+    "en": "It’s a very big city.",
+    "warum_de": "Adjektive auf *-e* haben keine weibliche Form: *grande*.",
+    "warum_en": "Adjectives in *-e* have no feminine form: *grande*."
+   },
+   {
+    "satz": "Las preguntas son ___.",
+    "loesung": "fáciles",
+    "optionen": [
+     "fácil",
+     "fáciles",
+     "fácils"
+    ],
+    "de": "Die Fragen sind leicht.",
+    "en": "The questions are easy.",
+    "warum_de": "Konsonant + *-es* im Plural: *fáciles*.",
+    "warum_en": "Consonant + *-es* in the plural: *fáciles*."
+   },
+   {
+    "satz": "Mi amiga es ___.",
+    "loesung": "española",
+    "optionen": [
+     "español",
+     "española",
+     "españolo"
+    ],
+    "de": "Meine Freundin ist Spanierin.",
+    "en": "My friend is Spanish.",
+    "warum_de": "Nationalitäten bekommen ein *-a*: *española*.",
+    "warum_en": "Nationalities add *-a*: *española*."
+   },
+   {
+    "satz": "Compramos unas manzanas ___.",
+    "loesung": "rojas",
+    "optionen": [
+     "rojo",
+     "rojos",
+     "rojas"
+    ],
+    "de": "Wir kaufen rote Äpfel.",
+    "en": "We’re buying red apples.",
+    "warum_de": "*manzanas* ist weiblich Plural → *rojas*.",
+    "warum_en": "*manzanas* is feminine plural → *rojas*."
+   },
+   {
+    "satz": "El examen es ___.",
+    "loesung": "difícil",
+    "optionen": [
+     "difícil",
+     "difícila",
+     "difíciles"
+    ],
+    "de": "Die Prüfung ist schwer.",
+    "en": "The exam is difficult.",
+    "warum_de": "*examen* männlich Singular; *difícil* hat nur eine Singularform.",
+    "warum_en": "*examen* is masculine singular; *difícil* has one singular form."
+   },
+   {
+    "satz": "Son unas personas muy ___.",
+    "loesung": "simpáticas",
+    "optionen": [
+     "simpáticos",
+     "simpáticas",
+     "simpática"
+    ],
+    "de": "Das sind sehr nette Menschen.",
+    "en": "They’re very nice people.",
+    "warum_de": "*persona* ist immer weiblich – auch bei Männern → *simpáticas*.",
+    "warum_en": "*persona* is always feminine – even for men → *simpáticas*."
+   },
+   {
+    "satz": "Tengo un problema ___.",
+    "loesung": "serio",
+    "optionen": [
+     "serio",
+     "seria"
+    ],
+    "de": "Ich habe ein ernstes Problem.",
+    "en": "I have a serious problem.",
+    "warum_de": "*problema* ist männlich → *serio*.",
+    "warum_en": "*problema* is masculine → *serio*."
+   },
+   {
+    "satz": "Mi jefa es muy ___.",
+    "loesung": "trabajadora",
+    "optionen": [
+     "trabajador",
+     "trabajadora",
+     "trabajadoras"
+    ],
+    "de": "Meine Chefin ist sehr fleißig.",
+    "en": "My boss is very hard-working.",
+    "warum_de": "Adjektive auf *-or* bekommen ein *-a*: *trabajadora*.",
+    "warum_en": "Adjectives in *-or* add *-a*: *trabajadora*."
+   },
+   {
+    "satz": "El agua está ___.",
+    "loesung": "fría",
+    "optionen": [
+     "frío",
+     "fría"
+    ],
+    "de": "Das Wasser ist kalt.",
+    "en": "The water is cold.",
+    "warum_de": "*agua* ist weiblich (trotz *el*) → *fría*.",
+    "warum_en": "*agua* is feminine (despite *el*) → *fría*."
+   },
+   {
+    "satz": "Los ejercicios son ___.",
+    "loesung": "interesantes",
+    "optionen": [
+     "interesante",
+     "interesantes",
+     "interesantos"
+    ],
+    "de": "Die Übungen sind interessant.",
+    "en": "The exercises are interesting.",
+    "warum_de": "*-e* + *-s* im Plural: *interesantes*.",
+    "warum_en": "*-e* + *-s* in the plural: *interesantes*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Steht das Adjektiv im Spanischen vor oder nach dem Nomen?",
+    "Meist danach: *una casa bonita*. Einige häufige Adjektive stehen oft davor (*buen, mal, gran*) – und manche ändern dann ihre Bedeutung: *un gran hombre* (ein großartiger Mann) vs. *un hombre grande* (ein großer Mann)."
+   ],
+   [
+    "Warum heißt es „buen día“, aber „bueno“?",
+    "*bueno, malo, primero, tercero* verlieren vor männlichen Singular-Nomen das *-o*: *un buen amigo*, *el primer día*."
+   ],
+   [
+    "Was mache ich bei gemischten Gruppen?",
+    "Männlich Plural: *Juan y María son altos.*"
+   ]
+  ],
+  "faq_en": [
+   [
+    "Does the adjective go before or after the noun in Spanish?",
+    "Usually after: *una casa bonita*. A few common adjectives often go before (*buen, mal, gran*) – and some change meaning: *un gran hombre* (a great man) vs. *un hombre grande* (a big man)."
+   ],
+   [
+    "Why “buen día” but “bueno”?",
+    "*bueno, malo, primero, tercero* drop the *-o* before masculine singular nouns: *un buen amigo*, *el primer día*."
+   ],
+   [
+    "What about mixed groups?",
+    "Masculine plural: *Juan y María son altos.*"
+   ]
+  ]
+ },
+ {
+  "id": "hay-estar-1",
+  "thema": "hay",
+  "niveau": "A1",
+  "ab_de": "2027-02-19",
+  "ab_en": "2027-02-19",
+  "slug_de": "hay-oder-estar-uebung",
+  "slug_en": "hay-vs-estar-exercise",
+  "stichworte_de": [
+   "hay oder estar",
+   "hay"
+  ],
+  "stichworte_en": [
+   "hay vs estar",
+   "hay"
+  ],
+  "titel_de": "hay oder estar? Übung mit 12 Sätzen und Lösungen",
+  "titel_en": "Hay vs estar: exercise with 12 sentences and answers",
+  "kurz_titel_de": "hay oder estar",
+  "kurz_titel_en": "hay vs estar",
+  "seitentitel_de": "hay oder estar Übung mit Lösungen (A1)",
+  "seitentitel_en": "Hay vs Estar Exercise with Answers (A1)",
+  "beschreibung_de": "Hay un banco oder el banco está? Die einfache Regel für hay und estar, wann welcher Artikel passt, und 12 Übungssätze zum Auswählen mit Lösungen.",
+  "beschreibung_en": "Hay un banco or el banco está? The simple rule for hay and estar, which article goes with which, and 12 practice sentences with answers.",
+  "kurz_de": "**hay** sagt, *dass* es etwas gibt – mit unbestimmtem Artikel, Zahl oder ohne Artikel: *Hay un banco cerca.* **estar** sagt, *wo* etwas Bestimmtes ist – mit bestimmtem Artikel oder Namen: *El banco está en la plaza.* *hay* hat nur eine Form, für Singular und Plural.",
+  "kurz_en": "**hay** says *that* something exists – with an indefinite article, a number or no article: *Hay un banco cerca.* **estar** says *where* a specific thing is – with a definite article or a name: *El banco está en la plaza.* *hay* has one form for singular and plural.",
+  "bild_titel_de": "hay oder estar?",
+  "bild_titel_en": "Hay vs estar",
+  "bild_unter_de": "Es gibt … / … ist",
+  "bild_unter_en": "There is … / … is",
+  "bild_alt_de": "Infografik: Unterschied zwischen hay und estar mit Beispielsätzen",
+  "bild_alt_en": "Infographic: the difference between hay and estar with example sentences",
+  "tafel_de": [
+   [
+    "es gibt eine Bank",
+    "Hay un banco."
+   ],
+   [
+    "es gibt Tapas",
+    "Hay tapas."
+   ],
+   [
+    "es gibt drei Hotels",
+    "Hay tres hoteles."
+   ],
+   [
+    "die Bank ist …",
+    "El banco está aquí."
+   ],
+   [
+    "Ana ist …",
+    "Ana está en casa."
+   ],
+   [
+    "meine Schlüssel sind …",
+    "Mis llaves están ahí."
+   ]
+  ],
+  "tafel_en": [
+   [
+    "there is a bank",
+    "Hay un banco."
+   ],
+   [
+    "there are tapas",
+    "Hay tapas."
+   ],
+   [
+    "there are three hotels",
+    "Hay tres hoteles."
+   ],
+   [
+    "the bank is …",
+    "El banco está aquí."
+   ],
+   [
+    "Ana is …",
+    "Ana está en casa."
+   ],
+   [
+    "my keys are …",
+    "Mis llaves están ahí."
+   ]
+  ],
+  "intro_de": [
+   "„Wo ist die Toilette?“ und „Gibt es hier eine Toilette?“ – zwei Fragen, zwei Verben. Die Regel dahinter ist einfacher, als sie zuerst aussieht: Der Artikel verrät, welches Verb passt."
+  ],
+  "intro_en": [
+   "“Where is the toilet?” and “Is there a toilet here?” – two questions, two verbs. The rule is simpler than it looks: the article tells you which verb fits."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "hay (es gibt)",
+     "estar (sich befinden)"
+    ],
+    "tabelle": [
+     [
+      "*un, una, unos, unas*: *Hay una farmacia.*",
+      "*el, la, los, las*: *La farmacia está allí.*"
+     ],
+     [
+      "Zahlen: *Hay dos camas.*",
+      "Namen: *Madrid está en el centro.*"
+     ],
+     [
+      "ohne Artikel: *Hay pan.*",
+      "*mi, tu, su*: *Mi coche está fuera.*"
+     ],
+     [
+      "Mengen: *Hay mucha gente.*",
+      "*este, ese*: *Este hotel está cerca.*"
+     ]
+    ]
+   },
+   "*hay* bleibt immer gleich: *Hay un problema. Hay muchos problemas.* Nie *hayn*."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "hay (there is/are)",
+     "estar (to be located)"
+    ],
+    "tabelle": [
+     [
+      "*un, una, unos, unas*: *Hay una farmacia.*",
+      "*el, la, los, las*: *La farmacia está allí.*"
+     ],
+     [
+      "numbers: *Hay dos camas.*",
+      "names: *Madrid está en el centro.*"
+     ],
+     [
+      "no article: *Hay pan.*",
+      "*mi, tu, su*: *Mi coche está fuera.*"
+     ],
+     [
+      "quantities: *Hay mucha gente.*",
+      "*este, ese*: *Este hotel está cerca.*"
+     ]
+    ]
+   },
+   "*hay* never changes: *Hay un problema. Hay muchos problemas.*"
+  ],
+  "aufgabe_de": "Wähle *hay* oder die richtige Form von *estar*. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose *hay* or the right form of *estar*, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "¿___ un supermercado cerca?",
+    "loesung": "Hay",
+    "optionen": [
+     "Hay",
+     "Está",
+     "Están"
+    ],
+    "de": "Gibt es einen Supermarkt in der Nähe?",
+    "en": "Is there a supermarket nearby?",
+    "warum_de": "*un* → *hay*.",
+    "warum_en": "*un* → *hay*."
+   },
+   {
+    "satz": "¿Dónde ___ el supermercado?",
+    "loesung": "está",
+    "optionen": [
+     "hay",
+     "está",
+     "están"
+    ],
+    "de": "Wo ist der Supermarkt?",
+    "en": "Where is the supermarket?",
+    "warum_de": "*el* (bestimmt) → *está*.",
+    "warum_en": "*el* (definite) → *está*."
+   },
+   {
+    "satz": "En mi calle ___ tres bares.",
+    "loesung": "hay",
+    "optionen": [
+     "hay",
+     "están"
+    ],
+    "de": "In meiner Straße gibt es drei Bars.",
+    "en": "There are three bars on my street.",
+    "warum_de": "Zahl → *hay*.",
+    "warum_en": "Number → *hay*."
+   },
+   {
+    "satz": "Las llaves ___ en la mesa.",
+    "loesung": "están",
+    "optionen": [
+     "hay",
+     "está",
+     "están"
+    ],
+    "de": "Die Schlüssel liegen auf dem Tisch.",
+    "en": "The keys are on the table.",
+    "warum_de": "*las llaves* (bestimmt, Plural) → *están*.",
+    "warum_en": "*las llaves* (definite, plural) → *están*."
+   },
+   {
+    "satz": "No ___ leche en la nevera.",
+    "loesung": "hay",
+    "optionen": [
+     "hay",
+     "está"
+    ],
+    "de": "Es ist keine Milch im Kühlschrank.",
+    "en": "There’s no milk in the fridge.",
+    "warum_de": "Ohne Artikel → *hay*.",
+    "warum_en": "No article → *hay*."
+   },
+   {
+    "satz": "Valencia ___ en la costa.",
+    "loesung": "está",
+    "optionen": [
+     "hay",
+     "está",
+     "es"
+    ],
+    "de": "Valencia liegt an der Küste.",
+    "en": "Valencia is on the coast.",
+    "warum_de": "Name + Ort → *está*.",
+    "warum_en": "Name + location → *está*."
+   },
+   {
+    "satz": "Hoy ___ mucha gente en la playa.",
+    "loesung": "hay",
+    "optionen": [
+     "hay",
+     "está",
+     "están"
+    ],
+    "de": "Heute sind viele Leute am Strand.",
+    "en": "There are lots of people on the beach today.",
+    "warum_de": "Menge (*mucha gente*) → *hay*.",
+    "warum_en": "Quantity (*mucha gente*) → *hay*."
+   },
+   {
+    "satz": "Mi hotel ___ al lado de la estación.",
+    "loesung": "está",
+    "optionen": [
+     "hay",
+     "está"
+    ],
+    "de": "Mein Hotel ist neben dem Bahnhof.",
+    "en": "My hotel is next to the station.",
+    "warum_de": "*mi* → bestimmt → *está*.",
+    "warum_en": "*mi* → specific → *está*."
+   },
+   {
+    "satz": "¿___ habitaciones libres?",
+    "loesung": "Hay",
+    "optionen": [
+     "Hay",
+     "Están"
+    ],
+    "de": "Gibt es freie Zimmer?",
+    "en": "Are there any rooms available?",
+    "warum_de": "Ohne Artikel, Plural → trotzdem *hay*.",
+    "warum_en": "No article, plural → still *hay*."
+   },
+   {
+    "satz": "Los niños ___ en el parque.",
+    "loesung": "están",
+    "optionen": [
+     "hay",
+     "están"
+    ],
+    "de": "Die Kinder sind im Park.",
+    "en": "The kids are in the park.",
+    "warum_de": "*los niños* (bestimmt) → *están*.",
+    "warum_en": "*los niños* (definite) → *están*."
+   },
+   {
+    "satz": "En el centro ___ un museo muy bonito.",
+    "loesung": "hay",
+    "optionen": [
+     "hay",
+     "está"
+    ],
+    "de": "Im Zentrum gibt es ein sehr schönes Museum.",
+    "en": "There’s a beautiful museum in the centre.",
+    "warum_de": "*un* → *hay*.",
+    "warum_en": "*un* → *hay*."
+   },
+   {
+    "satz": "Perdone, ¿dónde ___ los baños?",
+    "loesung": "están",
+    "optionen": [
+     "hay",
+     "está",
+     "están"
+    ],
+    "de": "Entschuldigung, wo sind die Toiletten?",
+    "en": "Excuse me, where are the toilets?",
+    "warum_de": "*los baños* (bestimmt, Plural) → *están*.",
+    "warum_en": "*los baños* (definite, plural) → *están*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Was ist der Unterschied zwischen hay und estar?",
+    "*hay* = es gibt (etwas Unbestimmtes), *estar* = sich befinden (etwas Bestimmtes). *Hay un banco* vs. *El banco está aquí*."
+   ],
+   [
+    "Gibt es „hay“ auch im Plural?",
+    "Nein, *hay* bleibt immer gleich: *Hay un hotel, hay diez hoteles.*"
+   ],
+   [
+    "Was heißt „hay que“?",
+    "„Man muss“: *Hay que reservar.* – Man muss reservieren. Das ist eine eigene Konstruktion."
+   ]
+  ],
+  "faq_en": [
+   [
+    "What’s the difference between hay and estar?",
+    "*hay* = there is/are (something non-specific), *estar* = to be located (something specific). *Hay un banco* vs. *El banco está aquí*."
+   ],
+   [
+    "Does “hay” have a plural?",
+    "No, *hay* never changes: *Hay un hotel, hay diez hoteles.*"
+   ],
+   [
+    "What does “hay que” mean?",
+    "“You have to / one must”: *Hay que reservar.* – You need to book."
+   ]
+  ]
+ },
+ {
+  "id": "possessiv-1",
+  "thema": "possessiv",
+  "niveau": "A1",
+  "ab_de": "2027-02-26",
+  "ab_en": "2027-02-26",
+  "slug_de": "possessivbegleiter-spanisch-uebung",
+  "slug_en": "spanish-possessive-adjectives-exercise",
+  "stichworte_de": [
+   "Possessivbegleiter",
+   "mi, tu, su"
+  ],
+  "stichworte_en": [
+   "possessive adjectives",
+   "mi, tu, su"
+  ],
+  "titel_de": "mi, tu, su, nuestro: Possessivbegleiter – Übung mit Lösungen",
+  "titel_en": "Mi, tu, su, nuestro: Spanish possessives – exercise with answers",
+  "kurz_titel_de": "mi, tu, su",
+  "kurz_titel_en": "mi, tu, su",
+  "seitentitel_de": "Possessivbegleiter Spanisch Übung: mi, tu, su",
+  "seitentitel_en": "Spanish Possessive Adjectives Exercise: mi, tu, su",
+  "beschreibung_de": "mi, tu, su, nuestro, vuestro: die spanischen Possessivbegleiter in einer Tabelle, die Sache mit dem doppeldeutigen „su“ und 12 Übungssätze.",
+  "beschreibung_en": "Mi, tu, su, nuestro, vuestro: the Spanish possessive adjectives in one table, the ambiguous “su”, and 12 practice sentences.",
+  "kurz_de": "Die spanischen Possessivbegleiter: **mi** (mein), **tu** (dein), **su** (sein, ihr, Ihr), **nuestro/a** (unser), **vuestro/a** (euer), **su** (ihr, Plural). Sie richten sich nach dem **Besitz**, nicht nach dem Besitzer: *mis libros* (meine Bücher), *nuestra casa* (unser Haus). Nur *nuestro* und *vuestro* haben eine weibliche Form.",
+  "kurz_en": "Spanish possessives: **mi** (my), **tu** (your), **su** (his, her, its, your formal), **nuestro/a** (our), **vuestro/a** (your, plural), **su** (their). They agree with the **thing owned**, not the owner: *mis libros* (my books), *nuestra casa* (our house). Only *nuestro* and *vuestro* have a feminine form.",
+  "bild_titel_de": "mi, tu, su",
+  "bild_titel_en": "mi, tu, su",
+  "bild_unter_de": "Mein, dein, sein auf Spanisch",
+  "bild_unter_en": "My, your, his in Spanish",
+  "bild_alt_de": "Infografik: spanische Possessivbegleiter mit deutscher Übersetzung",
+  "bild_alt_en": "Infographic: Spanish possessive adjectives with English translation",
+  "tafel_de": [
+   [
+    "mein / meine",
+    "mi / mis"
+   ],
+   [
+    "dein / deine",
+    "tu / tus"
+   ],
+   [
+    "sein, ihr, Ihr",
+    "su / sus"
+   ],
+   [
+    "unser",
+    "nuestro, nuestra"
+   ],
+   [
+    "euer",
+    "vuestro, vuestra"
+   ],
+   [
+    "ihr (Plural)",
+    "su / sus"
+   ]
+  ],
+  "tafel_en": [
+   [
+    "my",
+    "mi / mis"
+   ],
+   [
+    "your",
+    "tu / tus"
+   ],
+   [
+    "his, her, your (formal)",
+    "su / sus"
+   ],
+   [
+    "our",
+    "nuestro, nuestra"
+   ],
+   [
+    "your (plural)",
+    "vuestro, vuestra"
+   ],
+   [
+    "their",
+    "su / sus"
+   ]
+  ],
+  "intro_de": [
+   "Possessivbegleiter sind im Spanischen einfacher als im Deutschen – keine Fälle, kaum Formen. Die einzige echte Falle ist *su*, das fünf verschiedene Dinge heißen kann."
+  ],
+  "intro_en": [
+   "Spanish possessives are simple – no cases, few forms. The only real trap is *su*, which can mean five different things."
+  ],
+  "regel_de": [
+   {
+    "kopf": [
+     "",
+     "ein Besitz",
+     "mehrere"
+    ],
+    "tabelle": [
+     [
+      "ich",
+      "*mi hermano*",
+      "*mis hermanos*"
+     ],
+     [
+      "du",
+      "*tu casa*",
+      "*tus casas*"
+     ],
+     [
+      "er / sie / Sie",
+      "*su coche*",
+      "*sus coches*"
+     ],
+     [
+      "wir",
+      "*nuestro piso / nuestra calle*",
+      "*nuestros pisos / nuestras calles*"
+     ],
+     [
+      "ihr",
+      "*vuestro hijo / vuestra hija*",
+      "*vuestros hijos / vuestras hijas*"
+     ],
+     [
+      "sie / Sie (Pl.)",
+      "*su perro*",
+      "*sus perros*"
+     ]
+    ]
+   },
+   "Wenn *su* unklar ist, sagt man es genauer: *el coche de ella* (ihr Auto), *el coche de usted* (Ihr Auto)."
+  ],
+  "regel_en": [
+   {
+    "kopf": [
+     "",
+     "one thing",
+     "several"
+    ],
+    "tabelle": [
+     [
+      "I",
+      "*mi hermano*",
+      "*mis hermanos*"
+     ],
+     [
+      "you",
+      "*tu casa*",
+      "*tus casas*"
+     ],
+     [
+      "he / she / you formal",
+      "*su coche*",
+      "*sus coches*"
+     ],
+     [
+      "we",
+      "*nuestro piso / nuestra calle*",
+      "*nuestros pisos / nuestras calles*"
+     ],
+     [
+      "you (pl.)",
+      "*vuestro hijo / vuestra hija*",
+      "*vuestros hijos / vuestras hijas*"
+     ],
+     [
+      "they",
+      "*su perro*",
+      "*sus perros*"
+     ]
+    ]
+   },
+   "When *su* is unclear, be specific: *el coche de ella* (her car), *el coche de usted* (your car)."
+  ],
+  "aufgabe_de": "Wähle den passenden Possessivbegleiter. Dann auf **Prüfen** tippen.",
+  "aufgabe_en": "Choose the right possessive, then tap **Check**.",
+  "aufgaben": [
+   {
+    "satz": "___ hermana vive en Barcelona. (ich)",
+    "loesung": "Mi",
+    "optionen": [
+     "Mi",
+     "Mis",
+     "Tu"
+    ],
+    "de": "Meine Schwester wohnt in Barcelona.",
+    "en": "My sister lives in Barcelona.",
+    "warum_de": "ich, ein Besitz → *mi*. Keine weibliche Form.",
+    "warum_en": "I, one thing → *mi*. No feminine form."
+   },
+   {
+    "satz": "¿Dónde están ___ llaves? (du)",
+    "loesung": "tus",
+    "optionen": [
+     "tu",
+     "tus",
+     "sus"
+    ],
+    "de": "Wo sind deine Schlüssel?",
+    "en": "Where are your keys?",
+    "warum_de": "du, mehrere Schlüssel → *tus*.",
+    "warum_en": "you, several keys → *tus*."
+   },
+   {
+    "satz": "Esta es ___ casa. (wir)",
+    "loesung": "nuestra",
+    "optionen": [
+     "nuestro",
+     "nuestra",
+     "nuestras"
+    ],
+    "de": "Das ist unser Haus.",
+    "en": "This is our house.",
+    "warum_de": "*casa* ist weiblich → *nuestra*.",
+    "warum_en": "*casa* is feminine → *nuestra*."
+   },
+   {
+    "satz": "Pedro y ___ novia van al cine. (er)",
+    "loesung": "su",
+    "optionen": [
+     "su",
+     "sus",
+     "tu"
+    ],
+    "de": "Pedro und seine Freundin gehen ins Kino.",
+    "en": "Pedro and his girlfriend are going to the cinema.",
+    "warum_de": "er, ein Besitz → *su*.",
+    "warum_en": "he, one person → *su*."
+   },
+   {
+    "satz": "___ padres son de México. (ich)",
+    "loesung": "Mis",
+    "optionen": [
+     "Mi",
+     "Mis",
+     "Nuestros"
+    ],
+    "de": "Meine Eltern kommen aus Mexiko.",
+    "en": "My parents are from Mexico.",
+    "warum_de": "*padres* ist Plural → *mis*.",
+    "warum_en": "*padres* is plural → *mis*."
+   },
+   {
+    "satz": "¿Es ___ coche, señora? (Sie)",
+    "loesung": "su",
+    "optionen": [
+     "tu",
+     "su",
+     "sus"
+    ],
+    "de": "Ist das Ihr Auto, gnädige Frau?",
+    "en": "Is this your car, madam?",
+    "warum_de": "Höfliches „Sie“ → *su*.",
+    "warum_en": "Formal “you” → *su*."
+   },
+   {
+    "satz": "___ hijos juegan juntos. (ihr)",
+    "loesung": "Vuestros",
+    "optionen": [
+     "Vuestro",
+     "Vuestros",
+     "Sus"
+    ],
+    "de": "Eure Kinder spielen zusammen.",
+    "en": "Your (plural) children play together.",
+    "warum_de": "ihr, *hijos* männlich Plural → *vuestros*.",
+    "warum_en": "you (plural), *hijos* masculine plural → *vuestros*."
+   },
+   {
+    "satz": "Me encanta ___ ciudad. (wir)",
+    "loesung": "nuestra",
+    "optionen": [
+     "nuestro",
+     "nuestra"
+    ],
+    "de": "Ich liebe unsere Stadt.",
+    "en": "I love our city.",
+    "warum_de": "*ciudad* ist weiblich → *nuestra*.",
+    "warum_en": "*ciudad* is feminine → *nuestra*."
+   },
+   {
+    "satz": "Los vecinos y ___ perro. (sie, Plural)",
+    "loesung": "su",
+    "optionen": [
+     "su",
+     "sus",
+     "suyo"
+    ],
+    "de": "Die Nachbarn und ihr Hund.",
+    "en": "The neighbours and their dog.",
+    "warum_de": "Ein Hund → *su*, auch wenn mehrere Besitzer.",
+    "warum_en": "One dog → *su*, even with several owners."
+   },
+   {
+    "satz": "¿Cuál es ___ número de teléfono? (du)",
+    "loesung": "tu",
+    "optionen": [
+     "tu",
+     "tú",
+     "tus"
+    ],
+    "de": "Wie ist deine Telefonnummer?",
+    "en": "What’s your phone number?",
+    "warum_de": "*tu* ohne Akzent = dein; *tú* mit Akzent = du.",
+    "warum_en": "*tu* without accent = your; *tú* with accent = you."
+   },
+   {
+    "satz": "___ amigas viven en Madrid. (wir)",
+    "loesung": "Nuestras",
+    "optionen": [
+     "Nuestros",
+     "Nuestras",
+     "Nuestra"
+    ],
+    "de": "Unsere Freundinnen wohnen in Madrid.",
+    "en": "Our (female) friends live in Madrid.",
+    "warum_de": "*amigas* weiblich Plural → *nuestras*.",
+    "warum_en": "*amigas* feminine plural → *nuestras*."
+   },
+   {
+    "satz": "Ana busca ___ gafas. (sie)",
+    "loesung": "sus",
+    "optionen": [
+     "su",
+     "sus",
+     "tus"
+    ],
+    "de": "Ana sucht ihre Brille.",
+    "en": "Ana is looking for her glasses.",
+    "warum_de": "*gafas* ist Plural → *sus*.",
+    "warum_en": "*gafas* is plural → *sus*."
+   }
+  ],
+  "faq_de": [
+   [
+    "Richtet sich „mi“ nach dem Besitzer oder dem Besitz?",
+    "Nach dem Besitz: *mis libros* (mehrere Bücher), *nuestra casa* (weibliches Haus). Wer besitzt, zeigt nur das Wort selbst (mi = ich, tu = du …)."
+   ],
+   [
+    "Was ist der Unterschied zwischen „tu“ und „tú“?",
+    "*tu* (ohne Akzent) = dein, *tú* (mit Akzent) = du: *Tú tienes tu libro.*"
+   ],
+   [
+    "Wie mache ich „su“ eindeutig?",
+    "Mit *de* + Person: *la casa de él / de ella / de usted / de ellos*."
+   ]
+  ],
+  "faq_en": [
+   [
+    "Does “mi” agree with the owner or the thing owned?",
+    "With the thing owned: *mis libros* (several books), *nuestra casa* (feminine house)."
+   ],
+   [
+    "What’s the difference between “tu” and “tú”?",
+    "*tu* (no accent) = your, *tú* (accent) = you: *Tú tienes tu libro.*"
+   ],
+   [
+    "How do I make “su” clear?",
+    "With *de* + person: *la casa de él / de ella / de usted / de ellos*."
+   ]
+  ]
  }
 ]

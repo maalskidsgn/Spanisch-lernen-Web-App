@@ -439,7 +439,53 @@ RATGEBER_2027 = [
         ],
     },
     # ============================================================ März – Juni (Texte folgen; ohne "abschnitte" wird nichts gebaut)
-    plan("2027-02-22", "spanisch-lernen-mit-serien", "hoeren", "Hören & Verstehen", "Spanisch mit Serien", "Spanisch lernen mit Serien – welche sich lohnen und wie", ["Serien", "Netflix"]),
+    {
+        **plan("2027-02-22", "spanisch-lernen-mit-serien", "hoeren", "Hören & Verstehen", "Spanisch mit Serien",
+               "Spanisch lernen mit Serien – welche sich lohnen und wie", ["Serien", "Netflix"]),
+        "lesezeit": 7,
+        "seitentitel": "Spanisch lernen mit Serien: Tipps & Empfehlungen",
+        "beschreibung": "Mit Serien Spanisch lernen funktioniert – wenn du es richtig machst. Welche Serien für welches Niveau passen, wie du Untertitel einsetzt und wie aus Schauen Lernen wird.",
+        "anreisser": "Serien sind das Lernmaterial, das man freiwillig anschaut. Aber eine Staffel nebenbei mit deutschen Untertiteln bringt fast nichts. Mit ein paar Regeln wird aus dem Serienabend echtes Hörtraining.",
+        "abschnitte": [
+            {"h2": "Warum Serien so gut funktionieren", "inhalt": [
+                "Serien liefern, was Lehrbücher nicht können: echtes Tempo, echte Umgangssprache, Gestik und Situation dazu. Und sie haben einen eingebauten Motivator – du willst wissen, wie es weitergeht.",
+                "Der Haken: Wer nur passiv zuschaut und die Handlung über deutsche Untertitel verfolgt, trainiert vor allem das Lesen auf Deutsch. Lernen passiert erst, wenn du aktiv zuhörst.",
+                {"kasten": ["Eine Folge dreimal anschauen bringt mehr als drei verschiedene Folgen. Beim dritten Mal verstehst du Sätze, die beim ersten Mal nur Rauschen waren."], "titel": "Die wichtigste Regel"},
+            ]},
+            {"h2": "Die richtige Serie fürs richtige Niveau", "inhalt": [
+                {"kopf": ["Niveau", "geeignet", "warum"], "tabelle": [
+                    ["Anfänger (A1–A2)", "Lernserien wie *Extra en español*, kurze Videos mit klickbaren Untertiteln", "langsam, klar gesprochen, einfacher Wortschatz"],
+                    ["Grundstufe (A2–B1)", "Familien- und Alltagsserien, Sitcoms", "viel Dialog, wiederkehrende Situationen"],
+                    ["Mittelstufe (B1–B2)", "*La casa de papel*, *Las chicas del cable*, *El Ministerio del Tiempo*", "spannend, aber noch gut verständlich"],
+                    ["Fortgeschritten (B2+)", "*Élite*, *Club de Cuervos* (Mexiko), *La Reina del Sur*", "schnell, viel Umgangssprache und Akzente"],
+                ]},
+                "Welche Serien gerade auf welchem Streamingdienst laufen, wechselt ständig. Such im Zweifel nach Originalsprache Spanisch und stell die Tonspur auf *Español*.",
+            ]},
+            {"h2": "So schaust du richtig", "inhalt": [
+                {"nummern": [
+                    "**Spanischer Ton, spanische Untertitel.** Deutsche Untertitel nur beim allerersten Durchgang, wenn überhaupt.",
+                    "**Kurze Abschnitte.** Fünf Minuten konzentriert schlägt 45 Minuten nebenbei.",
+                    "**Pausieren und nachsprechen.** Ein Satz, der dir gefällt? Stoppen, laut nachsagen, weiter.",
+                    "**Wörter sammeln, aber wenige.** Pro Folge fünf neue Ausdrücke notieren – mehr bleiben ohnehin nicht hängen.",
+                    "**Eine Serie, nicht zehn.** Wer bei einer Serie bleibt, gewöhnt sich an die Stimmen – und versteht jede Folge besser.",
+                ]},
+            ]},
+            {"h2": "Spanien oder Lateinamerika?", "inhalt": [
+                "Spanische Serien und lateinamerikanische klingen unterschiedlich: In Spanien hörst du das gelispelte *c/z* und *vosotros*, in Mexiko oder Argentinien *ustedes*, andere Wörter und eine andere Melodie. Für den Anfang ist es egal, womit du startest – nur ständiges Hin- und Herspringen macht es schwerer.",
+            ]},
+            {"h2": "Hörverstehen vorbereiten", "inhalt": [
+                "Serien sind leichter, wenn die häufigsten Alltagswörter schon sitzen. Die Vokabellisten zu [Zahlen](/vokabeln/spanische-zahlen-1-bis-100/), [Familie](/vokabeln/familie-auf-spanisch/) und [Uhrzeit](/vokabeln/uhrzeit-auf-spanisch/) haben zu jedem Wort einen Beispielsatz. Mehr Methoden fürs Ohr stehen in [Spanisch-Hörverstehen verbessern](/blog/spanisch-hoerverstehen-verbessern/).",
+            ]},
+            {"h2": "Serien-Feeling in Habloo", "inhalt": [
+                "Habloo hat eine **Mediathek mit echten Videos und antippbaren Untertiteln**: Du tippst auf ein Wort und siehst sofort die Übersetzung – und kannst es direkt in deinen Vokabeltrainer übernehmen. Die Mediathek ist dauerhaft kostenlos. Die **Hörszenen** trainieren Alltagsdialoge mit verschiedenen Stimmen – die perfekte Brücke zur ersten richtigen Serie.",
+            ]},
+        ],
+        "faq": [
+            ("Kann man mit Serien wirklich Spanisch lernen?", "Ja, als Hörtraining sind Serien hervorragend. Grammatik und Grundwortschatz solltest du aber zusätzlich strukturiert lernen."),
+            ("Mit oder ohne Untertitel?", "Mit spanischen Untertiteln, nicht mit deutschen. Später ganz ohne."),
+            ("Welche Serie ist gut für Anfänger?", "Am Anfang eignen sich Lernserien wie *Extra en español* und kurze Videos mit klickbaren Untertiteln besser als Netflix-Serien, die für Muttersprachler gemacht sind."),
+        ],
+    },
     plan("2027-03-01", "spanischer-grundwortschatz", "vokabeln", "Vokabeln", "Spanischer Grundwortschatz", "Spanischer Grundwortschatz – die Wörter, die du zuerst brauchst", ["Grundwortschatz", "häufigsten Wörter"]),
     plan("2027-03-08", "spanisch-lernen-mit-musik", "hoeren", "Hören & Verstehen", "Spanisch mit Musik", "Spanisch lernen mit Musik – so bleiben Lieder hängen", ["mit Musik", "Liedern", "Songtexte"]),
     plan("2027-03-15", "spanisch-lernen-ab-50", "start", "Einstieg", "Spanisch ab 50", "Spanisch lernen ab 50 – warum es nie zu spät ist", ["ab 50", "im Alter"]),
