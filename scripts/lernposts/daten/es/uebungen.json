@@ -1,0 +1,113 @@
+[
+  {
+    "id": "ar-verben", "thema": "verben", "niveau": "A1",
+    "ab_de": "2026-12-25", "ab_en": "2026-12-25",
+    "slug_de": "spanische-verben-auf-ar-uebung", "slug_en": "spanish-ar-verbs-exercise",
+    "stichworte_de": ["Verben auf -ar", "regelmäßige Verben"], "stichworte_en": ["-ar verbs", "regular verbs"],
+    "titel_de": "Spanische Verben auf -ar: Übung zur Gegenwart (mit Lösungen)", "titel_en": "Spanish -ar verbs: present tense exercise (with answers)",
+    "kurz_titel_de": "Verben auf -ar", "kurz_titel_en": "-ar verbs",
+    "seitentitel_de": "Verben auf -ar Spanisch: Übung mit Lösungen", "seitentitel_en": "Spanish -ar Verbs Exercise with Answers",
+    "beschreibung_de": "Regelmäßige spanische Verben auf -ar im Präsens: die Endungen auf einen Blick und 12 Lückensätze zum Üben, direkt im Browser mit Lösungen.",
+    "beschreibung_en": "Regular Spanish -ar verbs in the present tense: the endings at a glance and 12 fill-in-the-blank sentences, solved right in your browser with answers.",
+    "kurz_de": "Regelmäßige Verben auf **-ar** (z. B. *hablar*) bilden das Präsens so: Stamm *habl-* + Endung **-o, -as, -a, -amos, -áis, -an**: *hablo, hablas, habla, hablamos, habláis, hablan*.",
+    "kurz_en": "Regular **-ar** verbs (e.g. *hablar*, to speak) form the present tense like this: stem *habl-* + ending **-o, -as, -a, -amos, -áis, -an**: *hablo, hablas, habla, hablamos, habláis, hablan*.",
+    "bild_titel_de": "Verben auf -ar", "bild_titel_en": "Spanish -ar verbs",
+    "bild_unter_de": "Präsens am Beispiel hablar (sprechen)", "bild_unter_en": "Present tense of hablar (to speak)",
+    "bild_alt_de": "Infografik: Konjugation von hablar im spanischen Präsens", "bild_alt_en": "Infographic: conjugation of hablar in the Spanish present tense",
+    "tafel_de": [["ich", "hablo"], ["du", "hablas"], ["er / sie / Sie", "habla"], ["wir", "hablamos"], ["ihr", "habláis"], ["sie / Sie (Pl.)", "hablan"]],
+    "tafel_en": [["I", "hablo"], ["you", "hablas"], ["he / she / you (formal)", "habla"], ["we", "hablamos"], ["you (plural)", "habláis"], ["they / you (pl. formal)", "hablan"]],
+    "intro_de": ["Die Verben auf -ar sind die größte Gruppe im Spanischen – und fast alle sind regelmäßig. Wer diese sechs Endungen kann, beherrscht auf einen Schlag Hunderte Verben: *hablar, trabajar, estudiar, comprar, cocinar, llamar, escuchar …*"],
+    "intro_en": ["Verbs ending in -ar are the largest group in Spanish – and almost all of them are regular. Learn these six endings and you can use hundreds of verbs at once: *hablar, trabajar, estudiar, comprar, cocinar, llamar, escuchar …*"],
+    "regel_de": [
+      "Nimm die Grundform, streiche **-ar** und hänge die Endung für die Person an:",
+      {"kopf": ["Person", "Endung", "trabajar (arbeiten)"], "tabelle": [["yo", "-o", "trabajo"], ["tú", "-as", "trabajas"], ["él / ella / usted", "-a", "trabaja"], ["nosotros", "-amos", "trabajamos"], ["vosotros", "-áis", "trabajáis"], ["ellos / ellas / ustedes", "-an", "trabajan"]]},
+      {"kasten": ["Das Personalpronomen lässt man meist weg, weil die Endung die Person schon zeigt: *Trabajo en Berlín* statt *Yo trabajo en Berlín*."]}
+    ],
+    "regel_en": [
+      "Take the infinitive, drop **-ar** and add the ending for the person:",
+      {"kopf": ["Person", "Ending", "trabajar (to work)"], "tabelle": [["yo", "-o", "trabajo"], ["tú", "-as", "trabajas"], ["él / ella / usted", "-a", "trabaja"], ["nosotros", "-amos", "trabajamos"], ["vosotros", "-áis", "trabajáis"], ["ellos / ellas / ustedes", "-an", "trabajan"]]},
+      {"kasten": ["The subject pronoun is usually dropped because the ending already shows the person: *Trabajo en Berlín* rather than *Yo trabajo en Berlín*."]}
+    ],
+    "aufgabe_de": "Setze das Verb in Klammern in die richtige Form. Dann auf **Prüfen** tippen.",
+    "aufgabe_en": "Put the verb in brackets into the correct form, then tap **Check**.",
+    "aufgaben": [
+      {"satz": "Yo ___ español todos los días. (estudiar)", "loesung": "estudio", "de": "Ich lerne jeden Tag Spanisch.", "en": "I study Spanish every day.", "warum_de": "yo → -o", "warum_en": "yo → -o"},
+      {"satz": "¿Tú ___ en una oficina? (trabajar)", "loesung": "trabajas", "de": "Arbeitest du in einem Büro?", "en": "Do you work in an office?", "warum_de": "tú → -as", "warum_en": "tú → -as"},
+      {"satz": "Mi madre ___ muy bien. (cocinar)", "loesung": "cocina", "de": "Meine Mutter kocht sehr gut.", "en": "My mother cooks very well.", "warum_de": "mi madre = ella → -a", "warum_en": "mi madre = ella → -a"},
+      {"satz": "Nosotros ___ música en el coche. (escuchar)", "loesung": "escuchamos", "de": "Wir hören Musik im Auto.", "en": "We listen to music in the car.", "warum_de": "nosotros → -amos", "warum_en": "nosotros → -amos"},
+      {"satz": "¿Vosotros ___ inglés? (hablar)", "loesung": "habláis", "de": "Sprecht ihr Englisch?", "en": "Do you (all) speak English?", "warum_de": "vosotros → -áis (mit Akzent)", "warum_en": "vosotros → -áis (with accent)"},
+      {"satz": "Ellos ___ un piso pequeño. (alquilar)", "loesung": "alquilan", "de": "Sie mieten eine kleine Wohnung.", "en": "They rent a small flat.", "warum_de": "ellos → -an", "warum_en": "ellos → -an"},
+      {"satz": "Usted ___ muy rápido. (caminar)", "loesung": "camina", "de": "Sie gehen sehr schnell.", "en": "You walk very fast.", "warum_de": "usted wird wie él/ella konjugiert → -a", "warum_en": "usted takes the él/ella form → -a"},
+      {"satz": "Los niños ___ en el parque. (saltar)", "loesung": "saltan", "de": "Die Kinder springen im Park.", "en": "The children jump in the park.", "warum_de": "los niños = ellos → -an", "warum_en": "los niños = ellos → -an"},
+      {"satz": "Yo te ___ mañana. (llamar)", "loesung": "llamo", "de": "Ich rufe dich morgen an.", "en": "I’ll call you tomorrow.", "warum_de": "yo → -o; das Präsens steht oft auch für die nahe Zukunft", "warum_en": "yo → -o; the present often covers the near future"},
+      {"satz": "¿Qué ___ tú los sábados? (comprar)", "loesung": "compras", "de": "Was kaufst du samstags?", "en": "What do you buy on Saturdays?", "warum_de": "tú → -as", "warum_en": "tú → -as"},
+      {"satz": "Mi hermano y yo ___ la casa juntos. (limpiar)", "loesung": "limpiamos", "de": "Mein Bruder und ich putzen das Haus zusammen.", "en": "My brother and I clean the house together.", "warum_de": "mi hermano y yo = nosotros → -amos", "warum_en": "my brother and I = nosotros → -amos"},
+      {"satz": "Ustedes ___ demasiado. (trabajar)", "loesung": "trabajan", "de": "Sie (Plural) arbeiten zu viel.", "en": "You (plural) work too much.", "warum_de": "ustedes wird wie ellos konjugiert → -an", "warum_en": "ustedes takes the ellos form → -an"}
+    ],
+    "faq_de": [
+      ["Sind alle spanischen Verben auf -ar regelmäßig?", "Fast alle. Wichtige Ausnahmen sind *estar* (*estoy*), *dar* (*doy*) und Verben mit Stammwechsel wie *pensar* (*pienso*) oder *contar* (*cuento*)."],
+      ["Warum hat „habláis“ einen Akzent?", "Ohne Akzent läge die Betonung nach den spanischen Regeln auf der vorletzten Silbe. Der Akzent zeigt, dass *-áis* betont wird."],
+      ["Wie geht es mit -er und -ir weiter?", "Gleiches Prinzip, andere Endungen: *comer* → *como, comes, come, comemos, coméis, comen*; *vivir* → *vivo, vives, vive, vivimos, vivís, viven*."]
+    ],
+    "faq_en": [
+      ["Are all Spanish -ar verbs regular?", "Almost all. Important exceptions are *estar* (*estoy*), *dar* (*doy*) and stem-changing verbs like *pensar* (*pienso*) or *contar* (*cuento*)."],
+      ["Why does “habláis” have an accent?", "Without it, Spanish stress rules would put the stress on the second-to-last syllable. The accent shows that *-áis* is stressed."],
+      ["What about -er and -ir verbs?", "Same idea, different endings: *comer* → *como, comes, come, comemos, coméis, comen*; *vivir* → *vivo, vives, vive, vivimos, vivís, viven*."]
+    ]
+  },
+  {
+    "id": "ser-estar-1", "thema": "ser-estar", "niveau": "A1",
+    "ab_de": "2027-01-01", "ab_en": "2027-01-01",
+    "slug_de": "ser-oder-estar-uebung", "slug_en": "ser-vs-estar-exercise",
+    "stichworte_de": ["ser-oder-estar-Übung"], "stichworte_en": ["ser vs estar exercise"],
+    "ratgeber_de": "ser-und-estar-unterschied", "ratgeber_titel_de": "ser oder estar? Der Unterschied einfach erklärt",
+    "titel_de": "ser oder estar? Übung mit 12 Sätzen und Lösungen", "titel_en": "Ser vs estar: exercise with 12 sentences and answers",
+    "kurz_titel_de": "ser oder estar", "kurz_titel_en": "ser vs estar",
+    "seitentitel_de": "ser oder estar Übung mit Lösungen (A1)", "seitentitel_en": "Ser vs Estar Exercise with Answers (A1)",
+    "beschreibung_de": "ser oder estar? Die Faustregel in zwei Sätzen und 12 Übungssätze zum Auswählen – direkt im Browser lösen, mit Erklärung zu jeder Lösung.",
+    "beschreibung_en": "Ser or estar? The rule of thumb in two sentences and 12 practice sentences to choose from – solve them in your browser, with an explanation for every answer.",
+    "kurz_de": "**ser** sagt, *was* etwas ist (Name, Herkunft, Beruf, Eigenschaft, Uhrzeit). **estar** sagt, *wie* oder *wo* etwas gerade ist (Befinden, Ort, Zustand). *Soy médica* – ich bin Ärztin. *Estoy cansada* – ich bin müde.",
+    "kurz_en": "**ser** says *what* something is (name, origin, job, characteristic, time). **estar** says *how* or *where* something is right now (feelings, location, state). *Soy médica* – I am a doctor. *Estoy cansada* – I am tired.",
+    "bild_titel_de": "ser oder estar?", "bild_titel_en": "Ser vs estar",
+    "bild_unter_de": "Die Faustregel mit Beispielen", "bild_unter_en": "The rule of thumb with examples",
+    "bild_alt_de": "Infografik: Wann man ser und wann estar benutzt, mit Beispielsätzen", "bild_alt_en": "Infographic: when to use ser and when to use estar, with example sentences",
+    "tafel_de": [["Herkunft (ser)", "Soy de Berlín."], ["Beruf (ser)", "Es profesora."], ["Eigenschaft (ser)", "La casa es grande."], ["Uhrzeit (ser)", "Son las tres."], ["Befinden (estar)", "Estoy cansado."], ["Ort (estar)", "Estamos en Madrid."], ["Zustand (estar)", "La sopa está fría."], ["gerade (estar)", "Está comiendo."]],
+    "tafel_en": [["origin (ser)", "Soy de Berlín."], ["job (ser)", "Es profesora."], ["trait (ser)", "La casa es grande."], ["time (ser)", "Son las tres."], ["feeling (estar)", "Estoy cansado."], ["location (estar)", "Estamos en Madrid."], ["state (estar)", "La sopa está fría."], ["right now (estar)", "Está comiendo."]],
+    "intro_de": ["Zwei Verben für „sein“ – das ist die erste große Hürde im Spanischen. Mit der Faustregel unten und ein paar Durchgängen dieser Übung sitzt der Unterschied schneller, als du denkst."],
+    "intro_en": ["Two verbs for “to be” – that’s the first big hurdle in Spanish. With the rule of thumb below and a few rounds of this exercise, the difference will click faster than you think."],
+    "regel_de": [
+      {"kopf": ["ser", "estar"], "tabelle": [["Name, Identität: *Soy Ana.*", "Befinden: *Estoy bien.*"], ["Herkunft: *Es de México.*", "Ort: *El baño está allí.*"], ["Beruf: *Somos estudiantes.*", "Zustand: *La puerta está abierta.*"], ["Eigenschaft: *Es simpático.*", "Verlaufsform: *Estoy leyendo.*"], ["Uhrzeit, Datum: *Es lunes.*", "Ergebnis einer Änderung: *Está casada.*"]]},
+      {"kasten": ["Die Falle: Der Ort eines **Ereignisses** steht mit *ser* – *La fiesta es en mi casa.* Der Ort einer Person oder Sache mit *estar* – *Estoy en casa.*"]}
+    ],
+    "regel_en": [
+      {"kopf": ["ser", "estar"], "tabelle": [["name, identity: *Soy Ana.*", "feelings: *Estoy bien.*"], ["origin: *Es de México.*", "location: *El baño está allí.*"], ["job: *Somos estudiantes.*", "state: *La puerta está abierta.*"], ["characteristic: *Es simpático.*", "-ing form: *Estoy leyendo.*"], ["time, date: *Es lunes.*", "result of a change: *Está casada.*"]]},
+      {"kasten": ["The trap: the location of an **event** takes *ser* – *La fiesta es en mi casa.* The location of a person or thing takes *estar* – *Estoy en casa.*"]}
+    ],
+    "aufgabe_de": "Wähle die richtige Form von *ser* oder *estar*. Dann auf **Prüfen** tippen.",
+    "aufgabe_en": "Choose the correct form of *ser* or *estar*, then tap **Check**.",
+    "aufgaben": [
+      {"satz": "Yo ___ de Hamburgo.", "loesung": "soy", "optionen": ["soy", "estoy"], "de": "Ich komme aus Hamburg.", "en": "I’m from Hamburg.", "warum_de": "Herkunft → ser", "warum_en": "origin → ser"},
+      {"satz": "¿Cómo ___ tú? – Bien, gracias.", "loesung": "estás", "optionen": ["eres", "estás"], "de": "Wie geht es dir? – Gut, danke.", "en": "How are you? – Fine, thanks.", "warum_de": "Befinden → estar", "warum_en": "how you feel → estar"},
+      {"satz": "Mi hermana ___ enfermera.", "loesung": "es", "optionen": ["es", "está"], "de": "Meine Schwester ist Krankenschwester.", "en": "My sister is a nurse.", "warum_de": "Beruf → ser", "warum_en": "job → ser"},
+      {"satz": "Las llaves ___ en la mesa.", "loesung": "están", "optionen": ["son", "están"], "de": "Die Schlüssel liegen auf dem Tisch.", "en": "The keys are on the table.", "warum_de": "Ort einer Sache → estar", "warum_en": "location of a thing → estar"},
+      {"satz": "Hoy ___ martes.", "loesung": "es", "optionen": ["es", "está"], "de": "Heute ist Dienstag.", "en": "Today is Tuesday.", "warum_de": "Datum, Wochentag → ser", "warum_en": "date, day of the week → ser"},
+      {"satz": "El café ___ muy caliente.", "loesung": "está", "optionen": ["es", "está"], "de": "Der Kaffee ist sehr heiß.", "en": "The coffee is very hot.", "warum_de": "Zustand gerade jetzt → estar", "warum_en": "state right now → estar"},
+      {"satz": "Nosotros ___ alemanes.", "loesung": "somos", "optionen": ["somos", "estamos"], "de": "Wir sind Deutsche.", "en": "We are German.", "warum_de": "Nationalität → ser", "warum_en": "nationality → ser"},
+      {"satz": "Los niños ___ jugando en el jardín.", "loesung": "están", "optionen": ["son", "están"], "de": "Die Kinder spielen gerade im Garten.", "en": "The children are playing in the garden.", "warum_de": "Verlaufsform estar + -ando/-iendo", "warum_en": "continuous form: estar + -ando/-iendo"},
+      {"satz": "La boda ___ en una iglesia antigua.", "loesung": "es", "optionen": ["es", "está"], "de": "Die Hochzeit findet in einer alten Kirche statt.", "en": "The wedding is in an old church.", "warum_de": "Ort eines Ereignisses → ser", "warum_en": "location of an event → ser"},
+      {"satz": "Mi novio ___ muy simpático.", "loesung": "es", "optionen": ["es", "está"], "de": "Mein Freund ist sehr nett.", "en": "My boyfriend is very nice.", "warum_de": "Charaktereigenschaft → ser", "warum_en": "personality trait → ser"},
+      {"satz": "¿Dónde ___ la estación de tren?", "loesung": "está", "optionen": ["es", "está"], "de": "Wo ist der Bahnhof?", "en": "Where is the train station?", "warum_de": "Ort eines Gebäudes → estar", "warum_en": "location of a building → estar"},
+      {"satz": "¡Qué guapa ___ hoy!", "loesung": "estás", "optionen": ["eres", "estás"], "de": "Wie hübsch du heute aussiehst!", "en": "You look lovely today!", "warum_de": "heute, gerade → estar (eres guapa = du bist grundsätzlich hübsch)", "warum_en": "today, right now → estar (eres guapa = you’re beautiful in general)"}
+    ],
+    "faq_de": [
+      ["Gibt es eine einfache Regel für ser und estar?", "*ser* = was etwas ist, *estar* = wie oder wo es gerade ist. Die ausführliche Erklärung mit allen Fällen steht im [Ratgeber zu ser und estar](/blog/ser-und-estar-unterschied/)."],
+      ["Ist „dauerhaft = ser, vorübergehend = estar“ richtig?", "Als Faustregel meistens, aber nicht immer: *Está muerto* (estar, obwohl dauerhaft) und *Es joven* (ser, obwohl es sich ändert). Besser: Identität und Eigenschaft → ser, Zustand und Ort → estar."],
+      ["Wie oft sollte ich die Übung machen?", "Zwei- bis dreimal mit ein paar Tagen Abstand. Beim dritten Mal entscheidest du nicht mehr nach Regel, sondern nach Gefühl – genau das ist das Ziel."]
+    ],
+    "faq_en": [
+      ["Is there a simple rule for ser and estar?", "*ser* = what something is, *estar* = how or where it is right now. Identity and characteristics take ser, states and locations take estar."],
+      ["Is “permanent = ser, temporary = estar” correct?", "Often, but not always: *Está muerto* (estar, although permanent) and *Es joven* (ser, although it changes). The identity/state distinction works better."],
+      ["How often should I do this exercise?", "Two or three times, a few days apart. By the third round you’ll choose by feel rather than by rule – and that’s the goal."]
+    ]
+  }
+]

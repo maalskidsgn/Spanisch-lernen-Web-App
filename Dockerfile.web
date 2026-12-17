@@ -20,6 +20,10 @@
 FROM node:22-slim AS bauen
 WORKDIR /app
 
+# Python für den Ratgeber-Bau (scripts/blog/baue.py): Er läuft bei jedem Bau
+# mit dem heutigen Datum und schaltet so die geplanten Beiträge frei.
+RUN apt-get update && apt-get install -y --no-install-recommends python3 tzdata && rm -rf /var/lib/apt/lists/*
+
 COPY package.json package-lock.json ./
 RUN npm ci
 

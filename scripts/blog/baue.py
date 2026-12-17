@@ -13,6 +13,7 @@ import html
 import json
 import os
 import shutil
+import sys
 from datetime import date
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +22,8 @@ PUBLIC = os.path.join(APP, "public")
 BLOG = os.path.join(PUBLIC, "blog")
 SOCIAL = os.path.expanduser("~/habloo-social")
 DOMAIN = "https://habloo.de"
+sys.path.insert(0, HIER)
+from verlinkung import freigegeben, weiter as weiter_wahl, kontextlinks, bericht, tag_von, neueste_zuerst  # noqa: E402
 e = html.escape
 
 LOGO = '<svg viewBox="0 0 44 44"><path d="M8 5h28a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H19l-8 7v-7H8a6 6 0 0 1-6-6V11a6 6 0 0 1 6-6z" fill="#fff"/><path d="M22 9.5c1 4 2.1 5.1 6.1 6.1-4 1-5.1 2.1-6.1 6.1-1-4-2.1-5.1-6.1-6.1 4-1 5.1-2.1 6.1-6.1z" fill="#ff6c00"/><circle cx="32.5" cy="12" r="2.1" fill="#ff9a40"/></svg>'
@@ -274,7 +277,7 @@ def ratgeber_beitrag(d):
             if i == len(d["abschnitte"]) // 2 - 1:
                 teile.append(cta(slug))
         faq_html = "".join(f"<details><summary>{e(q)}</summary><p>{text(a)}</p></details>" for q, a in d["faq"])
-        verwandt = [r for r in RATGEBER if r["slug"] in d.get("weiter", [])]
+        verwandt = weiter_wahl(d, LIVE)
         weiter = "".join(f'<a class="karte" href="/blog/{r["slug"]}/"><div class="tag">{e(r["tag"])}</div><h2>{e(r["titel"])}</h2><p>{e(r["beschreibung"])}</p></a>' for r in verwandt)
         schema = {"@context": "https://schema.org", "@graph": [
             {"@type": "Article", "headline": d["titel"], "description": d["beschreibung"], "inLanguage": "de",
@@ -287,12 +290,14 @@ def ratgeber_beitrag(d):
                 {"@type": "ListItem", "position": 2, "name": "Ratgeber", "item": f"{DOMAIN}/blog/"},
                 {"@type": "ListItem", "position": 3, "name": d["kurz"], "item": f"{DOMAIN}/blog/{slug}/"}]}]}
         extra = f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
+        koerper, gesetzt = kontextlinks("".join(teile), d, LIVE, lambda x: f"/blog/{x['slug']}/")
+        LINKS[slug] = gesetzt + [r["slug"] for r in verwandt] + re.findall(r'href="/blog/([a-z0-9-]+)/', koerper + faq_html)
         inhalt = f"""<main>
 <div class="brot"><a href="/">Habloo</a> › <a href="/blog/">Ratgeber</a> › {e(d['kurz'])}</div>
 <h1>{e(d['titel'])}</h1>
 <p class="lead">{text(d['anreisser'])}</p>
 <p class="meta">{d['lesezeit']} Minuten Lesezeit · zuletzt geprüft Dezember 2026</p>
-{''.join(teile)}
+{koerper}
 <h2>Häufige Fragen</h2>
 {faq_html}
 {cta(slug)}
@@ -302,30 +307,53 @@ def ratgeber_beitrag(d):
     return f
 
 
-BEITRAEGE = [ratgeber_beitrag(d) for d in RATGEBER] + [schlaf]
+LIVE = freigegeben(RATGEBER)
+LINKS = {}
+BEITRAEGE = [ratgeber_beitrag(d) for d in neueste_zuerst(LIVE)] + [schlaf]
+CLUSTER = [("start", "Einstieg & Planung"), ("apps", "Apps im Vergleich"), ("vokabeln", "Vokabeln"), ("grammatik", "Grammatik"),
+           ("hoeren", "Hören & Verstehen"), ("sprechen", "Sprechen"), ("reise", "Reise & Alltag"), ("beruf", "Beruf"), ("motivation", "Dranbleiben")]
 
 
 def main():
     os.makedirs(BLOG, exist_ok=True)
-    karten, urls = "", ["/", "/blog/"]
+    # Ordner von Beiträgen, die es (noch) nicht gibt, weg – sonst bliebe Altes liegen
+    erlaubt = {d["slug"] for d in LIVE} | {"spanisch-lernen-im-schlaf"}
+    for name in os.listdir(BLOG):
+        if os.path.isdir(os.path.join(BLOG, name)) and name not in erlaubt:
+            shutil.rmtree(os.path.join(BLOG, name))
+    karte = lambda pfad, tag, titel, beschreibung: f'<a class="karte" href="{pfad}"><div class="tag">{e(tag)}</div><h2>{e(titel)}</h2><p>{e(beschreibung)}</p></a>'
+    urls = [("/", None), ("/blog/", None)]
+    schlaf_karte = ""
     for f in BEITRAEGE:
         slug, titel, beschreibung, inhalt, extra, tag = f()
         pfad = f"/blog/{slug}/"
         open(os.path.join(BLOG, slug, "index.html"), "w", encoding="utf-8").write(seite(titel, beschreibung, pfad, inhalt, extra))
-        karten += f'<a class="karte" href="{pfad}"><div class="tag">{e(tag)}</div><h2>{e(titel)}</h2><p>{e(beschreibung)}</p></a>'
-        urls.append(pfad)
+        d = next((x for x in LIVE if x["slug"] == slug), None)
+        urls.append((pfad, d.get("geaendert", tag_von(d)) if d else None))
+        if not d:
+            schlaf_karte = karte(pfad, tag, titel, beschreibung)
+    neu = neueste_zuerst(LIVE)[:3]
+    gruppen = f'<h2>Neu im Ratgeber</h2><div class="liste">{"".join(karte("/blog/" + d["slug"] + "/", d["tag"], d["titel"], d["beschreibung"]) for d in neu)}</div>'
+    for c, name in CLUSTER:
+        teil = [d for d in neueste_zuerst(LIVE) if d.get("cluster") == c]
+        if teil or (c == "vokabeln" and schlaf_karte):
+            gruppen += f'<h2>{e(name)}</h2><div class="liste">' + "".join(karte(f"/blog/{d['slug']}/", d["tag"], d["titel"], d["beschreibung"]) for d in teil) + (schlaf_karte if c == "vokabeln" else "") + "</div>"
     index = f"""<main><h1>Spanisch-Ratgeber</h1>
-<p class="lead">Vokabellisten, Grammatik kurz erklärt und Tipps, wie du Spanisch wirklich behältst – vom Habloo-Team.</p>
-<div class="liste">{karten}</div></main>"""
+<p class="lead">Ehrliche Antworten rund ums Spanischlernen: welche App hilft, was kostenlos geht, wie Vokabeln hängen bleiben und wie du ins Sprechen kommst – vom Habloo-Team.</p>
+{gruppen}{cta("uebersicht")}</main>"""
     open(os.path.join(BLOG, "index.html"), "w", encoding="utf-8").write(
-        seite("Spanisch-Ratgeber: Vokabeln, Grammatik & Lerntipps | Habloo",
-              "Vokabellisten, Grammatik kurz erklärt und Lerntipps für Spanisch-Anfänger – kostenlos von Habloo.", "/blog/", index))
-    heute = date.today().isoformat()
+        seite("Spanisch-Ratgeber: Apps, Vokabeln & Lerntipps | Habloo",
+              "Ehrliche Ratgeber zum Spanischlernen: Apps im Vergleich, kostenlos lernen, Vokabeln, Hören, Sprechen und Lernpläne – von Habloo.", "/blog/", index))
+    stand = max(tag_von(d) for d in LIVE)
     open(os.path.join(PUBLIC, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{DOMAIN}{u}</loc><lastmod>{heute}</lastmod></url>\n" for u in urls) + "</urlset>\n")
-    open(os.path.join(PUBLIC, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
-    print(f"✓ {len(BEITRAEGE)} Beitrag/Beiträge, Übersicht, sitemap.xml, robots.txt → public/")
+        + "".join(f"  <url><loc>{DOMAIN}{u}</loc><lastmod>{t or stand}</lastmod></url>\n" for u, t in urls) + "</urlset>\n")
+    open(os.path.join(PUBLIC, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\nSitemap: {DOMAIN}/sitemap-lernen.xml\n")
+    bericht(LIVE, LINKS)
+    geplant = [d for d in RATGEBER if d not in LIVE]
+    leer = [d["ab"] for d in geplant if not d.get("abschnitte")]
+    print(f"✓ {len(LIVE)} Ratgeber live (+ Schlaf), {len(geplant)} geplant bis {max((tag_von(d) for d in geplant), default='–')}"
+          + (f", davon {len(leer)} noch ohne Text (ab {min(leer)})" if leer else "") + " → public/blog/")
 
 
 if __name__ == "__main__":

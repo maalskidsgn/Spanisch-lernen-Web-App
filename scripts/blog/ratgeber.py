@@ -10,6 +10,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "spanisch-lernen-app",
+        "cluster": "apps",
+        "stichworte": ["Spanisch-App", "App zum Spanischlernen", "Lern-Apps"],
         "tag": "Apps im Vergleich",
         "kurz": "Spanisch lernen App",
         "datum": "2026-12-16",
@@ -70,6 +72,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "spanisch-kostenlos-lernen",
+        "cluster": "start",
+        "stichworte": ["Spanisch kostenlos", "kostenlos lernen", "kostenlos Spanisch"],
         "tag": "Kostenlos lernen",
         "kurz": "Spanisch kostenlos lernen",
         "datum": "2026-12-16",
@@ -130,6 +134,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "spanische-vokabeln-lernen",
+        "cluster": "vokabeln",
+        "stichworte": ["Vokabeltrainer", "Karteikarten", "verteilte Wiederholung"],
         "tag": "Vokabeln",
         "kurz": "Spanische Vokabeln lernen",
         "datum": "2026-12-16",
@@ -182,6 +188,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "duolingo-spanisch-alternative",
+        "cluster": "apps",
+        "stichworte": ["Duolingo"],
         "tag": "Apps im Vergleich",
         "kurz": "Duolingo-Alternative",
         "datum": "2026-12-16",
@@ -238,6 +246,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "spanisch-lernen-mit-videos",
+        "cluster": "hoeren",
+        "stichworte": ["YouTube", "spanische Videos", "mit Videos"],
         "tag": "Hörverstehen",
         "kurz": "Spanisch mit Videos lernen",
         "datum": "2026-12-16",
@@ -288,6 +298,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "spanisch-sprechen-ueben-ki",
+        "cluster": "sprechen",
+        "stichworte": ["Sprechtrainer", "KI-Gesprächspartner", "Sprechen üben", "mit einer KI"],
         "tag": "Sprechen",
         "kurz": "Spanisch sprechen üben mit KI",
         "datum": "2026-12-16",
@@ -339,6 +351,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "spanisch-lernen-in-3-monaten",
+        "cluster": "start",
+        "stichworte": ["drei Monaten", "3 Monaten", "Lernplan"],
         "tag": "Lernplan",
         "kurz": "Spanisch in 3 Monaten",
         "datum": "2026-12-16",
@@ -412,6 +426,8 @@ RATGEBER = [
     # ============================================================
     {
         "slug": "babbel-alternative-spanisch",
+        "cluster": "apps",
+        "stichworte": ["Babbel"],
         "tag": "Apps im Vergleich",
         "kurz": "Babbel-Alternative",
         "datum": "2026-12-16",
@@ -468,3 +484,7 @@ RATGEBER = [
         "weiter": ["duolingo-spanisch-alternative", "spanisch-lernen-app", "spanisch-kostenlos-lernen"],
     },
 ]
+
+# Plan Januar–Juni 2027 (jeden Montag einer, Freigabe nach "ab")
+from ratgeber_2027 import RATGEBER_2027  # noqa: E402
+RATGEBER += RATGEBER_2027
