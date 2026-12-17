@@ -74,6 +74,11 @@ summary{font-weight:900;cursor:pointer}
 .liste .tag{font-size:14px;font-weight:800;color:var(--dunkel);letter-spacing:.06em;text-transform:uppercase}
 .liste h2{margin:6px 0 8px;font-size:26px}
 .liste p{margin:0;color:var(--muted)}
+.laden{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.laden a{color:#fff;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 18px;font-weight:800;font-size:15px;text-decoration:none}
+.laden a:hover{border-color:#fff}
+.tabelle{padding:8px 14px;overflow-x:auto}
+main ul{padding-left:22px}main li{margin-bottom:8px}
 .fuss{border-top:1px solid var(--line);padding:30px 20px;text-align:center;font-size:15px;color:var(--muted)}
 .fuss a{color:var(--muted);margin:0 10px}
 @media(max-width:600px){.nav .weg{display:none}body{font-size:17px}.karte{padding:18px}td{padding:8px 6px}}
@@ -212,7 +217,92 @@ spieler.addEventListener('ended',function(){{if(aktiv)aktiv.classList.remove('an
     return slug, titel, beschreibung, inhalt, extra, "Vokabeln · A1"
 
 
-BEITRAEGE = [schlaf]
+# ───────────────────────── Ratgeber aus Daten (scripts/blog/ratgeber.py) ─────────────────────────
+import re
+import sys
+sys.path.insert(0, HIER)
+from ratgeber import RATGEBER  # noqa: E402
+
+IOS = "https://apps.apple.com/de/app/habloo/id6828830288"
+PLAY = "https://play.google.com/store/apps/details?id=de.habloo.app"
+
+
+def text(s):
+    """Mini-Markdown: **fett**, *kursiv*, [Text](Adresse) – alles andere wird maskiert."""
+    s = e(s, quote=False)
+    s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
+    return s
+
+
+def baustein(b):
+    if isinstance(b, str):
+        return f"<p>{text(b)}</p>"
+    if "h3" in b:
+        return f"<h3>{text(b['h3'])}</h3>"
+    if "liste" in b:
+        return "<ul>" + "".join(f"<li>{text(x)}</li>" for x in b["liste"]) + "</ul>"
+    if "nummern" in b:
+        return '<ol class="schritte">' + "".join(f"<li>{text(x)}</li>" for x in b["nummern"]) + "</ol>"
+    if "kasten" in b:
+        titel = f"<strong>{text(b['titel'])}</strong><br>" if b.get("titel") else ""
+        return f'<p class="hinweis">{titel}{"<br>".join(text(x) for x in b["kasten"])}</p>'
+    if "tabelle" in b:
+        kopf = "".join(f"<th>{text(x)}</th>" for x in b["kopf"])
+        zeilen = "".join("<tr>" + "".join(f"<td>{text(x)}</td>" for x in z) + "</tr>" for z in b["tabelle"])
+        return f'<div class="karte tabelle"><table><thead><tr>{kopf}</tr></thead><tbody>{zeilen}</tbody></table></div>'
+    raise ValueError(f"Unbekannter Baustein: {b}")
+
+
+def cta(slug, titel="Probier es mit Habloo",
+        satz="150 Lektionen mit echten Stimmen, echte Videos mit Untertiteln und ein Vokabeltrainer, der sich merkt, was du vergisst. Der Einstieg kostet nichts."):
+    camp = f"ratgeber-{slug}"
+    play = f"{PLAY}&referrer=utm_source%3Dhabloo.de%26utm_medium%3Dratgeber%26utm_campaign%3D{camp}"
+    return (f'<div class="cta"><h2>{e(titel)}</h2><p>{e(satz)}</p>'
+            f'<a class="btn" href="/?utm_source=habloo.de&amp;utm_medium=ratgeber&amp;utm_campaign={camp}">Kostenlos im Browser starten</a>'
+            f'<div class="laden"><a href="{IOS}?ct={camp}&amp;mt=8">App Store</a><a href="{e(play)}">Google Play</a></div></div>')
+
+
+def ratgeber_beitrag(d):
+    def f():
+        slug = d["slug"]
+        os.makedirs(os.path.join(BLOG, slug), exist_ok=True)
+        teile = []
+        for i, a in enumerate(d["abschnitte"]):
+            teile.append(f"<h2>{text(a['h2'])}</h2>" + "".join(baustein(b) for b in a["inhalt"]))
+            if i == len(d["abschnitte"]) // 2 - 1:
+                teile.append(cta(slug))
+        faq_html = "".join(f"<details><summary>{e(q)}</summary><p>{text(a)}</p></details>" for q, a in d["faq"])
+        verwandt = [r for r in RATGEBER if r["slug"] in d.get("weiter", [])]
+        weiter = "".join(f'<a class="karte" href="/blog/{r["slug"]}/"><div class="tag">{e(r["tag"])}</div><h2>{e(r["titel"])}</h2><p>{e(r["beschreibung"])}</p></a>' for r in verwandt)
+        schema = {"@context": "https://schema.org", "@graph": [
+            {"@type": "Article", "headline": d["titel"], "description": d["beschreibung"], "inLanguage": "de",
+             "author": {"@type": "Organization", "name": "Habloo"},
+             "publisher": {"@type": "Organization", "name": "Habloo", "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/apple-touch-icon.png"}},
+             "datePublished": d["datum"], "dateModified": d.get("geaendert", d["datum"]), "mainEntityOfPage": f"{DOMAIN}/blog/{slug}/"},
+            {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"\[([^\]]+)\]\([^)]+\)|\*", lambda m: m.group(1) or "", a)}} for q, a in d["faq"]]},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Habloo", "item": f"{DOMAIN}/"},
+                {"@type": "ListItem", "position": 2, "name": "Ratgeber", "item": f"{DOMAIN}/blog/"},
+                {"@type": "ListItem", "position": 3, "name": d["kurz"], "item": f"{DOMAIN}/blog/{slug}/"}]}]}
+        extra = f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
+        inhalt = f"""<main>
+<div class="brot"><a href="/">Habloo</a> › <a href="/blog/">Ratgeber</a> › {e(d['kurz'])}</div>
+<h1>{e(d['titel'])}</h1>
+<p class="lead">{text(d['anreisser'])}</p>
+<p class="meta">{d['lesezeit']} Minuten Lesezeit · zuletzt geprüft Dezember 2026</p>
+{''.join(teile)}
+<h2>Häufige Fragen</h2>
+{faq_html}
+{cta(slug)}
+{'<h2>Weiterlesen</h2><div class="liste">' + weiter + '</div>' if weiter else ''}
+</main>"""
+        return slug, d["seitentitel"], d["beschreibung"], inhalt, extra, d["tag"]
+    return f
+
+
+BEITRAEGE = [ratgeber_beitrag(d) for d in RATGEBER] + [schlaf]
 
 
 def main():
