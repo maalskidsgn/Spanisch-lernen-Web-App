@@ -3,9 +3,3 @@
 > Habloo – App zum Spanischlernen: 150 vertonte Lektionen, echte Videos mit Untertiteln, ein Vokabeltrainer, der sich merkt, was du vergisst, und Habla zum Sprechen. Der Einstieg kostet nichts.
 
 - [Ratgeber](https://habloo.de/blog/)
-
-## Spanische Vokabellisten
-
-
-## Spanisch-Übungen
-

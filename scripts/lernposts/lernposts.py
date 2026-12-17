@@ -425,7 +425,7 @@ document.getElementById('alle').onclick=function(){document.querySelectorAll('ol
         kopf = (f"# {S['marke']}\n\n> {S['marke']} – {('App zum ' + sp_name + 'lernen') if self.ui == 'de' else (sp_name + ' learning app')}: "
                 + (T["cta_s"][S["sprache"]]) + "\n\n")
         teile = [kopf, f"- [{T['ratgeber']}]({S['domain']}{S['ratgeber']})\n"]
-        for typ in ("vokabeln", "uebungen"):
+        for typ in [t for t in ("vokabeln", "uebungen") if self.live[t]]:
             teile.append(f"\n## {(T['hub_v'] if typ == 'vokabeln' else T['hub_u'])[S['sprache']][0]}\n\n")
             for d in self.live[typ]:
                 teile.append(f"- [{d[f'titel_{self.ui}']}]({S['domain']}{self.url(d)}): {d[f'kurz_{self.ui}']}\n")
