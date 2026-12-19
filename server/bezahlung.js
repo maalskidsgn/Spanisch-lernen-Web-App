@@ -350,7 +350,11 @@ export async function verarbeiteMeldung(ereignis) {
       if (d.billing_reason === 'subscription_create') {
         const meta = d.subscription_details?.metadata || d.parent?.subscription_details?.metadata || {}
         if (!meta.app || meta.app === APP_KENNUNG) {
-          const zeitraum = d.lines?.data?.[0]?.price?.recurring?.interval || d.lines?.data?.[0]?.plan?.interval
+          // Neuere Stripe-Versionen haben in der Rechnungszeile kein price/plan mehr –
+          // deshalb zuerst den Tarif aus den Abo-Metadaten nehmen (monat | jahr).
+          const zeile = d.lines?.data?.[0]
+          const zeitraum = meta.tarif === 'jahr' ? 'year' : meta.tarif === 'monat' ? 'month'
+            : zeile?.price?.recurring?.interval || zeile?.plan?.interval || zeile?.pricing?.price_details?.recurring?.interval
           meldeNeuesAbo({ nutzerId: meta.nutzer_id, tarif: zeitraum === 'year' ? 'jaehrlich' : 'monatlich', quelle: 'stripe', betrag: (d.amount_paid ?? 0) / 100, waehrung: d.currency, test: d.livemode === false })
         }
       }
