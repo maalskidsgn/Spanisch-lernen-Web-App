@@ -50,7 +50,7 @@ let ansicht = 'lehrer', laedt = false, fehler = ''
 function bibliothek() {
   const t = filter.text.toLowerCase()
   const liste = BIB.filter((u) => (!filter.niveau || u.niveau.startsWith(filter.niveau)) && (!filter.modul || u.modul === filter.modul) && (!t || (u.titel + u.info).toLowerCase().includes(t)))
-  return `<div class="karte"><h2>1 · Biblioteca de ejercicios</h2>
+  return `<div class="karte"><h2><span class="nr">1</span>Biblioteca de ejercicios</h2>
   <div class="reihe">
     <select id="fNiv">${['', 'A1', 'A2', 'B1', 'B2'].map((n) => `<option value="${n}" ${filter.niveau === n ? 'selected' : ''}>${n || 'Todos los niveles'}</option>`).join('')}</select>
     <select id="fMod"><option value="">Todos los temas</option><option value="temas" ${filter.modul === 'temas' ? 'selected' : ''}>💬 Temas de conversación</option>
@@ -64,7 +64,7 @@ function bibliothek() {
 
 function stundeKarte() {
   const gew = st.gewaehlt.map((id) => BIB.find((u) => u.id === id)).filter(Boolean)
-  return `<div class="karte"><h2>2 · Tu clase (60 min, 4–8 alumnos)</h2>
+  return `<div class="karte"><h2><span class="nr">2</span>Tu clase · 60 min · 4–8 alumnos</h2>
   <div class="reihe"><input id="sThema" placeholder="Tema, p. ej. Pedir en un restaurante" value="${esc(st.thema)}" style="flex:2">
   <select id="sNiv">${['A1', 'A2', 'B1', 'B2'].map((n) => `<option ${st.niveau === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
   <div class="reihe" style="margin-top:8px"><input id="sDat" type="date" value="${st.datum}"><input id="sZeit" type="time" value="${st.uhrzeit}"><input id="sLink" placeholder="Enlace Meet/Zoom" value="${esc(st.link)}" style="flex:1"></div>
@@ -76,13 +76,13 @@ function stundeKarte() {
 }
 
 function planKarte() {
-  if (!st.plan) return `<div class="karte"><h2>3 · Guía + tareas</h2><p class="hinweis">Elige ejercicios y pulsa „Crear“. La IA (Claude) prepara el desarrollo de los 60 minutos, los errores típicos y las tareas para los alumnos. Después puedes ajustarlo en el chat („más hablar“, „más fácil“…).</p></div>`
+  if (!st.plan) return `<div class="karte"><h2><span class="nr">3</span>Guía + tareas</h2><p class="hinweis">Elige ejercicios y pulsa „Crear“. La IA (Claude) prepara el desarrollo de los 60 minutos, los errores típicos y las tareas para los alumnos. Después puedes ajustarlo en el chat („más hablar“, „más fácil“…).</p></div>`
   const { leitfaden: l, todos: t } = st.plan
-  return `<div class="karte"><h2>💬 Ajustar con la IA</h2>
+  return `<div class="karte"><h2><span class="nr">✨</span>Ajustar con la IA</h2>
   <div class="chat">${st.verlauf.map((m) => `<div class="msg ${m.role === 'user' ? 'u' : 'a'}">${esc(m.content)}</div>`).join('')}</div>
   <div class="reihe"><input id="chatTxt" placeholder="p. ej. más hablar, más fácil, añade un juego de rol…" style="flex:1"><button class="knopf b" id="chatGo" ${laedt ? 'disabled' : ''}>${laedt ? '<span class="lade"></span>' : 'Enviar'}</button></div>
   <div class="reihe" style="margin-top:8px">${['Más hablar', 'Más fácil', 'Más difícil', 'Más juegos'].map((x) => `<button class="knopf h" data-schnell="${x}">${x}</button>`).join('')}</div></div>
-  <div class="karte"><h2>3 · ${esc(l.titel)}</h2><p><b>Objetivo:</b> ${esc(l.ziel)}</p>
+  <div class="karte"><h2><span class="nr">3</span>${esc(l.titel)}</h2><p><b>Objetivo:</b> ${esc(l.ziel)}</p>
   ${l.ablauf.map((a) => `<div class="schritt"><b>${esc(a.minuten)} min</b> · ${esc(a.phase)} <span class="chip">${esc(a.art)}</span><div>${esc(a.anleitung)}</div>${a.beispiele.length ? `<ul>${a.beispiele.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}</div>`).join('')}
   <h3>Errores típicos</h3><ul>${l.fehlerschwerpunkte.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
   <h3>Tareas para los alumnos</h3><p class="hinweis">Antes:</p><ul>${t.vorher.map((x) => `<li>${esc(x.de)}</li>`).join('')}</ul><p class="hinweis">Después:</p><ul>${t.nachher.map((x) => `<li>${esc(x.de)}</li>`).join('')}</ul>
@@ -91,12 +91,12 @@ function planKarte() {
 }
 
 function zeigeLehrer() {
-  $('#app').innerHTML = kopf(true) + `<main><div class="raster"><div>${bibliothek()}</div><div>${stundeKarte()}${planKarte()}</div></div></main>`
+  $('#app').innerHTML = kopf(true) + `<main><h1 class="titel">¡Hola, <span>Yulibeth</span>!</h1><p class="unter">Prepara tu clase grupal: elige ejercicios y deja que la IA haga el resto.</p><div class="raster"><div>${bibliothek()}</div><div>${stundeKarte()}${planKarte()}</div></div></main>`
   binde()
 }
 
 function kopf(lehrer) {
-  return `<div class="kopf"><b>Hab<span>loo</span></b><span class="tag">${lehrer ? 'Clase grupal · prueba' : 'Gruppenstunde'}</span>
+  return `<div class="kopf"><span class="logo"><span class="logo-badge"><svg viewBox="0 0 44 44"><path d="M8 5h28a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H19l-8 7v-7H8a6 6 0 0 1-6-6V11a6 6 0 0 1 6-6z" fill="currentColor"/><path d="M22 9.5c1 4 2.1 5.1 6.1 6.1-4 1-5.1 2.1-6.1 6.1-1-4-2.1-5.1-6.1-6.1 4-1 5.1-2.1 6.1-6.1z" fill="#ff6c00"/><circle cx="32.5" cy="12" r="2.1" fill="#ff9a40"/></svg></span>Habloo</span><span class="tag">${lehrer ? 'Clase grupal · prueba' : 'Gruppenstunde'}</span>
   ${lehrer ? `<div class="tabs"><button class="${ansicht === 'lehrer' ? 'an' : ''}" data-tab="lehrer">Profesora</button><button class="${ansicht === 'schueler' ? 'an' : ''}" data-tab="schueler">Vista alumno</button></div>` : ''}</div>`
 }
 
@@ -149,12 +149,12 @@ async function frageKi(nachricht) {
 
 // ---------- PDFs (Druckansicht → „Als PDF sichern“) ----------
 const DRUCK_CSS = `@page{size:A4;margin:14mm}*{box-sizing:border-box}body{font-family:Nunito,sans-serif;color:#000041;background:#fdf7f1;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.k{background:#fff;border-radius:18px;padding:14px 18px;margin:0 0 12px;break-inside:avoid;border:1.5px solid #eee5da}
-.top{background:#000041;color:#fff;border-radius:22px;padding:20px 24px;margin-bottom:14px}.top b{font-size:22px;font-weight:900}.top b span{color:#ff6b35}
+.k{background:#fff;border-radius:18px;padding:14px 18px;margin:0 0 12px;break-inside:avoid;border:1.5px solid #f1e7dc}
+.top{background:#000041;color:#fff;border-radius:22px;padding:20px 24px;margin-bottom:14px}.top b{font-size:22px;font-weight:900}.top b span{color:#ff6c00}
 .top h1{margin:8px 0 4px;font-size:26px;font-weight:900}.top p{margin:0;opacity:.85}
-h2{font-size:16px;margin:0 0 8px;color:#ff6b35;font-weight:900}.s{border-left:4px solid #ff6b35;padding:4px 12px;margin:8px 0}.s b{color:#ff6b35}
+h2{font-size:16px;margin:0 0 8px;color:#ff6c00;font-weight:900}.s{border-left:4px solid #ff6c00;padding:4px 12px;margin:8px 0}.s b{color:#ff6c00}
 ul{margin:4px 0;padding-left:20px}li{margin:2px 0}.chip{font-size:10px;font-weight:800;background:#fdf7f1;border-radius:99px;padding:1px 7px}
-.box{display:inline-block;width:13px;height:13px;border:2px solid #ff6b35;border-radius:4px;margin-right:8px;vertical-align:-2px}.z{border-bottom:1.5px dashed #ccc;padding:7px 0}
+.box{display:inline-block;width:13px;height:13px;border:2px solid #ff6c00;border-radius:4px;margin-right:8px;vertical-align:-2px}.z{border-bottom:1.5px dashed #ccc;padding:7px 0}
 .fuss{text-align:center;font-size:11px;color:#6b6b85;margin-top:10px}`
 function drucke(titel, inhalt) {
   const w = window.open('', '_blank')
@@ -196,7 +196,7 @@ function zeigeSchueler(daten, nurSchueler) {
   const alle = [...daten.vorher, ...daten.nachher].length, fertig = Object.values(erledigt).filter(Boolean).length
   $('#app').innerHTML = kopf(!nurSchueler) + `<main style="max-width:680px">
   <div class="reihe" style="justify-content:flex-end;margin-bottom:8px"><button class="knopf h" id="spr">${en ? '🇩🇪 Deutsch' : '🇬🇧 English'}</button></div>
-  <div class="karte" style="background:var(--b);color:#fff"><p style="margin:0;opacity:.8">${T('Deine Gruppenstunde', 'Your group class')} · ${esc(daten.niveau)} · 60 Min · ${T('mit', 'with')} Yulibeth</p><p class="gross">${esc(daten.thema || T('Noch kein Thema', 'No topic yet'))}</p><p style="margin:6px 0 12px">📅 ${esc(zeit)}</p>
+  <div class="karte held"><p style="margin:0;opacity:.8">${T('Deine Gruppenstunde', 'Your group class')} · ${esc(daten.niveau)} · 60 Min · ${T('mit', 'with')} Yulibeth</p><p class="gross">${esc(daten.thema || T('Noch kein Thema', 'No topic yet'))}</p><p style="margin:6px 0 12px">📅 ${esc(zeit)}</p>
   ${daten.link ? `<a class="knopf" href="${esc(daten.link)}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block">🎥 ${T('Zur Stunde (Meet/Zoom)', 'Join class (Meet/Zoom)')}</a>` : `<span class="hinweis" style="color:#fff9">${T('Link folgt', 'Link coming soon')}</span>`}</div>
   <div class="karte"><h2>${T('Deine To-dos', 'Your to-dos')} <span class="chip o">${fertig}/${alle}</span></h2>
   <h3>${T('Vor der Stunde', 'Before class')}</h3>${daten.vorher.map((x, i) => todo(x, 'v' + i)).join('') || `<p class="hinweis">–</p>`}
