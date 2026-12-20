@@ -2,6 +2,7 @@
 // nicht Teil der App. Lehrerin: Spanisch. Schüler-Ansicht: Deutsch/Englisch.
 import { LEKTIONEN, MODULE } from '../src/lektionen.js'
 import { API_URL } from '../src/api.js'
+import { db } from '../src/supabase.js'
 
 const $ = (s) => document.querySelector(s)
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
@@ -37,8 +38,9 @@ const BIB = [
 
 // ---------- Zustand ----------
 const LS = 'habloo-gruppe-test'
-const neu = () => ({ thema: '', niveau: 'A2', datum: '', uhrzeit: '18:00', link: '', gewaehlt: [], plan: null, verlauf: [] })
+const neu = () => ({ thema: '', niveau: 'A2', datum: '', uhrzeit: '18:00', link: '', gewaehlt: [], plan: null, verlauf: [], raum: 'habloo-' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36) })
 let st = Object.assign(neu(), JSON.parse(localStorage.getItem(LS) || '{}'))
+if (!st.raum) st.raum = neu().raum
 const speichern = () => localStorage.setItem(LS, JSON.stringify(st))
 const url = new URL(location.href)
 if (url.searchParams.get('code')) localStorage.setItem(LS + '-code', url.searchParams.get('code'))
@@ -88,7 +90,7 @@ function planKarte() {
   ${l.ablauf.map((a) => `<div class="schritt"><b>${esc(a.minuten)}′</b><div><span class="ph">${esc(a.phase)}</span> <span class="chip">${esc(a.art)}</span><div class="hinweis" style="color:var(--b)">${esc(a.anleitung)}</div>${a.beispiele.length ? `<ul>${a.beispiele.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}</div></div>`).join('')}
   <h3>Errores típicos</h3><ul>${l.fehlerschwerpunkte.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
   <h3>Tareas para los alumnos</h3><p class="hinweis">Antes:</p><ul>${t.vorher.map((x) => `<li>${esc(x.de)}</li>`).join('')}</ul><p class="hinweis">Después:</p><ul>${t.nachher.map((x) => `<li>${esc(x.de)}</li>`).join('')}</ul>
-  <div class="reihe" style="margin-top:14px"><button class="knopf" id="pdfL">📄 PDF guía profesora</button><button class="knopf b" id="pdfS">📄 PDF hoja alumnos</button><button class="knopf h" id="teilen">🔗 Copiar enlace alumnos</button><button class="knopf h" id="zuSchueler">👀 Ver como alumno</button></div>
+  <div class="reihe" style="margin-top:14px"><button class="knopf" id="pdfL">📄 PDF guía profesora</button><button class="knopf b" id="pdfS">📄 PDF hoja alumnos</button><button class="knopf h" id="teilen">🔗 Copiar enlace alumnos</button><button class="knopf h" id="zuSchueler">👀 Ver como alumno</button><button class="knopf b" id="live">🎥 Iniciar clase en vivo</button></div>
   <p class="hinweis" id="teilenInfo"></p></div>`
 }
 
@@ -129,6 +131,7 @@ function binde() {
   $('#chatTxt') && ($('#chatTxt').onkeydown = (e) => { if (e.key === 'Enter') $('#chatGo').click() })
   document.querySelectorAll('[data-schnell]').forEach((b) => (b.onclick = () => frageKi(b.dataset.schnell)))
   $('#pdfL') && ($('#pdfL').onclick = pdfLehrerin)
+  $('#live') && ($('#live').onclick = () => oeffneRaum(st.raum, 'Yulibeth (profesora)', st.plan?.leitfaden.titel || st.thema, true))
   $('#pdfS') && ($('#pdfS').onclick = pdfSchueler)
   $('#teilen') && ($('#teilen').onclick = async () => { const l = schuelerLink(); try { await navigator.clipboard.writeText(l); $('#teilenInfo').textContent = '¡Enlace copiado! ' + l } catch { $('#teilenInfo').textContent = l } })
   $('#zuSchueler') && ($('#zuSchueler').onclick = () => { ansicht = 'schueler'; zeige() })
@@ -192,35 +195,130 @@ function pdfSchueler(lang = 'de') {
 }
 
 // ---------- Schüler-Ansicht ----------
-const schuelerDaten = () => ({ thema: st.plan?.leitfaden.titel || st.thema, niveau: st.niveau, datum: st.datum, uhrzeit: st.uhrzeit, link: st.link,
+const schuelerDaten = () => ({ thema: st.plan?.leitfaden.titel || st.thema, niveau: st.niveau, datum: st.datum, uhrzeit: st.uhrzeit, link: st.link, raum: st.raum,
   vorher: st.plan?.todos.vorher || [], nachher: st.plan?.todos.nachher || [], blatt: st.plan?.todos.uebungsblatt || [] })
 const schuelerLink = () => location.origin + location.pathname + '#s=' + kodiere(schuelerDaten())
 let sprache = (navigator.language || 'de').startsWith('de') ? 'de' : 'en'
 
-function zeigeSchueler(daten, nurSchueler) {
+// ---------- Live-Videoraum (Jitsi, direkt auf der Seite) ----------
+// Für den Test über meet.jit.si. Für echten Betrieb eigener Jitsi-Server
+// (z. B. meet.habloo.de) – dann nur VIDEO_DOMAIN ändern.
+const VIDEO_DOMAIN = 'meet.jit.si'
+let jitsi = null
+function ladeJitsi() {
+  if (window.JitsiMeetExternalAPI) return Promise.resolve()
+  return new Promise((ok, f) => { const sc = document.createElement('script'); sc.src = `https://${VIDEO_DOMAIN}/external_api.js`; sc.onload = ok; sc.onerror = f; document.head.appendChild(sc) })
+}
+async function oeffneRaum(raum, name, thema, lehrer) {
+  const T = (de, en, es) => (lehrer ? es : sprache === 'en' ? en : de)
+  let o = document.getElementById('raum')
+  if (!o) { o = document.createElement('div'); o.id = 'raum'; document.body.appendChild(o) }
+  o.innerHTML = `<div class="raum-kopf"><div class="links">${LOGO}<span class="live">● LIVE</span><b class="raum-titel">${esc(thema || '')}</b></div>
+    <button class="knopf h" id="raumZu">${T('Verlassen', 'Leave', 'Salir')}</button></div><div id="raumVideo"><div class="leer" style="color:#fff">${T('Videoraum wird geladen…', 'Loading video room…', 'Cargando sala…')}</div></div>`
+  document.body.style.overflow = 'hidden'
+  const zu = () => { jitsi?.dispose(); jitsi = null; o.remove(); document.body.style.overflow = '' }
+  $('#raumZu').onclick = zu
+  try {
+    await ladeJitsi()
+    $('#raumVideo').innerHTML = ''
+    jitsi = new window.JitsiMeetExternalAPI(VIDEO_DOMAIN, {
+      roomName: raum, parentNode: $('#raumVideo'), width: '100%', height: '100%', lang: lehrer ? 'es' : sprache,
+      userInfo: { displayName: name },
+      configOverwrite: { prejoinPageEnabled: true, disableDeepLinking: true, subject: thema || 'Habloo', startWithAudioMuted: !lehrer },
+      interfaceConfigOverwrite: { SHOW_JITSI_WATERMARK: false, MOBILE_APP_PROMO: false },
+    })
+    jitsi.addListener('readyToClose', zu)
+  } catch { $('#raumVideo').innerHTML = `<div class="leer" style="color:#fff">${T('Video konnte nicht geladen werden.', 'Could not load video.', 'No se pudo cargar el vídeo.')}</div>` }
+}
+
+// ---------- Schüler: Anmeldung mit Habloo-Konto ----------
+let sitzung = null
+const nameVon = (u) => u?.user_metadata?.name || u?.user_metadata?.full_name || (u?.email || '').split('@')[0] || 'Alumno'
+async function pruefeSitzung() { try { sitzung = (await db?.auth.getSession())?.data?.session || null } catch { sitzung = null } }
+
+function zeigeLogin(daten) {
   const en = sprache === 'en', T = (de, e) => (en ? e : de)
-  const key = 'habloo-gruppe-erledigt-' + (daten.thema || '') + daten.datum
+  $('#app').innerHTML = kopf(false) + `<main class="schmal"><section class="karte login">
+    <div class="login-bild"><img src="${FOTO}" alt=""><span class="punkt"></span></div>
+    <h1 class="titel" style="font-size:30px">${T('Willkommen in deiner Gruppe', 'Welcome to your group')}</h1>
+    <p class="unter">${T('Melde dich mit deinem Habloo-Konto an, um', 'Sign in with your Habloo account to see')} <b>${esc(daten.thema || '')}</b> ${T('mit Yulibeth zu sehen.', 'with Yulibeth.')}</p>
+    <button class="knopf voll weiss" id="lgGoogle"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>${T('Mit Google anmelden', 'Continue with Google')}</button>
+    <div class="oder"><span>${T('oder mit E-Mail', 'or with email')}</span></div>
+    <input id="lgMail" type="email" placeholder="${T('E-Mail', 'Email')}" autocomplete="email">
+    <input id="lgPw" type="password" placeholder="${T('Passwort', 'Password')}" autocomplete="current-password">
+    <button class="knopf voll" id="lgGo">${T('Anmelden', 'Sign in')}</button>
+    <p class="fehler" id="lgFehler"></p>
+    <p class="hinweis">${T('Noch kein Konto?', 'No account yet?')} <a href="/" id="lgNeu">${T('Kostenlos bei Habloo registrieren', 'Sign up for free on Habloo')}</a></p>
+  </section></main>`
+  const merke = () => localStorage.setItem('habloo-gruppe-ziel', location.href)
+  $('#lgNeu').onclick = merke
+  $('#lgGoogle').onclick = async () => { merke(); await db.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + '/lehrer/' } }) }
+  const go = async () => {
+    $('#lgFehler').textContent = ''
+    const { error } = await db.auth.signInWithPassword({ email: $('#lgMail').value.trim(), password: $('#lgPw').value })
+    if (error) return ($('#lgFehler').textContent = T('Anmeldung fehlgeschlagen – E-Mail oder Passwort prüfen.', 'Sign-in failed – check email and password.'))
+    await pruefeSitzung(); zeige()
+  }
+  $('#lgGo').onclick = go
+  $('#lgPw').onkeydown = (e) => { if (e.key === 'Enter') go() }
+}
+
+function zeigeSchueler(daten, nurSchueler) {
+  if (nurSchueler && !sitzung) return zeigeLogin(daten)
+  const en = sprache === 'en', T = (de, e) => (en ? e : de)
+  const key = 'habloo-gruppe-erledigt-' + (daten.raum || daten.thema || '') + daten.datum
   const erledigt = JSON.parse(localStorage.getItem(key) || '{}')
-  const zeit = daten.datum ? new Date(daten.datum + 'T' + (daten.uhrzeit || '18:00')).toLocaleString(sprache, { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : T('Termin folgt', 'Date to be announced')
+  const start = daten.datum ? new Date(daten.datum + 'T' + (daten.uhrzeit || '18:00')) : null
+  const tag = start ? start.toLocaleDateString(sprache, { weekday: 'long', day: 'numeric', month: 'long' }) : T('Termin folgt', 'Date to be announced')
+  const uhr = start ? start.toLocaleTimeString(sprache, { hour: '2-digit', minute: '2-digit' }) : ''
+  const diff = start ? start - Date.now() : null
+  const bald = diff !== null && diff < 15 * 60e3 && diff > -75 * 60e3
+  const countdown = diff === null ? '' : diff > 864e5 ? T(`in ${Math.round(diff / 864e5)} Tagen`, `in ${Math.round(diff / 864e5)} days`)
+    : diff > 36e5 ? T(`in ${Math.round(diff / 36e5)} Std.`, `in ${Math.round(diff / 36e5)} h`) : diff > 0 ? T(`in ${Math.round(diff / 6e4)} Min.`, `in ${Math.round(diff / 6e4)} min`) : bald ? T('läuft gerade', 'live now') : T('vorbei', 'finished')
+  const alle = daten.vorher.length + daten.nachher.length, fertig = Object.values(erledigt).filter(Boolean).length
+  const pct = alle ? Math.round((fertig / alle) * 100) : 0
+  const ich = nameVon(sitzung?.user) || T('Schüler', 'Student')
   const todo = (x, k) => `<label class="todo ${erledigt[k] ? 'fertig' : ''}"><input type="checkbox" data-k="${k}" ${erledigt[k] ? 'checked' : ''}><span>${esc(x[sprache])}${x.lektion ? ` <span class="chip o">${T('App-Lektion', 'App lesson')}</span>` : ''}</span></label>`
-  const alle = [...daten.vorher, ...daten.nachher].length, fertig = Object.values(erledigt).filter(Boolean).length
-  $('#app').innerHTML = kopf(!nurSchueler) + `<main style="max-width:680px">
-  <div class="reihe" style="justify-content:flex-end;margin-bottom:8px"><button class="knopf h" id="spr">${en ? '🇩🇪 Deutsch' : '🇬🇧 English'}</button></div>
-  <div class="karte held"><div class="wer"><img src="${FOTO}" alt="">${T('Gruppenstunde mit', 'Group class with')} Yulibeth · ${esc(daten.niveau)} · 60 Min</div><p class="gross">${esc(daten.thema || T('Noch kein Thema', 'No topic yet'))}</p><p style="margin:6px 0 12px">📅 ${esc(zeit)}</p>
-  ${daten.link ? `<a class="knopf" href="${esc(daten.link)}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block">🎥 ${T('Zur Stunde (Meet/Zoom)', 'Join class (Meet/Zoom)')}</a>` : `<span class="hinweis" style="color:#fff9">${T('Link folgt', 'Link coming soon')}</span>`}</div>
-  <div class="karte"><h2>${T('Deine To-dos', 'Your to-dos')} <span class="chip o">${fertig}/${alle}</span></h2>
-  <h3>${T('Vor der Stunde', 'Before class')}</h3>${daten.vorher.map((x, i) => todo(x, 'v' + i)).join('') || `<p class="hinweis">–</p>`}
-  <h3>${T('Nach der Stunde', 'After class')}</h3>${daten.nachher.map((x, i) => todo(x, 'n' + i)).join('') || `<p class="hinweis">–</p>`}</div>
-  ${daten.blatt.length ? `<div class="karte"><h2>${T('Übungsblatt', 'Worksheet')}</h2><button class="knopf" id="sPdf">📄 ${T('Übungsblatt als PDF', 'Worksheet as PDF')}</button></div>` : ''}</main>`
+  $('#app').innerHTML = kopf(!nurSchueler) + `<main class="schmal">
+  <div class="reihe" style="justify-content:space-between;margin-bottom:16px"><span class="hinweis">${T('Hallo', 'Hi')} <b style="color:var(--b)">${esc(ich)}</b> 👋</span>
+    <div class="tabs klein"><button class="${!en ? 'an' : ''}" data-spr="de">DE</button><button class="${en ? 'an' : ''}" data-spr="en">EN</button></div></div>
+  <section class="karte held">
+    <div class="wer"><img src="${FOTO}" alt="">${T('Gruppenstunde mit', 'Group class with')} <b>Yulibeth</b></div>
+    <p class="gross">${esc(daten.thema || T('Noch kein Thema', 'No topic yet'))}</p>
+    <div class="meta"><span>📅 ${esc(tag)}</span>${uhr ? `<span>🕒 ${uhr}</span>` : ''}<span>⏱ 60 Min</span><span>🎯 ${esc(daten.niveau)}</span></div>
+    <div class="reihe" style="margin-top:22px;position:relative;z-index:1">
+      ${daten.raum ? `<button class="knopf ${bald ? 'puls' : ''}" id="beitreten">🎥 ${T('Live-Stunde beitreten', 'Join live class')}</button>` : ''}
+      ${countdown ? `<span class="zaehler">${esc(countdown)}</span>` : ''}
+      ${daten.link ? `<a class="knopf glas" href="${esc(daten.link)}" target="_blank" rel="noopener">${T('Ersatz-Link', 'Backup link')}</a>` : ''}
+    </div>
+  </section>
+  <div class="zwei">
+    <section class="karte"><div class="reihe" style="justify-content:space-between"><h2 style="margin:0">${T('Deine To-dos', 'Your to-dos')}</h2>
+      <div class="ring" style="--p:${pct}"><span>${fertig}/${alle}</span></div></div>
+      <h3>${T('Vor der Stunde', 'Before class')}</h3>${daten.vorher.map((x, i) => todo(x, 'v' + i)).join('') || `<p class="hinweis">–</p>`}
+      <h3>${T('Nach der Stunde', 'After class')}</h3>${daten.nachher.map((x, i) => todo(x, 'n' + i)).join('') || `<p class="hinweis">–</p>`}
+    </section>
+    <div>
+      ${daten.blatt.length ? `<section class="karte"><h2>📄 ${T('Übungsblatt', 'Worksheet')}</h2><p class="hinweis">${T(`${daten.blatt.length} Übungen zum Ausdrucken oder am Bildschirm.`, `${daten.blatt.length} exercises to print or do on screen.`)}</p><button class="knopf h voll" id="sPdf">${T('Als PDF öffnen', 'Open as PDF')}</button></section>` : ''}
+      <section class="karte"><h2>💡 ${T('So läuft die Stunde', 'How it works')}</h2><ul class="tipps">
+        <li>${T('Kamera & Mikro an – du sprichst ca. 70 % der Zeit', 'Camera & mic on – you speak ~70% of the time')}</li>
+        <li>${T('4–8 Leute auf deinem Niveau', '4–8 people at your level')}</li>
+        <li>${T('Fehler sind erwünscht – Yulibeth korrigiert sanft', 'Mistakes welcome – Yulibeth corrects gently')}</li></ul></section>
+    </div>
+  </div></main>`
   document.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { ansicht = b.dataset.tab; zeige() }))
-  $('#spr').onclick = () => { sprache = en ? 'de' : 'en'; zeigeSchueler(daten, nurSchueler) }
+  document.querySelectorAll('[data-spr]').forEach((b) => (b.onclick = () => { sprache = b.dataset.spr; zeigeSchueler(daten, nurSchueler) }))
   document.querySelectorAll('[data-k]').forEach((c) => (c.onchange = () => { erledigt[c.dataset.k] = c.checked; localStorage.setItem(key, JSON.stringify(erledigt)); zeigeSchueler(daten, nurSchueler) }))
+  $('#beitreten') && ($('#beitreten').onclick = () => oeffneRaum(daten.raum, ich, daten.thema, false))
   $('#sPdf') && ($('#sPdf').onclick = () => { const alt = st; st = { ...neu(), niveau: daten.niveau, datum: daten.datum, uhrzeit: daten.uhrzeit, thema: daten.thema, plan: { leitfaden: { titel: daten.thema }, todos: { vorher: daten.vorher, nachher: daten.nachher, uebungsblatt: daten.blatt } } }; pdfSchueler(sprache); st = alt })
 }
 
 function zeige() {
+  const ziel = localStorage.getItem('habloo-gruppe-ziel')
+  if (ziel && !location.hash && sitzung) { localStorage.removeItem('habloo-gruppe-ziel'); location.replace(ziel); return }
   const h = location.hash.match(/#s=(.+)/)
   if (h) { try { return zeigeSchueler(dekodiere(h[1]), true) } catch { /* kaputter Link */ } }
   ansicht === 'schueler' ? zeigeSchueler(schuelerDaten(), false) : zeigeLehrer()
 }
-zeige()
+pruefeSitzung().then(zeige)
+db?.auth.onAuthStateChange((_e, neu) => { const vorher = !!sitzung; sitzung = neu; if (vorher !== !!neu) zeige() })

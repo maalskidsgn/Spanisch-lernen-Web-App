@@ -83,3 +83,38 @@ ul{margin:6px 0;padding-left:20px}li{margin:4px 0;line-height:1.45}
 .gross{font-size:32px;font-weight:900;margin:14px 0 6px;letter-spacing:-.03em;line-height:1.1}
 .lade{display:inline-block;width:16px;height:16px;border:3px solid #fff8;border-top-color:#fff;border-radius:50%;animation:d 1s linear infinite;vertical-align:-3px;margin-right:6px}
 @keyframes d{to{transform:rotate(360deg)}}
+/* Schüler-Ansicht */
+.schmal{max-width:980px}
+.zwei{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:820px){.zwei{grid-template-columns:minmax(0,1fr)}}
+.tabs.klein button{padding:5px 12px;font-size:13px}
+.held{padding:34px}
+.held .wer b{color:#fff}
+.meta{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+.meta span{background:#ffffff14;border:1px solid #ffffff1f;border-radius:99px;padding:6px 12px;font-size:14px;font-weight:700}
+.zaehler{font-weight:800;opacity:.8}
+.knopf.glas{background:#ffffff1a;box-shadow:none;color:#fff;text-decoration:none;border:1px solid #ffffff33}
+.knopf.voll{width:100%;display:flex;justify-content:center;align-items:center;gap:10px}
+.knopf.weiss{background:#fff;color:var(--b);box-shadow:0 1px 2px rgba(0,0,65,.08),inset 0 0 0 1.5px var(--l)}
+.knopf.weiss:hover{background:var(--f)}
+.puls{animation:puls 1.8s ease infinite}
+@keyframes puls{0%,100%{box-shadow:0 0 0 0 #ff6c0080}60%{box-shadow:0 0 0 14px #ff6c0000}}
+.ring{--p:0;width:54px;height:54px;border-radius:50%;background:conic-gradient(var(--o) calc(var(--p)*1%),var(--f) 0);display:grid;place-items:center}
+.ring span{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:13px;font-weight:900}
+.tipps{list-style:none;padding:0}.tipps li{padding:10px 0;border-top:1px solid var(--f);font-weight:600}.tipps li:first-child{border:0}
+/* Login */
+.login{max-width:440px;margin:30px auto;text-align:center;padding:36px}
+.login .unter{margin-bottom:22px}
+.login input{width:100%;margin-bottom:10px}
+.login-bild{position:relative;width:88px;margin:0 auto 18px}
+.login-bild img{width:88px;height:88px;border-radius:28px;object-fit:cover;box-shadow:var(--sh2)}
+.login-bild .punkt{position:absolute;right:-4px;bottom:-4px;width:22px;height:22px;border-radius:50%;background:#2ecc71;border:4px solid #fff}
+.oder{display:flex;align-items:center;gap:12px;margin:18px 0;color:var(--g);font-size:13px;font-weight:700}
+.oder:before,.oder:after{content:"";flex:1;height:1px;background:var(--l)}
+.login a{color:var(--o);font-weight:800}
+/* Videoraum */
+#raum{position:fixed;inset:0;z-index:100;background:#05052a;display:flex;flex-direction:column}
+.raum-kopf{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;color:#fff}
+.raum-kopf .logo{color:#fff}.raum-titel{font-weight:800;opacity:.9}
+.live{background:#ff3b30;color:#fff;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:900;letter-spacing:.05em}
+#raumVideo{flex:1;margin:0 12px 12px;border-radius:22px;overflow:hidden;background:#0b0b3d}
