@@ -528,6 +528,27 @@ app.post('/api/meldung', async (req, res) => {
 const LISTMONK_URL = process.env.LISTMONK_URL || 'https://post.2.28.31.213.sslip.io'
 const TUTOREN_LISTE = process.env.LISTMONK_TUTOREN_LISTE || '41370e6c-1e8a-4301-8066-64149a7c9606'
 
+// Gruppenunterricht: Interesse + Wunschzeiten (GruppenInteresse.jsx, 20.12.2026)
+app.post('/api/gruppe/interesse', async (req, res) => {
+  const email = String(req.body.email || '').trim().toLowerCase().slice(0, 200)
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return res.status(400).json({ error: 'Keine gültige E-Mail.' })
+  const erlaubt = ['vormittags', 'abends', 'wochenende']
+  const zeiten = (Array.isArray(req.body.zeiten) ? req.body.zeiten : []).filter((z) => erlaubt.includes(z))
+  try {
+    const r = await fetch(LISTMONK_URL + '/api/public/subscription', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email, name: email.split('@')[0], list_uuids: [TUTOREN_LISTE], attribs: { gruppe: true, gruppe_zeiten: zeiten, sprache: req.body.sprache === 'en' ? 'en' : 'de' } }),
+    })
+    if (!r.ok) throw new Error('Listmonk antwortet mit ' + r.status)
+    console.log('Gruppen-Interesse:', email, zeiten.join(',') || '-')
+    res.json({ ok: true })
+  } catch (err) {
+    console.error('Gruppen-Interesse:', err.message)
+    res.status(502).json({ error: 'Eintragen hat gerade nicht geklappt.' })
+  }
+})
+
 app.post('/api/tutoren-interesse', async (req, res) => {
   const email = String(req.body.email || '').trim().toLowerCase().slice(0, 200)
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
