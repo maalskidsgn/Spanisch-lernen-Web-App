@@ -56,6 +56,7 @@ import {
 } from './ebooks.js'
 import { erzeugeSatzliste, ZEITFORMEN } from './saetze.js'
 import { zaehleKlick } from './partner.js'
+import { gruppeKi } from './gruppe.js'
 import { status as sprechStatus, starte as sprechStarte, beende as sprechBeende, vergiss as sprechVergiss, gespraeche as sprechGespraeche, gespraech as sprechGespraech, loesche as sprechLoesche, suche as sprechSuche, starteAufsicht as sprechAufsicht } from './sprechen.js'
 import { erzeugeLesetext, GEBIETE } from './lesetexte.js'
 import { schicke, freundschaftsanfrage, mailBereit } from './mail.js'
@@ -131,6 +132,7 @@ app.use('/api', (req, res, next) => {
 })
 
 // Gesundheits-Check: damit sieht das Hosting, dass der Server lebt
+app.post('/api/gruppe/ki', gruppeKi) // Gruppenunterricht-Test (Yulibeth)
 app.get('/health', (req, res) => res.json({ ok: true }))
 
 /**

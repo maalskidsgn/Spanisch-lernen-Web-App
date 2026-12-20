@@ -5,6 +5,8 @@ import react from '@vitejs/plugin-react'
 // damit Frontend und Server wie eine App zusammenarbeiten.
 export default defineConfig({
   plugins: [react()],
+  // Zweite Seite: Gruppenunterricht-Test unter /lehrer/ (nicht Teil der App)
+  build: { rollupOptions: { input: { main: 'index.html', lehrer: 'lehrer/index.html' } } },
   server: {
     proxy: {
       '/api': 'http://localhost:8787',
