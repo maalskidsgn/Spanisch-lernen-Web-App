@@ -118,3 +118,19 @@ ul{margin:6px 0;padding-left:20px}li{margin:4px 0;line-height:1.45}
 .raum-kopf .logo{color:#fff}.raum-titel{font-weight:800;opacity:.9}
 .live{background:#ff3b30;color:#fff;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:900;letter-spacing:.05em}
 #raumVideo{flex:1;margin:0 12px 12px;border-radius:22px;overflow:hidden;background:#0b0b3d}
+/* Warteraum */
+.warte{position:absolute;inset:60px 12px 12px;border-radius:22px;z-index:2;display:grid;place-items:center;text-align:center;color:#fff;
+background:radial-gradient(600px 400px at 70% 20%,#ff6c0033,transparent 70%),linear-gradient(160deg,#0b0b4a,#05052a);transition:opacity .6s}
+.warte.weg{opacity:0}
+.warte-innen{max-width:480px;padding:24px}
+.atem{position:relative;width:180px;height:180px;margin:0 auto 26px;display:grid;place-items:center}
+.atem span{position:absolute;inset:0;border-radius:50%;background:#ff6c0026;animation:atem 8s ease-in-out infinite}
+.atem span+span{inset:18px;background:#ff6c0033;animation-delay:.4s}
+.atem img{width:112px;height:112px;border-radius:50%;object-fit:cover;position:relative;box-shadow:0 0 0 4px #fff2,0 20px 50px #0008}
+@keyframes atem{0%,100%{transform:scale(.82);opacity:.6}50%{transform:scale(1.08);opacity:1}}
+.warte-titel{justify-content:center;font-size:30px;letter-spacing:-.03em;margin:0 0 10px}
+.warte-text{opacity:.8;font-weight:600;line-height:1.5;margin:0 0 14px}
+.atem-hinweis{font-size:13px;opacity:.55;font-weight:700;margin-bottom:24px}
+.warte-satz{background:#ffffff10;border:1px solid #ffffff1f;border-radius:20px;padding:16px;margin-bottom:22px;display:flex;flex-direction:column;gap:4px}
+.warte-satz small{opacity:.55;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.warte-satz b{font-size:20px}.warte-satz span{opacity:.75;font-weight:600}

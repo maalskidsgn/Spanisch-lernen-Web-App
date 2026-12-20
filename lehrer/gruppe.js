@@ -224,11 +224,40 @@ async function oeffneRaum(raum, name, thema, lehrer) {
     jitsi = new window.JitsiMeetExternalAPI(VIDEO_DOMAIN, {
       roomName: raum, parentNode: $('#raumVideo'), width: '100%', height: '100%', lang: lehrer ? 'es' : sprache,
       userInfo: { displayName: name },
-      configOverwrite: { prejoinPageEnabled: true, disableDeepLinking: true, subject: thema || 'Habloo', startWithAudioMuted: !lehrer },
+      configOverwrite: { prejoinPageEnabled: lehrer, disableDeepLinking: true, subject: thema || 'Habloo', startWithAudioMuted: !lehrer },
       interfaceConfigOverwrite: { SHOW_JITSI_WATERMARK: false, MOBILE_APP_PROMO: false },
     })
     jitsi.addListener('readyToClose', zu)
+    if (!lehrer) warteraum(o)
   } catch { $('#raumVideo').innerHTML = `<div class="leer" style="color:#fff">${T('Video konnte nicht geladen werden.', 'Could not load video.', 'No se pudo cargar el vídeo.')}</div>` }
+}
+
+// ---------- Warteraum: bis die Tutorin im Raum ist ----------
+const WARTE_SAETZE = [
+  ['¿Qué tal tu semana?', 'Wie war deine Woche?', 'How was your week?'],
+  ['Hoy estoy un poco nervioso/a.', 'Heute bin ich ein bisschen nervös.', "I'm a little nervous today."],
+  ['¿Puedes repetir, por favor?', 'Kannst du das bitte wiederholen?', 'Can you repeat that, please?'],
+  ['¿Cómo se dice … en español?', 'Wie sagt man … auf Spanisch?', 'How do you say … in Spanish?'],
+  ['Más despacio, por favor.', 'Langsamer, bitte.', 'Slower, please.'],
+]
+function warteraum(o) {
+  const en = sprache === 'en', T = (de, e) => (en ? e : de)
+  const w = document.createElement('div'); w.className = 'warte'
+  w.innerHTML = `<div class="warte-innen"><div class="atem"><span></span><span></span><img src="${FOTO}" alt=""></div>
+    <h2 class="warte-titel">${T('Yulibeth erscheint gleich', 'Yulibeth will join shortly')}</h2>
+    <p class="warte-text">${T('Lehn dich zurück. Sobald deine Tutorin da ist, geht es los – dein Mikro ist noch stumm.', "Sit back and relax. As soon as your tutor arrives, we'll start – your mic is still muted.")}</p>
+    <div class="atem-hinweis">${T('Atme mit dem Kreis: ein … und aus …', 'Breathe with the circle: in … and out …')}</div>
+    <div class="warte-satz"><small>${T('Zum Aufwärmen', 'Warm-up phrase')}</small><b id="wsEs"></b><span id="wsUe"></span></div>
+    <button class="knopf glas" id="wRein">${T('Schon mal in den Raum', 'Enter the room anyway')}</button></div>`
+  o.appendChild(w)
+  let i = 0
+  const satz = () => { const [es, de, e] = WARTE_SAETZE[i++ % WARTE_SAETZE.length]; w.querySelector('#wsEs').textContent = es; w.querySelector('#wsUe').textContent = en ? e : de }
+  satz(); const takt = setInterval(satz, 7000)
+  const weg = () => { clearInterval(takt); w.classList.add('weg'); setTimeout(() => w.remove(), 600) }
+  w.querySelector('#wRein').onclick = weg
+  const istTutorin = (n) => /profesora|yulibeth/i.test(n || '')
+  jitsi.addListener('participantJoined', (p) => { if (istTutorin(p.displayName)) weg() })
+  jitsi.addListener('videoConferenceJoined', async () => { try { const l = await jitsi.getRoomsInfo(); if (l?.rooms?.[0]?.participants?.some((p) => istTutorin(p.displayName))) weg() } catch { /* egal */ } })
 }
 
 // ---------- Schüler: Anmeldung mit Habloo-Konto ----------
