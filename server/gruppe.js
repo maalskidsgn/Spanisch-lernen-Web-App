@@ -88,6 +88,12 @@ Devuelve siempre el plan COMPLETO actualizado (no solo cambios):
 Usa en "lektion" solo IDs de la lista de ejercicios elegidos (o vacío).
 Si la profesora pide cambios en el chat ("más hablar", "más fácil" …), adapta todo el plan y explica brevemente en "antwort" (español).`
 
+// Claude liefert hier manchmal doppelt kodierte Akzente („mÃ¡s“ statt „más“) – reparieren
+const reparieren = (x) => typeof x === 'string'
+  ? x.replace(/[\u00C2-\u00F4][\u0080-\u00BF]{1,3}/g, (m) => { const t = Buffer.from(m, 'latin1').toString('utf8'); return t.includes('\uFFFD') ? m : t })
+  : Array.isArray(x) ? x.map(reparieren)
+  : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, reparieren(v)])) : x
+
 export async function gruppeKi(req, res) {
   try {
     if ((req.body?.code || '') !== CODE()) return res.status(403).json({ error: 'Código de prueba incorrecto.' })
@@ -107,7 +113,7 @@ export async function gruppeKi(req, res) {
       ...verlauf.slice(-8).map((m) => ({ role: m.role === 'assistant' ? 'assistant' : 'user', content: String(m.content).slice(0, 2000) })),
     ]
     const r = await kiChat({ messages, response_format: { type: 'json_schema', json_schema: { schema: SCHEMA } } }, SONNET, { maxTokens: 12000 })
-    res.json(JSON.parse(r.choices[0].message.content))
+    res.json(reparieren(JSON.parse(r.choices[0].message.content)))
   } catch (e) {
     console.error('gruppe/ki', e)
     res.status(500).json({ error: e.message || 'Error' })
