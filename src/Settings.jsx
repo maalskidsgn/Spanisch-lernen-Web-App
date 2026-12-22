@@ -912,7 +912,7 @@ export default function Settings({
       )}
 
       {/* ---------- Über ---------- */}
-      <KlarwerkAbspann zeile={t('st2.entwickeltVon')} unter={t('st2.klarwerkUnter')} />
+      <KlarwerkAbspann unter={t('st2.klarwerkUnter')} />
     </div>
   )
 }

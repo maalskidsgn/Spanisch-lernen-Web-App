@@ -15331,9 +15331,19 @@ body.liest-video .video-kopf .de-fehler { grid-column: 1 / -1; order: 9; }
   transition: background .2s ease;
 }
 .kw-abspann:hover { background: rgba(79, 91, 255, .06); }
-.kw-zeile { font-size: 13px; font-weight: 700; }
-.kw-logo { display: inline-flex; align-items: center; gap: 7px; }
-.kw-logo b { font-size: 21px; font-weight: 700; letter-spacing: -.03em; color: #10133a; }
+.kw-logo { display: inline-flex; align-items: center; gap: 11px; text-align: left; visibility: hidden; }
+.kw-abspann.lauf .kw-logo { visibility: visible; }
+.kw-logo svg { width: 42px; height: 42px; overflow: visible; flex: none; }
+.kw-logo .wort { white-space: nowrap; font: 600 17px/1.2 GeistKW, system-ui, sans-serif; letter-spacing: -.02em; color: var(--navy); }
+.kw-logo .wort span { display: block; font-size: 12.5px; letter-spacing: 0; opacity: .72; }
+.kw-logo .wort b { font-weight: 600; }
+.kw-logo .grund, .kw-logo .zeichen { transform-box: view-box; transform-origin: 32px 36px; }
+.kw-logo .karte { transform-box: view-box; transform-origin: 32px 40px; }
+.kw-abspann.lauf .grund { animation: kw-pop .45s cubic-bezier(.34, 1.4, .64, 1) both; }
+.kw-abspann.lauf .karte { animation: kw-faecher .6s calc(.2s + var(--i) * .1s) cubic-bezier(.34, 1.5, .64, 1) both; }
+.kw-abspann.lauf .zeichen { animation: kw-pop .45s .65s cubic-bezier(.34, 1.4, .64, 1) both; }
+.kw-abspann.lauf .wort { animation: kw-rein .5s .4s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .kw-abspann.lauf .kw-logo * { animation: none; } }
 .kw-abspann small { font-size: 11.5px; font-weight: 700; opacity: .75; }
 
 /* Slider-Korrektur (06.11.): erste Karte mit Abstand links – das

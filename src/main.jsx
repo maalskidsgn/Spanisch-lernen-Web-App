@@ -39,8 +39,21 @@ createRoot(document.getElementById('root')).render(
 // damit es auch bei schnellem Laden einmal kurz aufploppt.
 const startLogo = document.getElementById('start-logo')
 if (startLogo) {
-  setTimeout(() => {
+  let weg = false
+  const ausblenden = () => {
+    if (weg) return
+    weg = true
     startLogo.classList.add('weg')
     setTimeout(() => startLogo.remove(), 500)
-  }, Math.max(0, 900 - performance.now()))
+  }
+  if (startLogo.classList.contains('mit-kw')) {
+    // In der App: „Gebaut von Klarwerk Apps“ zu Ende laufen lassen und kurz stehen
+    // lassen. Gewartet wird auf die Animation selbst – die Ladezeit bis zum ersten
+    // sichtbaren Bild ist je Gerät verschieden. Spätestens nach 4 s geht es weiter.
+    const laufend = startLogo.getAnimations?.({ subtree: true }) ?? []
+    Promise.allSettled(laufend.map((a) => a.finished)).then(() => setTimeout(ausblenden, 600))
+    setTimeout(ausblenden, 4000)
+  } else {
+    setTimeout(ausblenden, Math.max(0, 900 - performance.now()))
+  }
 }

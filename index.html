@@ -40,13 +40,42 @@
       #start-logo img { width: 92px; height: 92px; border-radius: 24px; box-shadow: 0 18px 40px -14px rgba(255, 108, 0, .45); animation: start-pop .75s cubic-bezier(.34, 1.4, .64, 1) both; }
       #start-logo.weg { opacity: 0; pointer-events: none; }
       @keyframes start-pop { 0% { opacity: 0; transform: scale(.7); } 55% { opacity: 1; } 100% { opacity: 1; transform: scale(1); } }
-      @media (prefers-reduced-motion: reduce) { #start-logo img { animation: none; } }
+      /* „Gebaut von Klarwerk Apps“ – nur in der installierten App, einmal je Öffnen (22.12.) */
+      @font-face { font-family: GeistKW; font-weight: 600; src: url(data:font/woff2;base64,d09GMgABAAAAAAhQAA8AAAAADtAAAAfzAAHMzQAAAAAAAAAAAAAAAAAAAAAAAAAAGjYbhDYcgSQGYD9TVEFURACBBBEICoxkihkBNgIkA2gLNgAEIAWDcAcgG0oMUZRw0ioJvjiwjRmPNYyzokYqiitKFx06uu8ntYXGTwtSUM/v95s9T/SLCJDEmlj1JJqIGjKRTiWT0m+NkO8RbtYkhEr2xOg57Z0DhaoHqRE0QJEKkopfapaeq3LtmwjBw727PyuQMOJp0eI5cIGXW0btVwD/A/MsqQwqRWygbvzfWqv7Mb/zjFqIJFrXkZOVE0MG80XUIiUReTSaWcKrSSaSAlQqoSRCw9d9Kuwk7Q1kRp58Bq5r6b8PiEAOpgDjkZikmjAtI+FCkpP9DBifki8CTYOkZBl2YLlaCEd0NVoGpIs2rhqkG46tAunR3VgLUriYqZMCBKoAJS9AAEuesVcA9ydgzVN0wv4U5HCHNyPfhLGLqBFZfoJqxe8tYQfXffOPJAHA/VCptYFzGK3TeQIct7kU7jMnuCtk3JFHB/BagHSXx8aeRZoOoFSu7PUcSi4PhcAVnz5SXpk2gkfvN4u7RiwzqnwEycFNapHNLiJ3OpUkHoL4vsA1eB7d32/7d2K9nlw86GBSiEUWKlOGG4Y3N7MVTp4D4qLWGUk1NsSYjCcKQTGFCtb0/QaEFlWIegukMhECUgD0c2CMrQlfkFgTrkwQrwhBqxHafGYIn5LWVCROpBTbvUyMZKak8M+NFP5Z4VL3PVaUuWHisc5bDdMly04Q5xSOEgCQRNx2g7DlUIdJ7JiYqOhlOZSjLCbQlB8BA7g0Lxg/Z5RaTND8mQd5V7evItJduwUh7GbUwOlGNIbo5Ah22eWJrgdKLVw31pb9/2P4TSwEBLC6LcAYObzVQJ1w81HXsvJGDPjHVgZsGYyv3AqocZb1PWLJymgw0ZMiCKUKwidrG9I4PjZGyZbPg1Wh2uzWoi2Csazg7Y6sUos7Np6FTDIRC0fSnENBAvQWxV+pIHUN7NxsCPSA3cEyoA/gF6ZULKmNP0VTw0i9RQCO96l6lSRZyZfzWrEd+XneLufNYnk1939QFDhwKIGKUSFpHcA4kQMJBy56Dbzfrwp5TdE6ES3qx3r7SBJ70LsX9vU5+vsXBJZYmJ0Lv5AVADzGuvSHkthAnHsO0Wa/HwkRXoZ8LOlgwPIdRttsvS/JhY/HWSWGAvBrEILVu2slD09i5qjnfuuiZ7cwjDl9GfgrbtVTwZBCBMc49GQW6zlcCx8PXfbkNKUAA+YoeRZqgZkD9QVyCpE4STwbYuykFRCuyfwBhKBdYQnZdUQ3nBT0nrzKLAT86Jk7EydauPZT92xKLux7KR6J22aj8tg5EDQ894/L6ifatjzhL5mSgw/ji/xNQ4/aegKz8ehFcuFl4A9ciFuEG54fqOswAcInbS/VQLCUhRsvP87sTpBWkd+PipDdiVyBXptJR4EFA+v3jQ0l79nquJ8sxhAMd3e27fXzk/eNvo2SkCesDAwLcuZcp08+mdJMGYo5cLeL9swt6TxUszdNExX+EdQx6XtLZ2dmRygi1XJqNtSW2BVF2j01Vbp9q0rKHe1puTWDsucFHNXm0SqrWtqYkydpKKBUcfkymVZ8jFXUMoGb/jxG5Ximg2ExUyVSbgxOGLNkzduxesdb8AFiWK1abaFtQ45PTEqMUeSt6xUOZjocXq6Rq7op+n7w0ELjjkETYk8r9nEa/fiRLtmLsRLxgrH7qXGhveDLEk0Rlbiu/S7/D9OPTlD7VPGdFkt8p0/lLkvIcpnMmc4EyX4xnRgv1m2A8MzQpMroYpiMzka1Tssp03oc4zsEapUmSTZ358xAEc3b38n5XZCZlR4TQ2WBpsmHgGbB73jrB+j5u/0Jyzd9bS5YBXeT1SlUDp8yQjl8mhc0zUZizactUcrsUFmKIUbiSLXxCvl4fmJMarZKAfJM36zK7GIsmZ1Ur9c3qfQWJrPrlnRl6ZTTbKJc6elKl8msdIL653AHPuNOsiM1TevLj+qi6eguuqV2umqsYOWFwK4fkykc8/6a5GnNYjo5eTw9FzTNVmLVDqSlVMlRtdES205JLIgzY6U8wRgzU1hRmCT/JnRYIPaFYaBzOq3I51x1tCcy2hDVKwyynZ0s/1gskj1vNqJiydJwut0E467ycvV/8d9N+WdivrfkpNfthV+RsaiyuIBPVD5VxCaqqBg+pAlf+QvKt9Pwxk3RvHmrE2S3hLPbRbPKZlfOrq+a7fhZ2Z92dgVbzkLVj1c1ZpnnkylXYc6c+T3z5zynh2bKkmHqIzeHA2IqBANAAIweOBh2k0AYpgIA2I4BqAB4gD+zH0MO4J/hq3qK/8uEAQD2+MmY8BuPiwen/hokEHwBAPDpgVIzAMDnBtfB/xNjXG2i4DwABAAOAAAYwN+II7gECvzVrfIF7M4yxgpgut2B4XYODNYHMttu06tgmtWAxvSZNBBUGgiaQGvkJVug2UUnisuwgZeUEugQyM3SnAMiL9s6LZl+C5jHqm8ArMBAFyPAGYLsRnoEMt/LuDwBfhFjJPUbY4r+Yjwbzsb4uj7jgtAECH26KQR5shMzZEhyFLPMgOTqblYgk0dQqlOvDadCmXKNwkSLFC1WGKYBLMvGYlJDYAYcV6i0kjewLE1ULleHA8vCTBdjjeqLLFlEUlamwiJc9lDwRqGmKTdjcUUFq9peNojJlYa1tRpJxjMTFv3aJtXcOFEUEkWKlMLKREkrhbWCPE4FsgoDK3BSxeglYQPmKgo206v2C5mxalSg1Knmk6uRW7UKXiZ1arjVEgDAAbbsAAAAAA==) format('woff2'); }
+      #start-kw { display: none; }
+      .mit-kw #start-kw { position: absolute; left: 0; right: 0; bottom: calc(6% + env(safe-area-inset-bottom)); display: flex; gap: 11px; align-items: center; justify-content: center; color: #000041; font: 600 17px/1.2 GeistKW, system-ui, sans-serif; letter-spacing: -.02em; }
+      #start-kw svg { width: 42px; height: 42px; overflow: visible; flex: none; }
+      #start-kw small { display: block; font-size: 12.5px; letter-spacing: 0; opacity: .72; }
+      #start-kw .wort { white-space: nowrap; animation: kw-rein .5s .85s ease-out both; }
+      #start-kw .grund, #start-kw .zeichen { transform-box: view-box; transform-origin: 32px 36px; animation: kw-pop .45s .45s cubic-bezier(.34, 1.4, .64, 1) both; }
+      #start-kw .zeichen { animation-delay: 1.1s; }
+      #start-kw .karte { transform-box: view-box; transform-origin: 32px 40px; animation: kw-faecher .6s calc(.65s + var(--i) * .1s) cubic-bezier(.34, 1.5, .64, 1) both; }
+      @keyframes kw-pop { 0% { opacity: 0; transform: scale(.6); } 60% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+      @keyframes kw-faecher { from { opacity: 0; transform: translateY(16px) rotate(-22deg) scale(.7); } 40% { opacity: 1; } to { opacity: 1; transform: none; } }
+      @keyframes kw-rein { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { #start-logo img, #start-kw * { animation: none !important; } }
     </style>
     <!-- Eigene, cookielose Besucherzählung (Klarwerk Apps); zählt nur im Browser auf den eigenen Domains, nicht in der App -->
     <script>if(/^(www\.|app\.)?(habloo\.de|habloo\.net|davaigo\.de|davaigo\.com)$/.test(location.hostname)){var z=document.createElement('script');z.src='https://apps.klarwerk-digital.com/z.js';z.defer=true;document.head.appendChild(z)}</script>
   </head>
   <body>
-    <div id="start-logo" aria-hidden="true"><img src="/favicon.svg" alt="" /></div>
+    <div id="start-logo" aria-hidden="true"><img src="/favicon.svg" alt="" /><div id="start-kw"><svg viewBox="0 0 64 64" aria-hidden="true"><clipPath id="c-kw"><rect width="64" height="64" rx="15"/></clipPath><g class="grund"><rect width="64" height="64" rx="15" fill="#4f5bff"/></g><g clip-path="url(#c-kw)">
+<g class="karte" style="--i:0"><rect x="18" y="6" width="32" height="32" rx="9" fill="#22d3a6" transform="rotate(28 34 22)"/></g>
+<g class="karte" style="--i:1"><rect x="16" y="9" width="33" height="33" rx="9" fill="#ffb020" transform="rotate(18 32 26)"/></g>
+<g class="karte" style="--i:2"><rect x="14" y="12" width="34" height="34" rx="9" fill="#ff4f8b" transform="rotate(8 31 29)"/></g>
+<g class="karte" style="--i:3"><rect x="10" y="20" width="38" height="38" rx="11" fill="#fff" transform="rotate(-4 29 39)"/></g>
+<g class="zeichen"><g fill="#4f5bff" transform="translate(16 25) scale(.46) rotate(-4 32 32)"><path d="M8 14 q0-4 4-4 l14 6 q3 1.5 3 5 v30 q0 4-4 4 l-14-6 q-3-1.5-3-5z"/><path d="M33 26 l19-13 q4-2.5 4 2 v13 q0 3-2.5 4.5 L36 41 q-3 2-3-1.5z"/><path d="M33 44 l17 8 q3 1.5 3 5 v-14 q0-4-4-3 l-16 7z"/></g></g></g></svg><div class="wort"><small id="start-kw-von">Gebaut von</small>Klarwerk Apps</div></div></div>
+    <script>
+      // Nur in der installierten App und nur einmal je Öffnen (nicht nach einem Neuladen)
+      try {
+        if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform() && !sessionStorage.getItem('start-kw')) {
+          sessionStorage.setItem('start-kw', '1')
+          var spr = localStorage.getItem('oberflaeche-sprache') || ((navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en')
+          if (spr === 'en') document.getElementById('start-kw-von').textContent = 'Built by'
+          document.getElementById('start-logo').className = 'mit-kw'
+        }
+      } catch (e) { /* dann eben nur das App-Logo */ }
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
