@@ -109,6 +109,21 @@ export async function angebotSetzen(a) {
 // ---------------------------------------------------------------
 //  Umfragen
 // ---------------------------------------------------------------
+/** Alle Antwort-Dateien eines Ordners (seitenweise, je 1000). */
+async function dateien(ordner) {
+  let namen = []
+  for (let offset = 0; ; offset += 1000) {
+    const r = await fetch(`${basis()}/object/list/${EIMER}`, {
+      method: 'POST', headers: kopf({ 'Content-Type': 'application/json' }),
+      body: JSON.stringify({ prefix: ordner, limit: 1000, offset }),
+    })
+    const teil = r.ok ? await r.json() : []
+    namen = namen.concat(teil.map((d) => d.name).filter((n) => n?.endsWith('.json')))
+    if (teil.length < 1000) break
+  }
+  return namen
+}
+
 const sicher = (s) => String(s).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 80)
 
 /** Die laufende Umfrage, wenn dieses Konto sie noch nicht beantwortet hat. */
@@ -148,20 +163,47 @@ export async function antwortSpeichern(nutzerId, umfrageId, antworten, zusatz = 
   })
 }
 
+// ---------------------------------------------------------------
+//  Interesse an Gruppenunterricht (Startseiten-Karte, 22.12.2026)
+//  gruppe-interesse/<nutzer>.json – je Konto eine Antwort, ohne E-Mail
+// ---------------------------------------------------------------
+const GRUPPE = 'gruppe-interesse'
+const GRUPPE_ZEITEN = ['vormittags', 'abends', 'wochenende']
+
+export const gruppeAntwort = (nutzerId) => lesen(`${GRUPPE}/${sicher(nutzerId)}.json`)
+
+export async function gruppeSpeichern(nutzerId, { ja, zeiten, sprache, plattform }) {
+  await schreiben(`${GRUPPE}/${sicher(nutzerId)}.json`, {
+    ja: ja === true,
+    zeiten: ja === true && Array.isArray(zeiten) ? GRUPPE_ZEITEN.filter((z) => zeiten.includes(z)) : [],
+    sprache: sprache === 'en' ? 'en' : 'de',
+    plattform: ['ios', 'android', 'web'].includes(plattform) ? plattform : 'web',
+    am: new Date().toISOString(),
+  })
+}
+
+/** Beim Löschen des Kontos mit entfernen. */
+export async function gruppeLoeschen(nutzerId) {
+  await fetch(`${basis()}/object/${EIMER}/${GRUPPE}/${sicher(nutzerId)}.json`, { method: 'DELETE', headers: kopf() })
+}
+
+/** Nur Zahlen, keine Konten – für das Cockpit. */
+export async function gruppeStand() {
+  const alle = (await Promise.all((await dateien(GRUPPE)).map((n) => lesen(`${GRUPPE}/${n}`)))).filter(Boolean)
+  const ja = alle.filter((a) => a.ja)
+  return {
+    ja: ja.length,
+    nein: alle.length - ja.length,
+    zeiten: Object.fromEntries(GRUPPE_ZEITEN.map((z) => [z, ja.filter((a) => a.zeiten?.includes(z)).length])),
+    sprachen: { de: ja.filter((a) => a.sprache !== 'en').length, en: ja.filter((a) => a.sprache === 'en').length },
+  }
+}
+
 /** Auswertung: je Frage Schnitt, Verteilung, gewählte Optionen und Freitexte. */
 export async function umfrageErgebnis(umfrageId) {
   const u = await lesen('umfrage.json')
   const ordner = `umfragen/${sicher(umfrageId)}`
-  let namen = []
-  for (let offset = 0; ; offset += 1000) {
-    const r = await fetch(`${basis()}/object/list/${EIMER}`, {
-      method: 'POST', headers: kopf({ 'Content-Type': 'application/json' }),
-      body: JSON.stringify({ prefix: ordner, limit: 1000, offset }),
-    })
-    const teil = r.ok ? await r.json() : []
-    namen = namen.concat(teil.map((d) => d.name).filter((n) => n?.endsWith('.json')))
-    if (teil.length < 1000) break
-  }
+  const namen = await dateien(ordner)
   const alle = (await Promise.all(namen.map((n) => lesen(`${ordner}/${n}`)))).filter(Boolean)
   const fragen = (u?.id === umfrageId ? u.fragen : []) ?? []
   const je = {}

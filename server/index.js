@@ -34,7 +34,7 @@ import {
   holePreise,
   holeAngebotsPreise,
 } from './bezahlung.js'
-import { aktuellesAngebot, aktuelleUmfrage, antwortSpeichern } from './aktionen.js'
+import { aktuellesAngebot, aktuelleUmfrage, antwortSpeichern, gruppeAntwort, gruppeSpeichern, gruppeStand } from './aktionen.js'
 import { pruefeHerkunft, verarbeiteKauf, kaufBereit } from './kauf.js'
 import { nimmRueckmeldung } from './feedback.js'
 import {
@@ -1417,6 +1417,38 @@ app.post('/api/app/umfrage', async (req, res) => {
   } catch (fehler) {
     res.status(400).json({ error: fehler.message })
   }
+})
+
+// Gruppenunterricht: Interesse + Wunschzeiten (GruppenInteresse.jsx)
+app.get('/api/gruppe/interesse', async (req, res) => {
+  res.set('Cache-Control', 'no-store')
+  try {
+    const nutzer = await nutzerAusToken((req.headers.authorization || '').replace('Bearer ', ''))
+    if (!nutzer) return res.status(401).json({ error: 'Bitte zuerst anmelden.' })
+    res.json({ beantwortet: Boolean(await gruppeAntwort(nutzer.id)) })
+  } catch (fehler) {
+    res.status(502).json({ error: fehler.message })
+  }
+})
+
+app.post('/api/gruppe/interesse', async (req, res) => {
+  try {
+    const nutzer = await nutzerAusToken((req.headers.authorization || '').replace('Bearer ', ''))
+    if (!nutzer) return res.status(401).json({ error: 'Bitte zuerst anmelden.' })
+    await gruppeSpeichern(nutzer.id, req.body ?? {})
+    res.json({ gespeichert: true })
+  } catch (fehler) {
+    console.error('[gruppe]', fehler.message)
+    res.status(502).json({ error: 'Eintragen hat gerade nicht geklappt.' })
+  }
+})
+
+// Nur Zahlen fürs Cockpit. Der Schlüssel leitet sich vom Service-Key ab (keine eigene Variable nötig).
+app.get('/api/gruppe/stand', async (req, res) => {
+  res.set('Cache-Control', 'no-store')
+  const soll = createHash('sha256').update(`gruppe-stand:${process.env.SUPABASE_SERVICE_KEY}`).digest('hex')
+  if (!process.env.SUPABASE_SERVICE_KEY || req.headers['x-stand'] !== soll) return res.status(403).json({ error: 'Kein Zugang.' })
+  try { res.json(await gruppeStand()) } catch (fehler) { res.status(502).json({ error: fehler.message }) }
 })
 
 app.get('/api/app/version', (req, res) => {

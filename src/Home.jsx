@@ -1,3 +1,4 @@
+import GruppenInteresse from './GruppenInteresse.jsx'
 import SchnellUebersetzer from './SchnellUebersetzer.jsx'
 import { GratisUebersicht } from './GratisHinweis.jsx'
 import { API_URL, istApp } from './api.js'
@@ -143,6 +144,9 @@ export default function Home({
 
       {/* Jahresrückblick: nur 27.12.–15.01. oder mit ?rueckblick (11.11.) */}
       <RueckblickKarte />
+
+      {/* Gruppenunterricht mit Yulibeth: Interesse abfragen (22.12.) */}
+      {nutzerId && <GruppenInteresse key={nutzerId} nutzerId={nutzerId} />}
 
       {/* Schnell-Übersetzer: Wort nachschlagen und direkt in den Trainer (09.11.) */}
       <SchnellUebersetzer vocab={vocab} onAddVocab={onAddVocab} onAddSatz={onAddSatz} />

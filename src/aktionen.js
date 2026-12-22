@@ -51,6 +51,25 @@ export async function ladeUmfrage() {
   }
 }
 
+/** Gruppenunterricht: true, wenn dieses Konto die Karte noch nicht beantwortet hat. */
+export async function gruppeOffen() {
+  try {
+    const r = await fetch(API_URL + '/api/gruppe/interesse', { headers: await loginKopf() })
+    return r.ok && (await r.json()).beantwortet === false
+  } catch {
+    return false
+  }
+}
+
+export async function sendeGruppe(ja, zeiten) {
+  const r = await fetch(API_URL + '/api/gruppe/interesse', {
+    method: 'POST',
+    headers: await loginKopf({ 'Content-Type': 'application/json' }),
+    body: JSON.stringify({ ja, zeiten, sprache: sprache() === 'en' ? 'en' : 'de', plattform: plattform() }),
+  })
+  if (!r.ok) throw new Error('Gruppe: ' + r.status)
+}
+
 /** „Nicht jetzt“ → nach drei Tagen noch einmal fragen, insgesamt höchstens zweimal. */
 export function umfrageFaellig(u) {
   const s = lies('um-' + u.id)

@@ -13,6 +13,7 @@
 // "ON DELETE CASCADE" auf auth.users, also räumt die Datenbank
 // Vokabeln, Fortschritt, gespeicherte Videos und Abos selbst ab.
 
+import { gruppeLoeschen } from './aktionen.js'
 import { createClient } from '@supabase/supabase-js'
 import { kuendigeSofort } from './bezahlung.js'
 
@@ -60,6 +61,8 @@ export async function loescheKonto(nutzer) {
 
   const { error } = await db.auth.admin.deleteUser(nutzer.id)
   if (error) throw new Error('Konto konnte nicht gelöscht werden: ' + error.message)
+
+  await gruppeLoeschen(nutzer.id).catch((f) => console.error('[gruppe] löschen:', f.message))
 
   return { geloescht: true, abogekuendigt }
 }
