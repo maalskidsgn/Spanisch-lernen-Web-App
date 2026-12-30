@@ -20022,3 +20022,6 @@ html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adj
 /* Testphase in der Kasse (30.12.2026) */
 .kasse-probe { margin: 10px 0 0; padding: 10px 12px; border-radius: 14px; background: #fff6d6; color: #5a3d00; font-size: .88rem; line-height: 1.45; box-shadow: 0 0 0 2px #ffd27a inset; }
 .kasse-probe b { display: block; color: #6b4500; }
+
+.kassen-tarif-probe { display: inline-block; margin-top: 6px; padding: 3px 9px; border-radius: 999px; background: linear-gradient(135deg, #fff1a8, #ffc533); color: #6b4500; font-size: .74rem; font-weight: 900; }
+.kn-probe { margin: 8px 4px 0; text-align: center; }

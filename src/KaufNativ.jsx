@@ -99,6 +99,7 @@ export default function KaufNativ({ onFertig, onAbbrechen, angebot = null }) {
 
   // Angebot nur zeigen, wenn der Store wirklich günstigere Pakete geliefert hat
   const imAngebot = Boolean(angebot && angebote?.some((a) => a.altText))
+  const probeGewaehlt = angebote?.find((a) => a.id === gewaehlt && a.probeTage > 0) || null
 
   if (danke) return <PremiumDanke verzoegert={danke.verzoegert} onWeiter={onFertig} />
 
@@ -157,6 +158,7 @@ export default function KaufNativ({ onFertig, onAbbrechen, angebot = null }) {
                     {a.altText && <s className="ag-alt">{a.altText}</s>}
                     <b>{a.preisText}</b>
                     <span className="kassen-tarif-unter">{a.zeitraum}</span>
+                    {a.probeTage > 0 && <span className="kassen-tarif-probe">{KT.probeTitel(a.probeTage)}</span>}
                   </button>
                 )
               })}
@@ -185,8 +187,9 @@ export default function KaufNativ({ onFertig, onAbbrechen, angebot = null }) {
             </div>
 
             <button className="kn-kaufen" onClick={kaufen} disabled={Boolean(laeuft) || !gewaehlt}>
-              {laeuft === 'kauf' ? t('kn.einenMoment') : t('kn.jetztHolen')}
+              {laeuft === 'kauf' ? t('kn.einenMoment') : probeGewaehlt ? KT.probeKnopf(probeGewaehlt.probeTage) : t('kn.jetztHolen')}
             </button>
+            {probeGewaehlt && <p className="kasse-probe kn-probe">{KT.probeDanach(probeGewaehlt.probeTage, probeGewaehlt.preisText, probeGewaehlt.zeitraum).replace(/^Heute 0 €\. |^€0 today\. /, '')}</p>}
             {imAngebot && !angebote.find((a) => a.id === gewaehlt)?.lifetime && <p className="ag-bleibt">{angebotBleibtText()}</p>}
 
             {/* Apple verlangt diesen Knopf in jeder App mit Käufen:

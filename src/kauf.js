@@ -125,6 +125,14 @@ export async function ladeAngebote(angebotId = '') {
   if (!quelle?.availablePackages?.length) return []
   // Normalpreise zum Durchstreichen: dasselbe Paket im normalen Angebot
   const normal = new Map((quelle !== current ? current?.availablePackages ?? [] : []).map((p) => [p.packageType, p.product]))
+  // Testphase (30.12.2026): Apple sagt selbst, wer sie noch bekommt – wer schon
+  // ein Abo in der Gruppe hatte, nicht. Google liefert ohnehin nur passende Angebote.
+  let berechtigt = null
+  if (Capacitor.getPlatform() === 'ios') {
+    try {
+      berechtigt = await Purchases.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: quelle.availablePackages.map((p) => p.product.identifier) })
+    } catch { berechtigt = {} }
+  }
 
   return quelle.availablePackages.map((p) => {
     const produkt = p.product
@@ -139,9 +147,18 @@ export async function ladeAngebote(angebotId = '') {
       betrag: produkt.price,
       zeitraum: zeitraumVon(p.packageType),
       lifetime: p.packageType === 'LIFETIME',
+      probeTage: p.packageType === 'LIFETIME' || (berechtigt && berechtigt[produkt.identifier]?.status !== 2) ? 0 : probeTageVon(produkt),
       paket: p,
     }
   })
+}
+
+/** Tage der Gratis-Testphase eines Store-Produkts (0 = keine). */
+function probeTageVon(produkt) {
+  const gratis = produkt?.defaultOption?.freePhase?.billingPeriod?.iso8601
+  const intro = produkt?.introPrice && produkt.introPrice.price === 0 ? produkt.introPrice.period : ''
+  const m = /^P(\d+)([DWM])$/.exec(gratis || intro || '')
+  return m ? Number(m[1]) * { D: 1, W: 7, M: 30 }[m[2]] : 0
 }
 
 function nameVon(art) {
