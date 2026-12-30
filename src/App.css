@@ -19943,7 +19943,10 @@ html { touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adj
 .pv-video {
   background: var(--pv-bg, linear-gradient(135deg, #ffb36b, #ff6c00 55%, #b23c00)) center / cover no-repeat, #222;
 }
-.pv-video::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #0000 30%, #000a 100%); }
+.pv-video { overflow: hidden; }
+.pv-video::before { content: ''; position: absolute; inset: -12px; background: inherit; filter: blur(5px) saturate(1.15); }
+.pv-video::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #0002 0%, #0000 35%, #000b 100%); }
+.pv-video > * { z-index: 1; }
 .pv-play {
   position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%);
   display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;

@@ -22,6 +22,7 @@ const BEISPIEL = {
   },
 }
 const LERN_DE = 'Spanisch', LERN_EN = 'Spanish'
+const VORSCHAU_VIDEO = '-J9IL3Evx5c' // festes, ruhiges Mediathek-Video als Bild (30.12.2026)
 // --------------------------------------------------------------
 
 const KRONE = (
@@ -107,6 +108,7 @@ function BuchBild({ cover }) {
  * @param {React.ReactNode} [cover]  Buchcover (BuchCover aus Buecher.jsx)
  */
 export default function PremiumVorschau({ art = 'video', videoId = '', cover = null }) {
+  videoId = VORSCHAU_VIDEO || videoId
   useTexte()
   const T = TEXT[sprache() === 'en' ? 'en' : 'de']
   const kasse = !ohneKasse()
