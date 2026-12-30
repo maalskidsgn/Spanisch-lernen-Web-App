@@ -52,7 +52,7 @@ export function merkeEinheit(art = 'wiederholung') {
   for (const t of Object.keys(daten)) {
     if (t < grenze) delete daten[t]
   }
-  localStorage.setItem(SCHLUESSEL, JSON.stringify(daten))
+  try { localStorage.setItem(SCHLUESSEL, JSON.stringify(daten)) } catch { /* Speicher voll */ }
 }
 
 /**

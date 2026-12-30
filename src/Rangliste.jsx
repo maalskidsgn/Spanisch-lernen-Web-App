@@ -51,10 +51,18 @@ export function RanglistenKarte({ nutzerId, eigeneXp = 0, eigeneSerie = 0 }) {
   // Wer über eine Einladung kam, hat den Einladenden gleich als Freund
   const [eingeloest, setEingeloest] = useState('')
 
-  async function laden(z = zeitraum, f = nurFreunde) {
+  async function laden(z = zeitraum, f = nurFreunde, versuch = 0) {
     const [n, l] = await Promise.all([ladeBenutzername(nutzerId), ladeRangliste(10, z, f)])
+    // Beim App-Start ist die Anmeldung oft noch nicht frisch – dann kommt
+    // nichts zurück. Früher verschwand die Liga dann ganz (Bug 30.12.2026):
+    // jetzt bleibt der gemerkte Stand stehen und es gibt neue Versuche.
+    if ((n === undefined || !l) && versuch < 4) {
+      setTimeout(() => laden(z, f, versuch + 1), [1500, 4000, 10000, 30000][versuch])
+      if (n !== undefined) setName(n)
+      return
+    }
     setName(n)
-    setListe(l)
+    if (l) setListe(l)
     setWechselt(false)
     if (n !== undefined && l) {
       try {

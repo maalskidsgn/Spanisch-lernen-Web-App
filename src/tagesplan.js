@@ -96,6 +96,6 @@ export function planStand() {
 export function hakeAb(art) {
   const stand = planStand()
   if (!stand.erledigt.includes(art)) stand.erledigt.push(art)
-  localStorage.setItem('tagesplan', JSON.stringify(stand))
+  try { localStorage.setItem('tagesplan', JSON.stringify(stand)) } catch { /* Speicher voll */ }
   return stand.erledigt
 }

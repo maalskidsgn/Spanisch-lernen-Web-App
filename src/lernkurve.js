@@ -40,7 +40,7 @@ export function merkeGelernt(art, menge = 1) {
   const grenze = tagesSchluessel(new Date(Date.now() - 400 * 86400000))
   for (const t of Object.keys(daten)) if (t < grenze) delete daten[t]
 
-  localStorage.setItem(SCHLUESSEL, JSON.stringify(daten))
+  try { localStorage.setItem(SCHLUESSEL, JSON.stringify(daten)) } catch { /* Speicher voll */ }
   // Damit eine offene Startseite sofort nachzieht
   window.dispatchEvent(new Event('lernkurve'))
 }

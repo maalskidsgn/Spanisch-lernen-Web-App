@@ -257,7 +257,11 @@ export default function Trainer({
     setTimeout(() => {
       const word = queue[0]
       const gewusst = bewertung !== 'nochmal'
-      merkeGelernt('woerter') // für die Lernkurve: jede beantwortete Karte
+      // Nebensachen (Lernkurve, Tagesplan, Wochendiagramm) schreiben in den
+      // Gerätespeicher. Ist der voll, warfen sie einen Fehler – dann blieb die
+      // Karte unsichtbar „im Flug“ hängen und die Runde stand (Bug 30.12.2026).
+      const still = (f) => { try { f() } catch { /* Speicher voll – Lernen geht vor */ } }
+      still(() => merkeGelernt('woerter')) // für die Lernkurve: jede beantwortete Karte
 
       setVocab((v) => ({ ...v, [word]: review(withSrsDefaults(v[word]), bewertung) }))
       setResult((r) => ({
@@ -270,8 +274,8 @@ export default function Trainer({
       let earned = gewusst ? XP.RICHTIG : XP.FALSCH
       if (nextQueue.length === 0) {
         earned += XP.RUNDE
-        hakeAb('wiederholen') // Schritt im Tagesplan erledigt
-        merkeEinheit('wiederholung') // fertige Runde
+        still(() => hakeAb('wiederholen')) // Schritt im Tagesplan erledigt
+        still(() => merkeEinheit('wiederholung')) // fertige Runde
       }
       addXp(earned)
       setXpPopup({ amount: earned, key: Date.now() }) // key sorgt dafür, dass die Animation neu startet
