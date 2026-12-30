@@ -58,7 +58,7 @@ RATGEBER = [
             {"h2": "Wie Habloo das löst", "inhalt": [
                 "Habloo ist an genau diesen Punkten entlang gebaut. Der Kurs hat **150 Lektionen in sieben Modulen**, vom ersten „Hola“ bis zum freien Erzählen, jede Lektion komplett vertont. In der **Mediathek** schaust du echte spanische Videos mit mitlaufenden Untertiteln; jedes unbekannte Wort tippst du an und legst es in deinen Trainer.",
                 "Der **Vokabeltrainer** rechnet für jedes Wort einen eigenen Abstand aus. Unter **Mitgehört** hörst du Alltagsgespräche – im Café, beim Arzt, an der Rezeption – erst ohne Text, dann mit. Und mit **Habla**, dem KI-Sprachtrainer, sprichst du laut Spanisch und bekommst eine Antwort.",
-                "Die ersten beiden Module, die Mediathek-Videos und zehn Minuten Sprachtrainer im Monat kosten nichts. Premium kostet 9,99 € im Monat oder 89,99 € im Jahr.",
+                "Das erste Modul, die Mediathek-Videos und zehn Minuten Sprachtrainer im Monat kosten nichts. Premium kostet 9,99 € im Monat oder 89,99 € im Jahr.",
             ]},
         ],
         "faq": [
@@ -116,7 +116,7 @@ RATGEBER = [
             {"h2": "Was bei Habloo kostenlos ist", "inhalt": [
                 "Bei Habloo kannst du ohne Kreditkarte anfangen und ohne Zeitlimit kostenlos lernen:",
                 {"liste": [
-                    "die **ersten beiden Module** des Kurses, komplett vertont",
+                    "das **erste Modul** des Kurses, komplett vertont",
                     "die **Mediathek** mit ausgewählten spanischen Videos und Untertiteln zum Antippen",
                     "der **Vokabeltrainer** mit verteilter Wiederholung für bis zu 500 Wörter",
                     "**zehn Minuten** im Monat mit Habla, dem KI-Sprachtrainer",
@@ -126,7 +126,7 @@ RATGEBER = [
         ],
         "faq": [
             ("Kann man Spanisch wirklich kostenlos lernen?", "Bis zu einem soliden Anfängerniveau ja. Mit einem kostenlosen Kurs, einem Vokabeltrainer und echten Videos kommst du weit. Für mehr Tempo und Sprechpraxis lohnt sich später ein Abo oder Unterricht."),
-            ("Welche Spanisch-App ist kostenlos?", "Duolingo ist mit Werbung vollständig kostenlos. Habloo ist im Einstieg ohne Zeitlimit gratis: die ersten beiden Module, Mediathek, Vokabeltrainer und zehn Minuten KI-Sprachtrainer im Monat."),
+            ("Welche Spanisch-App ist kostenlos?", "Duolingo ist mit Werbung vollständig kostenlos. Habloo ist im Einstieg ohne Zeitlimit gratis: das erste Modul, Mediathek, Vokabeltrainer und zehn Minuten KI-Sprachtrainer im Monat."),
             ("Brauche ich ein Konto?", "Für Habloo kannst du im Browser sofort anfangen. Ein Konto brauchst du erst, wenn dein Fortschritt auf mehreren Geräten gespeichert werden soll."),
         ],
         "weiter": ["spanisch-lernen-app", "spanische-vokabeln-lernen", "spanisch-lernen-in-3-monaten"],
@@ -413,7 +413,7 @@ RATGEBER = [
             ]},
             {"h2": "Den Plan mit Habloo umsetzen", "inhalt": [
                 "Habloo ist für genau diesen Weg gebaut: Die Lektionen kommen in der richtigen Reihenfolge, der **Vokabeltrainer** sagt dir jeden Tag, was fällig ist, die **Mediathek** liefert die Videos und **Habla** ist dein Sprechpartner. Ein **Tagesziel** und deine **Serie** zeigen dir, ob du im Plan bist.",
-                "Die ersten beiden Module sind kostenlos – genug für die ersten Wochen deines Plans.",
+                "Das erste Modul ist kostenlos – genug für den Start deines Plans.",
             ]},
         ],
         "faq": [
@@ -471,7 +471,7 @@ RATGEBER = [
                     "**Mitgehört:** Alltagsgespräche zum Hörverstehen, erst ohne Text",
                     "**Habla:** ein KI-Gesprächspartner, der dir antwortet",
                     "**Vokabeltrainer** mit eigenem Abstand für jedes Wort",
-                    "**ein echter Gratis-Einstieg:** zwei Module ohne Zeitlimit und ohne Kreditkarte",
+                    "**ein echter Gratis-Einstieg:** das erste Modul ohne Zeitlimit und ohne Kreditkarte",
                 ]},
                 "Wer nur Grammatik büffeln will, ist bei Babbel gut aufgehoben. Wer Spanisch verstehen und sprechen will, wie es wirklich klingt, sollte Habloo ausprobieren.",
             ]},

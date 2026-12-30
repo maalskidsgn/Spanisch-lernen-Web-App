@@ -1,5 +1,6 @@
 import { ohneKasse } from './kauf.js'
 import GratisHinweis, { zurKasse } from './GratisHinweis.jsx'
+import PremiumVorschau from './PremiumVorschau.jsx'
 import { useKontingent } from './limits.js'
 import { usePremium, TESTPHASE_ALLES_FREI } from './premium.js'
 import { API_URL } from './api.js'
@@ -468,6 +469,7 @@ export default function Library({ savedVideos: alleGemerkten, setSavedVideos, on
           oeffnen muessen. */}
       <VideoEngine
         gesperrt={videosGesperrt}
+        vorschauId={bibliothek?.[0]?.videoId || savedVideos[savedVideos.length - 1]?.videoId || ''}
         bilder={savedVideos.slice(-5).reverse().map((v) => v.videoId)}
         wert={suchFeld}
         onWert={setSuchFeld}
@@ -765,7 +767,7 @@ const ENGINE_THEMEN = [
  * Kein Formular, sondern das Aushängeschild der Mediathek: dunkle
  * Bühne mit Glühen, großem Suchfeld und Themen zum Antippen.
  */
-function VideoEngine({ wert, onWert, onSuche, bilder = [], gesperrt = false }) {
+function VideoEngine({ wert, onWert, onSuche, bilder = [], gesperrt = false, vorschauId = '' }) {
   const t = useTexte()
   function absenden(e) {
     e.preventDefault()
@@ -804,18 +806,14 @@ function VideoEngine({ wert, onWert, onSuche, bilder = [], gesperrt = false }) {
         <li><b>✦</b> {t('yt.merkmal3')}</li>
       </ul>
 
-      <GratisHinweis art="video" />
+      {!gesperrt && <GratisHinweis art="video" />}
 
       {/* Eigene YouTube-Videos nur mit Premium (Manuel, 09.11.): Gratis
           gibt es die Mediathek, Suche und Link sind gesperrt. */}
+      {/* Seit 30.12.2026: eigene Videos nur Premium – statt gesperrtem Feld
+          eine Vorschau, was man mit Premium bekommt (PremiumVorschau.jsx). */}
       {gesperrt ? (
-        <button type="button" className="engine-suche engine-zu" onClick={() => !ohneKasse() && zurKasse()} disabled={ohneKasse()}>
-          <svg className="engine-lupe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-            <rect x="5" y="10" width="14" height="10" rx="3" fill="currentColor" />
-            <path d="M8 10V8a4 4 0 0 1 8 0v2" stroke="currentColor" strokeWidth="2.6" fill="none" />
-          </svg>
-          <span>{sprache() === 'en' ? 'Free video used up – more with Premium' : 'Gratis-Video verbraucht – mehr mit Premium'}</span>
-        </button>
+        <PremiumVorschau art="video" videoId={vorschauId} />
       ) : (
         <>
         <form className="engine-suche" onSubmit={absenden}>

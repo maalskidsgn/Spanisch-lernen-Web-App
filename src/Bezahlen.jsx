@@ -103,16 +103,19 @@ export const KASSEN_TEXTE = {
     obergrenzen: 'Monatliche Obergrenzen (faire Nutzung)',
     sofort: 'sofort aktiv',
     gratis: 'Gratis',
+    probeTitel: (t) => `${t} Tage gratis testen`,
+    probeKnopf: (t) => `${t} Tage gratis testen, danach zahlungspflichtig`,
+    probeDanach: (t, p, z) => `Heute 0 €. Ab Tag ${t + 1} ${p} ${z}. Kündigst du vorher, zahlst du nichts.`,
     jaehrlich: ' · jährlich',
     monatlich: ' · monatlich',
     vorteile: [
       ['lektion', 'Alle Lektionen', 'alles offen', `${GRATIS_MODULE_ZAHL} von ${MODULE_ZAHL} Modulen`],
       ['mikro', 'Sprach-Trainer', '120 Min. / Monat', '10 Min.'],
-      ['karten', 'Vokabeltrainer', 'unbegrenzt', '500 Wörter · 50 Sätze · 10 Texte'],
-      ['zauber', 'KI‑Wortlisten', '300 / Monat', '12 / Monat'],
-      ['buch', 'Sätze & Texte', 'teilen sich die 300', 'teilen sich die 10'],
-      ['buch', 'Alle E‑Books + eigene', 'bis 50 neue / Monat', '6 + 1 eigenes / Monat'],
-      ['video', 'Eigene YouTube‑Videos', '100 / Monat', '1 / Monat'],
+      ['karten', 'Vokabeltrainer', 'unbegrenzt', '200 Wörter · 30 Sätze · 5 Texte'],
+      ['zauber', 'KI‑Wortlisten', '300 / Monat', '5 / Monat'],
+      ['buch', 'Sätze & Texte', 'teilen sich die 300', 'teilen sich die 5'],
+      ['buch', 'Alle E‑Books + eigene', 'bis 50 neue / Monat', '6 der Bibliothek'],
+      ['video', 'Eigene YouTube‑Videos', '100 / Monat', 'nur Mediathek'],
     ],
   },
   en: {
@@ -124,16 +127,19 @@ export const KASSEN_TEXTE = {
     obergrenzen: 'Monthly limits (fair use)',
     sofort: 'instantly',
     gratis: 'Free',
+    probeTitel: (t) => `${t}-day free trial`,
+    probeKnopf: (t) => `Start ${t}-day free trial – then paid`,
+    probeDanach: (t, p, z) => `€0 today. From day ${t + 1}: ${p} ${z}. Cancel before and you pay nothing.`,
     jaehrlich: ' · yearly',
     monatlich: ' · monthly',
     vorteile: [
       ['lektion', 'All lessons', 'all unlocked', `${GRATIS_MODULE_ZAHL} of ${MODULE_ZAHL} modules`],
       ['mikro', 'Speaking trainer', '120 min / month', '10 min'],
-      ['karten', 'Vocabulary trainer', 'unlimited', '500 words · 50 sentences · 10 texts'],
-      ['zauber', 'AI word lists', '300 / month', '12 / month'],
-      ['buch', 'Sentences & texts', 'share the 300', 'share the 10'],
-      ['buch', 'All e‑books + your own', 'up to 50 new / month', '6 + 1 of your own / month'],
-      ['video', 'Your own YouTube videos', '100 / month', '1 / month'],
+      ['karten', 'Vocabulary trainer', 'unlimited', '200 words · 30 sentences · 5 texts'],
+      ['zauber', 'AI word lists', '300 / month', '5 / month'],
+      ['buch', 'Sentences & texts', 'share the 300', 'share the 5'],
+      ['buch', 'All e‑books + your own', 'up to 50 new / month', '6 library books'],
+      ['video', 'Your own YouTube videos', '100 / month', 'library only'],
     ],
   },
 }
@@ -166,6 +172,7 @@ export default function Bezahlen({ onFertig, onAbbrechen, angebot = null }) {
   const t = useTexte()
   const KT = KASSEN_TEXTE[sprache() === 'en' ? 'en' : 'de']
   const [clientSecret, setClientSecret] = useState(null)
+  const [probeTage, setProbeTage] = useState(0) // Testphase (30.12.2026), nur Web-Abo, nur beim ersten Abo
   const [stripe, setStripe] = useState(null)
   const [preise, setPreise] = useState(null) // { monat, jahr, lifetime }
   const [tarif, setTarif] = useState('jahr')
@@ -207,6 +214,7 @@ export default function Bezahlen({ onFertig, onAbbrechen, angebot = null }) {
         if (abgebrochen) return
         setPreise(status.preise ?? (status.preis ? { monat: status.preis } : null))
         setStripe(s)
+        setProbeTage(start.probeTage || 0)
         setClientSecret(start.clientSecret)
       } catch (f) {
         if (!abgebrochen) setFehler(f.message)
@@ -348,8 +356,11 @@ export default function Bezahlen({ onFertig, onAbbrechen, angebot = null }) {
                 </div>
                 <div className="kassen-zeile kassen-gesamt">
                   <span>{t('bz.heuteFaellig')}</span>
-                  <span>{altText && <s className="ag-alt ag-alt-summe">{altText}</s>}{preisText}</span>
+                  <span>{probeTage > 0 && tarif !== 'lifetime' ? '0 €' : <>{altText && <s className="ag-alt ag-alt-summe">{altText}</s>}{preisText}</>}</span>
                 </div>
+                {probeTage > 0 && tarif !== 'lifetime' && (
+                  <p className="kasse-probe"><b>{KT.probeTitel(probeTage)}</b> {KT.probeDanach(probeTage, preisText, zeitraum)}</p>
+                )}
                 {altText && tarif !== 'lifetime' && <p className="ag-bleibt">{angebotBleibtText()}</p>}
               </div>
             )}
@@ -373,7 +384,7 @@ export default function Bezahlen({ onFertig, onAbbrechen, angebot = null }) {
               stripe={stripe}
               options={{ clientSecret, elementsOptions: { appearance: AUSSEHEN } }}
             >
-              <KassenFormular onFertig={onFertig} onAbbrechen={onAbbrechen} tarif={tarif} />
+              <KassenFormular onFertig={onFertig} onAbbrechen={onAbbrechen} tarif={tarif} probeTage={tarif === 'lifetime' ? 0 : probeTage} />
             </CheckoutElementsProvider>
           )}
         </section>
@@ -393,7 +404,8 @@ export default function Bezahlen({ onFertig, onAbbrechen, angebot = null }) {
 }
 
 /** Das eigentliche Formular – braucht den Provider darüber. */
-function KassenFormular({ onFertig, onAbbrechen, tarif }) {
+function KassenFormular({ onFertig, onAbbrechen, tarif, probeTage = 0 }) {
+  const KT = KASSEN_TEXTE[sprache() === 'en' ? 'en' : 'de']
   const t = useTexte()
   const zustand = useCheckoutElements()
   const [laeuft, setLaeuft] = useState(false)
@@ -490,6 +502,8 @@ function KassenFormular({ onFertig, onAbbrechen, tarif }) {
       <button type="submit" className="btn kasse-los" disabled={!kasse.canConfirm || laeuft}>
         {laeuft ? (
           <>{t('bz.zahlungLaeuft')}<span className="studio-punkte" /></>
+        ) : probeTage > 0 ? (
+          KT.probeKnopf(probeTage)
         ) : summe ? (
           tarif === 'lifetime' ? t('bzc.summeEinmalig', { w0: summe }) : t('bzc.summeAbonnieren', { w0: summe })
         ) : (

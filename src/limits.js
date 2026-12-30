@@ -15,9 +15,9 @@ import { API_URL } from './api.js'
 import { db, supabaseBereit } from './supabase.js'
 import { sprache } from './sprache.js'
 
-export const KI_PRO_MONAT = 12 // seit 16.11.2026, vorher 10
-export const VIDEOS_PRO_WOCHE = 1 // 1 eigenes Video pro MONAT gratis (16.11.2026, Name historisch)
-export const BUECHER_FREI_MONAT = 1 // 1 eigenes E-Book pro Monat gratis
+export const KI_PRO_MONAT = 5 // seit 30.12.2026 (Manuel: Premium enger), vorher 12
+export const VIDEOS_PRO_WOCHE = 0 // seit 30.12.2026: eigene YouTube-Videos nur Premium (Name historisch), Mediathek frei
+export const BUECHER_FREI_MONAT = 0 // seit 30.12.2026: eigene E-Books nur Premium, Bibliothek frei
 export const GRATIS_LEKTIONEN_PROZENT = 20 // grob; maßgeblich sind die 2 Gratis-Module (gratisModule.js)
 
 /** Der 1. des laufenden Monats als "JJJJ-MM-TT" – Schlüssel des Zeitraums. */
@@ -149,9 +149,9 @@ export const FREE_LIMIT = KI_PRO_MONAT
 // nichts. Im Training (Algorithmus, Fällig-Zahlen) sind aber nur die
 // ERSTEN 500 Vokabeln / 50 Sätze / 10 Texte (nach Hinzufüge-Datum).
 // Der Rest ist als „Pausiert · Premium“ gekennzeichnet.
-export const MAX_VOKABELN = 500
-export const MAX_SAETZE = 50
-export const MAX_TEXTE = 10
+export const MAX_VOKABELN = 200 // seit 30.12.2026, vorher 500
+export const MAX_SAETZE = 30 // vorher 50
+export const MAX_TEXTE = 5 // vorher 10
 
 /** Schlüssel, die für Gratis-Nutzer pausiert sind. Premium: leer. */
 export function pausierteSchluessel(objekt, max, premium, datumFeld) {

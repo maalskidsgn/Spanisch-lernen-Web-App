@@ -20,11 +20,11 @@
  * Der Monat beginnt am 1. Premium hat keine Grenze.
  * Gleiche Werte in src/limits.js (nur Anzeige) und in der anderen App.
  */
-export const KI_PRO_MONAT = 12 // seit 16.11.2026 (Manuel), vorher 10
+export const KI_PRO_MONAT = 5 // seit 30.12.2026 (Manuel: Premium enger), vorher 12
 // 09.11.2026: eigene Videos nur mit Premium – gratis 0, Mediathek frei
-export const VIDEOS_PRO_WOCHE = 1 // seit 16.11.2026: 1 eigenes YouTube-Video pro MONAT gratis (Name historisch)
-export const VIDEOS_FREI_MONAT = 1
-export const BUECHER_FREI_MONAT = 1 // 1 eigenes E-Book pro Monat gratis (16.11.2026)
+export const VIDEOS_PRO_WOCHE = 0 // seit 30.12.2026: eigene YouTube-Videos nur Premium (Name historisch), Mediathek frei
+export const VIDEOS_FREI_MONAT = 0
+export const BUECHER_FREI_MONAT = 0 // seit 30.12.2026: eigene E-Books nur Premium, Bibliothek frei
 // Alte Namen, damit bestehender Code weiterläuft
 export const VIDEOS_PRO_TAG = VIDEOS_PRO_WOCHE
 

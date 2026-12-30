@@ -18,6 +18,7 @@ import { erfolgston } from './erfolgston.js'
 import { BIBLIOTHEK } from './bibliothekBuecher.js'
 import { THEMEN, KLASSIKER } from './buchKatalog.js'
 import KiMelden from './KiMelden.jsx'
+import PremiumVorschau from './PremiumVorschau.jsx'
 
 export { BIBLIOTHEK }
 
@@ -38,6 +39,7 @@ const L1 = 'es' // Feldname der Lernsprache in den Buchdaten
 const LERN_NAME = 'Español'
 const LAUTSCHRIFT = null // (text, sprache) => Text in lateinischen Buchstaben
 const LERN_DE = 'Spanisch', LERN_EN = 'Spanish'
+const PV_TITEL = 'Tu libro favorito' // Cover der Premium-Vorschau
 
 const NIVEAUS = ['A1', 'A2', 'B1', 'B2', 'C1']
 const TEXT_MAX = 100000 // wie GRENZEN.buchtextZeichen im Server
@@ -220,6 +222,23 @@ export function BuchFormular({ onFertig }) {
 
   // Gratis in den Store-Apps: kein Verweis auf eine Kasse – nur die Bibliothek
   if (!darf && ohneKasse()) return null
+
+  // Seit 30.12.2026: eigene E-Books nur Premium – Vorschau statt Formular
+  if (!darf) {
+    return (
+      <section className="engine engine-toon bg-buehne pv-buehne">
+        <div className="et-flug" aria-hidden="true">
+          {[0, 1, 2, 3, 4].map((i) => <span key={i} className={'bg-flug bf' + i} />)}
+          <i className="et-funke et-f1">✦</i>
+          <i className="et-funke et-f2">✦</i>
+        </div>
+        <h2 className="engine-titel">
+          {L.buehne1} <span>{L.buehne2}</span>
+        </h2>
+        <PremiumVorschau art="buch" cover={<BuchCover buch={{ titel: PV_TITEL, autor: en ? 'Your choice' : 'Deine Wahl' }} />} />
+      </section>
+    )
+  }
 
   return (
     <section className={'engine engine-toon bg-buehne' + (darf ? '' : ' bg-gesperrt')}>

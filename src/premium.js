@@ -38,7 +38,7 @@ export const TESTPHASE_ALLES_FREI = false
  * (Habloo: spanisch-app, Davaigo: russisch-app).
  */
 export const LEKTIONEN_SPERRE = true
-export const GRATIS_MODULE_ANZAHL = 2
+export const GRATIS_MODULE_ANZAHL = 1 // seit 30.12.2026 (Manuel), vorher 2
 
 /**
  * Ausnahme von der Testphase – nur für dieses eine Gerät.

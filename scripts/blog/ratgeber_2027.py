@@ -45,7 +45,7 @@ RATGEBER_2027 = [
             ]},
             {"h2": "So unterstützt dich Habloo", "inhalt": [
                 "Habloo ist für genau diesen Alltag gebaut: Eine Lektion dauert zehn bis fünfzehn Minuten, dein **Tagesziel** stellst du selbst ein, und die **Serie** zeigt, ob du dranbleibst. Der **Vokabeltrainer** sagt dir jeden Tag, was fällig ist, die **Mediathek** liefert kurze echte Videos, und mit **Habla** sprichst du laut – ohne dich vor jemandem zu blamieren.",
-                "Die ersten beiden Module sind kostenlos – genug für deine ersten Wochen.",
+                "Das erste Modul ist kostenlos – genug, um in Ruhe auszuprobieren.",
             ]},
         ],
         "faq": [
@@ -109,7 +109,7 @@ RATGEBER_2027 = [
             ]},
             {"h2": "Für Anfänger gebaut: Habloo", "inhalt": [
                 "Habloo beginnt wirklich bei null: Die ersten Lektionen drehen sich um Begrüßung, Vorstellen und Zahlen, jede Zeile ist vertont, und die Grammatik kommt in kurzen **Bausteinen** genau dann, wenn du sie brauchst. Insgesamt sind es **150 Lektionen in sieben Modulen** bis zum freien Erzählen.",
-                "Die ersten beiden Module sind kostenlos – du kannst im Browser sofort loslegen, ohne Konto und ohne Karte.",
+                "Das erste Modul ist kostenlos – du kannst im Browser sofort loslegen, ohne Konto und ohne Karte.",
             ]},
         ],
         "faq": [
@@ -211,7 +211,7 @@ RATGEBER_2027 = [
             ]},
             {"h2": "Urlaubsspanisch mit Habloo", "inhalt": [
                 "Habloo hat die Urlaubssituationen eingebaut: Die frühen Lektionen behandeln Café, Restaurant, Hotel und Wegbeschreibungen, die **Hörszenen** spielen genau diese Gespräche, und mit **Habla** übst du die Bestellung so oft du willst laut – ohne Kellner, der wartet.",
-                "Die ersten beiden Module sind kostenlos und decken die wichtigsten Reisesituationen ab.",
+                "Das erste Modul ist kostenlos – so testest du in Ruhe, ob Habloo zu dir passt.",
             ]},
         ],
         "faq": [
@@ -546,7 +546,7 @@ RATGEBER_2027 = [
                 "Viele Wörter bekommst du fast geschenkt: *hotel, chocolate, animal, música, teléfono* – Deutsch und Spanisch teilen Tausende Wörter lateinischen Ursprungs.",
             ]},
             {"h2": "Der Grundwortschatz in Habloo", "inhalt": [
-                "Habloo baut den Wortschatz in genau dieser Reihenfolge auf: Die ersten Module drehen sich um Begrüßen, Zahlen, Familie und Essen, jedes Wort ist vertont, und der **Vokabeltrainer** holt Wörter zurück, kurz bevor du sie vergisst. Die ersten beiden Module, die Mediathek und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
+                "Habloo baut den Wortschatz in genau dieser Reihenfolge auf: Die ersten Module drehen sich um Begrüßen, Zahlen, Familie und Essen, jedes Wort ist vertont, und der **Vokabeltrainer** holt Wörter zurück, kurz bevor du sie vergisst. Das erste Modul, die Mediathek und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
             ]},
         ],
         "faq": [
@@ -631,7 +631,7 @@ RATGEBER_2027 = [
                 "Sprachenlernen gilt als eines der besten Trainings für das Gehirn: Gedächtnis, Aufmerksamkeit und Konzentration werden gleichzeitig gefordert. Und es macht schlicht Freude, nach ein paar Monaten die erste Speisekarte ohne Übersetzung zu lesen.",
             ]},
             {"h2": "Habloo – auch für Späteinsteiger", "inhalt": [
-                "Habloo ist für kurze tägliche Einheiten gebaut: übersichtliche Lektionen, große Schrift, jedes Wort vertont, und ein Vokabeltrainer, der die Wiederholung übernimmt. Mit **Habla** übst du Sprechen in Ruhe, ohne Publikum. Die ersten beiden Module sind ohne Zeitlimit kostenlos.",
+                "Habloo ist für kurze tägliche Einheiten gebaut: übersichtliche Lektionen, große Schrift, jedes Wort vertont, und ein Vokabeltrainer, der die Wiederholung übernimmt. Mit **Habla** übst du Sprechen in Ruhe, ohne Publikum. Das erste Modul ist ohne Zeitlimit kostenlos.",
             ]},
         ],
         "faq": [
@@ -769,7 +769,7 @@ RATGEBER_2027 = [
                 ]},
             ]},
             {"h2": "15 Minuten mit Habloo", "inhalt": [
-                "Habloo ist genau dafür gebaut: kurze Lektionen, ein Vokabeltrainer, der dir nur die Wörter zeigt, die gerade fällig sind, Hörszenen für die Ohren und **Habla** für die letzten Minuten Sprechen. Die ersten beiden Module und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
+                "Habloo ist genau dafür gebaut: kurze Lektionen, ein Vokabeltrainer, der dir nur die Wörter zeigt, die gerade fällig sind, Hörszenen für die Ohren und **Habla** für die letzten Minuten Sprechen. Das erste Modul und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
             ]},
         ],
         "faq": [
@@ -823,7 +823,7 @@ RATGEBER_2027 = [
                 ]},
             ]},
             {"h2": "Selbst lernen mit Habloo", "inhalt": [
-                "Habloo nimmt dir die Planung ab: 150 Lektionen in sieben Modulen in fester Reihenfolge, ein Vokabeltrainer mit Wiederholung in Abständen, eine Mediathek mit echten Videos und antippbaren Untertiteln und **Habla** als KI-Gesprächspartner. Die ersten beiden Module, die Mediathek und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
+                "Habloo nimmt dir die Planung ab: 150 Lektionen in sieben Modulen in fester Reihenfolge, ein Vokabeltrainer mit Wiederholung in Abständen, eine Mediathek mit echten Videos und antippbaren Untertiteln und **Habla** als KI-Gesprächspartner. Das erste Modul, die Mediathek und der Vokabeltrainer sind ohne Zeitlimit kostenlos.",
             ]},
         ],
         "faq": [
@@ -1057,8 +1057,8 @@ RATGEBER_2027 = [
                                               '**SIELE**: digitale Prüfung, ein Test für A1 bis C1, Ergebnis fünf Jahre gültig.',
                                               'Für die spanische Staatsbürgerschaft wird in der Regel DELE A2 verlangt.']}]},
                        {'h2': 'Dein Niveau mit Habloo',
-                        'inhalt': ['Habloo führt dich in 150 Lektionen und sieben Modulen von den ersten Wörtern bis in die Mittelstufe – in fester Reihenfolge, mit Ton und Übungen. Die '
-                                   'ersten beiden Module sind ohne Zeitlimit kostenlos, also ein guter Test, wo du gerade stehst.']}],
+                        'inhalt': ['Habloo führt dich in 150 Lektionen und sieben Modulen von den ersten Wörtern bis in die Mittelstufe – in fester Reihenfolge, mit Ton und Übungen. Das erste '
+                                   'Modul ist ohne Zeitlimit kostenlos, also ein guter Test, wo du gerade stehst.']}],
         'faq': [('Wie lange dauert es bis B1 in Spanisch?',
                  'Mit 20–30 Minuten täglich etwa ein bis zwei Jahre, mit Intensivkursen oder Aufenthalt in einem spanischsprachigen Land deutlich schneller.'),
                 ('Welches Niveau brauche ich für den Urlaub?', 'A2 reicht für die meisten Situationen: bestellen, einkaufen, nach dem Weg fragen, Smalltalk.'),
@@ -1096,7 +1096,7 @@ RATGEBER_2027 = [
                                    'Spanisch](/vokabeln/wohnung-und-moebel-auf-spanisch/).']},
                        {'h2': 'Habloo vor und nach der Reise',
                         'inhalt': ['Mit Habloo legst du vorher die Grundlagen – 150 Lektionen, Vokabeltrainer, Hörszenen – und übst mit **Habla** die Gespräche, die dich vor Ort '
-                                   'erwarten. Danach hältst du dein Niveau mit 15 Minuten am Tag. Die ersten beiden Module sind ohne Zeitlimit kostenlos.']}],
+                                   'erwarten. Danach hältst du dein Niveau mit 15 Minuten am Tag. Das erste Modul ist ohne Zeitlimit kostenlos.']}],
         'faq': [('Bringt eine Sprachreise viel?', 'Ja, vor allem fürs Sprechen und Hören – am meisten ab Niveau A2 und wenn du danach weiterlernst.'),
                 ('Was kostet eine Sprachreise nach Spanien?', 'Für zwei Wochen mit Unterricht und Unterkunft meist 800 bis 2.000 Euro, ohne Anreise.'),
                 ('Kann eine App eine Sprachreise ersetzen?',
@@ -1136,7 +1136,7 @@ RATGEBER_2027 = [
                                    'Lateinamerika](/blog/spanisch-spanien-lateinamerika/).']},
                        {'h2': 'Habloo für Familien-Spanisch',
                         'inhalt': ['Mit Habloo lernst du strukturiert und unabhängig vom Partner – 150 Lektionen, jedes Wort vertont. Mit **Habla** übst du Gespräche in Ruhe, bevor du '
-                                   'sie mit der Familie führst. Die ersten beiden Module sind ohne Zeitlimit kostenlos.']}],
+                                   'sie mit der Familie führst. Das erste Modul ist ohne Zeitlimit kostenlos.']}],
         'faq': [('Soll ich Spanisch von meinem Partner lernen?',
                  'Lieber nicht als einzige Quelle. Lerne Grundlagen selbst und nutze deinen Partner zum Sprechen – das schont die Beziehung.'),
                 ('Wie schnell kann ich mit der Familie reden?', 'Mit 20 Minuten täglich sind einfache Gespräche nach drei bis sechs Monaten realistisch.'),
@@ -1183,7 +1183,7 @@ RATGEBER_2027 = [
                                    'statt *el camarero*. Mehr Unterschiede stehen in [Spanisch in Spanien und Lateinamerika](/blog/spanisch-spanien-lateinamerika/).']},
                        {'h2': 'Bestellen üben mit Habloo',
                         'inhalt': ['In Habloo übst du die Restaurantsätze in Hörszenen mit Muttersprachlern – und mit **Habla** spielst du das Gespräch mit dem Kellner frei durch, bis '
-                                   'es sitzt. Die ersten beiden Module sind ohne Zeitlimit kostenlos.']}],
+                                   'es sitzt. Das erste Modul ist ohne Zeitlimit kostenlos.']}],
         'faq': [('Wie bestelle ich auf Spanisch?', 'Mit *Para mí, …* oder *Quería …*: *Para mí, el pescado, por favor.*'),
                 ('Wie frage ich nach der Rechnung?', '*La cuenta, por favor.* In Spanien bringt der Kellner sie nur, wenn du fragst.'),
                 ('Gibt man in Spanien Trinkgeld?', 'Ja, aber wenig: aufrunden oder 5–10 %. In Lateinamerika ist mehr üblich.')],
@@ -1303,7 +1303,7 @@ RATGEBER_2027 = [
                                                 ['Imperfecto de subjuntivo', '*si hablara* – wenn ich spräche', 'B2']]}]},
                        {'h2': 'Zeiten lernen mit Habloo',
                         'inhalt': ['Habloo führt dich in 150 Lektionen Schritt für Schritt durch die Zeiten – jede mit vertonten Beispielsätzen und Übungen. Mit **Habla** benutzt du sie '
-                                   'im freien Gespräch. Die ersten beiden Module sind ohne Zeitlimit kostenlos.']}],
+                                   'im freien Gespräch. Das erste Modul ist ohne Zeitlimit kostenlos.']}],
         'faq': [('Wie viele Zeiten hat das Spanische?',
                  'Im Indikativ rund zehn, dazu die Zeiten des Subjuntivo. Für den Alltag reichen fünf: Presente, Perfecto, Indefinido, Imperfecto und Futuro.'),
                 ('Welche spanische Zeit lerne ich zuerst?', 'Das Presente, dann *ir a* + Infinitiv für die Zukunft und das Perfecto für die Vergangenheit.'),

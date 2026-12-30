@@ -31,6 +31,20 @@ let stripe = null
 // Umgebungsvariablen, und ein neuer Preis braucht keinen Deploy:
 // in Stripe anlegen, Kennung uebertragen, fertig.
 export const TARIFE = ['monat', 'jahr', 'lifetime']
+
+// 7 Tage gratis testen (30.12.2026, Manuel: Premium enger + Testphase).
+// Nur Monats-/Jahresabo im Web, nur wer noch nie ein Abo hatte (Geschenke
+// zählen nicht). Stripe nimmt die Zahlungsart sofort auf und bucht am Tag 8.
+export const PROBE_TAGE = 7
+export async function darfTesten(nutzerId) {
+  if (!nutzerId) return false
+  try {
+    const { data } = await datenbank().from('abos').select('quelle').eq('nutzer_id', nutzerId)
+    return !(data || []).some((z) => z.quelle && z.quelle !== 'geschenk')
+  } catch {
+    return false // im Zweifel ohne Testphase
+  }
+}
 const KENNUNG = (tarif) => `${APP_KENNUNG}_${tarif}`
 // Angebotspreise (01.12.2026): eigene, feste Preise in Stripe – dieselben Stufen wie im
 // App Store und bei Google. Wer im Angebot kauft, behält den Preis, solange das Abo läuft.
@@ -117,6 +131,7 @@ export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements
   const preis = angebotsPreis ?? allePreise[tarif]
   if (!preis) throw new Error(`Für den Tarif "${tarif}" ist in Stripe kein Preis hinterlegt.`)
   const einmalig = tarif === 'lifetime'
+  const probe = !einmalig && (await darfTesten(nutzerId)) ? PROBE_TAGE : 0
 
   const gemeinsam = {
     // Lifetime ist eine Einmalzahlung, die anderen sind Abos
@@ -129,7 +144,7 @@ export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements
     client_reference_id: nutzerId,
     ...(einmalig
       ? { payment_intent_data: { metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif } } }
-      : { subscription_data: { metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif } } }),
+      : { subscription_data: { metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif, ...(probe ? { probe: String(probe) } : {}) }, ...(probe ? { trial_period_days: probe } : {}) } }),
     metadata: { nutzer_id: nutzerId, app: APP_KENNUNG, tarif, ...(angebotsPreis ? { angebot: String(rabatt) } : {}) },
 
     // Kein Gutschein obendrauf, wenn schon ein Angebotspreis gilt
@@ -142,7 +157,7 @@ export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements
       success_url: `${herkunft}/?bezahlt=ja`,
       cancel_url: `${herkunft}/?bezahlt=abgebrochen`,
     })
-    return { art: 'hosted', url: sitzung.url }
+    return { art: 'hosted', url: sitzung.url, probeTage: probe }
   }
 
   // Beim Formular in der App gibt es kein cancel_url – abbrechen
@@ -154,7 +169,7 @@ export async function starteBezahlung(nutzerId, email, herkunft, art = 'elements
     return_url: `${herkunft}/?bezahlt=ja&sitzung={CHECKOUT_SESSION_ID}`,
   })
 
-  return { art: 'elements', clientSecret: sitzung.client_secret }
+  return { art: 'elements', clientSecret: sitzung.client_secret, probeTage: probe }
 }
 
 /**
@@ -322,6 +337,14 @@ export async function verarbeiteMeldung(ereignis) {
         externId: d.id,
         zeitraum: d.items?.data?.[0]?.plan?.interval,
       })
+      // Testphase vorbei und bezahlt → jetzt erst die Kauf-Mail (30.12.2026)
+      if (ereignis.type === 'customer.subscription.updated' && ereignis.data.previous_attributes?.status === 'trialing' && d.status === 'active') {
+        try {
+          const rechnung = d.latest_invoice ? await client().invoices.retrieve(typeof d.latest_invoice === 'string' ? d.latest_invoice : d.latest_invoice.id) : null
+          const iv = d.items?.data?.[0]?.plan?.interval
+          meldeNeuesAbo({ nutzerId, tarif: iv === 'year' ? 'jaehrlich' : 'monatlich', quelle: 'stripe', betrag: (rechnung?.amount_paid ?? 0) / 100, waehrung: rechnung?.currency || d.currency, test: d.livemode === false })
+        } catch { /* Meldung ist nur Info */ }
+      }
       return { erledigt: true, nutzerId, status }
     }
 
@@ -347,7 +370,7 @@ export async function verarbeiteMeldung(ereignis) {
     // Abo endgültig beendet
     case 'invoice.paid': {
       // Erste bezahlte Rechnung eines neuen Web-Abos → Glückwunsch-Mail
-      if (d.billing_reason === 'subscription_create') {
+      if (d.billing_reason === 'subscription_create' && (d.amount_paid ?? 0) > 0) { // 0 € = Testphase, Mail kommt bei Umwandlung
         const meta = d.subscription_details?.metadata || d.parent?.subscription_details?.metadata || {}
         if (!meta.app || meta.app === APP_KENNUNG) {
           // Neuere Stripe-Versionen haben in der Rechnungszeile kein price/plan mehr –

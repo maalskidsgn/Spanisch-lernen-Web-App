@@ -289,7 +289,7 @@ app.get('/api/transcript', async (req, res) => {
   // (1 pro Woche gratis), auch aus der Mediathek. Musik bleibt frei.
   // Seit 09.11.2026 (Manuel): Eigene YouTube-Videos nur mit Premium.
   // Gratis gibt es die Mediathek – was dort liegt, bleibt frei.
-  // Seit 16.11.2026 (Manuel): 1 eigenes YouTube-Video pro Monat gratis. Ein
+  // Seit 30.12.2026 (Manuel): eigene YouTube-Videos wieder NUR Premium (VIDEOS_FREI_MONAT = 0). Vorher 16.11.: 1 pro Monat gratis. Ein
   // schon geöffnetes eigenes Video (eigen:<id>) zählt im selben Monat nicht noch einmal.
   if (nutzer && kategorie !== 'musik' && !(await ausBibliothek(videoId)) && !(await istPremium(nutzer.id))) {
     const en = req.query.sprache === 'en'
@@ -297,8 +297,8 @@ app.get('/api/transcript', async (req, res) => {
     if (!schonDa && (await nutzungHeute(nutzer.id, 'video')) >= VIDEOS_FREI_MONAT) {
       return res.status(402).json({
         error: en
-          ? `Your free video for this month is used up – new one ${naechsteAuffuellung(true)}. Premium: up to 100 of your own videos a month. The library is always free.`
-          : `Dein Gratis-Video für diesen Monat ist verbraucht – ein neues gibt es ${naechsteAuffuellung()}. Mit Premium bis zu 100 eigene Videos im Monat. Die Mediathek ist immer gratis.`,
+          ? 'Learning with your own YouTube videos is part of Premium – up to 100 a month. The library videos stay free.'
+          : 'Mit eigenen YouTube-Videos lernst du mit Premium – bis zu 100 im Monat. Die Videos der Mediathek bleiben gratis.',
         grund: 'premium',
       })
     }
@@ -1064,7 +1064,7 @@ app.post('/api/buch', async (req, res) => {
   if (!titel && text.trim().length < 400) {
     return res.status(400).json({ error: en ? 'Enter a book title or paste some text from the book.' : 'Gib einen Buchtitel ein oder füge Text aus dem Buch ein.' })
   }
-  // Seit 16.11.2026 (Manuel): 1 eigenes E-Book pro Monat gratis – eigener
+  // Seit 30.12.2026 (Manuel): eigene E-Books NUR Premium (BUECHER_FREI_MONAT = 0). Vorher 16.11.: 1 pro Monat gratis – eigener
   // Zähler, der KI-Topf (Listen, Sätze …) bleibt davon unberührt.
   const buchNutzer = await nutzerAusToken(req.headers.authorization?.replace('Bearer ', '')).catch(() => null)
   if (!buchNutzer) return res.status(401).json({ error: en ? 'Please sign in first.' : 'Bitte zuerst anmelden.' })
@@ -1075,8 +1075,8 @@ app.post('/api/buch', async (req, res) => {
   } else {
     if ((await nutzungHeute(buchNutzer.id, 'buch')) >= BUECHER_FREI_MONAT) {
       const nachricht = en
-        ? `Your free e-book for this month is used up – a new one ${naechsteAuffuellung(true)}. Premium: up to 50 a month.`
-        : `Dein Gratis-E-Book für diesen Monat ist verbraucht – ein neues gibt es ${naechsteAuffuellung()}. Mit Premium bis zu 50 im Monat.`
+        ? 'Creating your own e-books is part of Premium – up to 50 a month. The library books stay free.'
+        : 'Eigene E-Books erstellst du mit Premium – bis zu 50 im Monat. Die Bücher der Bibliothek bleiben gratis.'
       return res.status(402).json({ error: nachricht, nachricht, grund: 'premium' })
     }
     tuer = { nutzer: buchNutzer }
